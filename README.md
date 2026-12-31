@@ -4,11 +4,13 @@
 
 Explore 489 generated examples alongside their construction paths and Python source. Open multiple views of one example to compare parts, inspect components and download the original files.
 
+Use **Copy link** beside Duplicate to share a pane. The link opens the example in a new desktop and restores the view, including the selected path segment or Python line. In GLB, switch between model and face normals and toggle **World axes** to see millimetre graduations at the model origin. Narrow panes keep these controls under the three-dot menu.
+
 Use the GLB part selector to compare individual parts in separate panes. Save STL creates a binary STL from the selected part or the entire printable assembly in millimetres, excluding anchors. Save STL (shells) keeps distinct meshes separate, without a Boolean union. Save GLB and Save 3MF retain the complete original assembly.
 
 ## Published snapshot
 
-- [AnchorSCAD Viewer](https://github.com/owebeeone/anchorscad-viewer/tree/6260793c750fbef52b81f017324d582fb298e42b)
+- [AnchorSCAD Viewer](https://github.com/owebeeone/anchorscad-viewer/tree/a7963392e2d527bbe50c53f8a0d4769ad4e019de)
 - [AnchorSCAD Core and Runner](https://github.com/owebeeone/anchorscad-core/tree/c75f4aa7652bb0e120643f45bb63c82cb3698dd0)
 - [AnchorSCAD models](https://github.com/owebeeone/anchorscad/tree/f3e8033b6a94dcd6b59d2aa6ea180316f030a355)
 - [Python OpenSCAD exporter](https://github.com/owebeeone/pythonopenscad/tree/081861de1f46dcbd4827af177d175bb61abe55c9)
@@ -19,4 +21,4 @@ The combined Runner index covers 185 modules. The Errors panel records an import
 
 GitHub Pages serves the release branch's docs directory. The root opens the V2 viewer. The original Runner index is preserved. For GLB and generated SCAD, the viewer maps each logical filename to a lossless compressed object and restores the original bytes before display or download. Direct consumers of status.json also need that mapping.
 
-See the [packaging instructions](https://github.com/owebeeone/anchorscad-viewer/blob/6260793c750fbef52b81f017324d582fb298e42b/dev-docs/pages-gallery.md) to build a fresh site. Please report viewer or model issues in the corresponding source repository.
+See the [packaging instructions](https://github.com/owebeeone/anchorscad-viewer/blob/a7963392e2d527bbe50c53f8a0d4769ad4e019de/dev-docs/pages-gallery.md) to build a fresh site. Please report viewer or model issues in the corresponding source repository.
