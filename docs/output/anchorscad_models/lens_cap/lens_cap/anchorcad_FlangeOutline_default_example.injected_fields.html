@@ -1,0 +1,330 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for FlangeOutline</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for FlangeOutline</h1>
+            <p>FlangeOutline(inner_h: float = 11.96, inner_r: float = 25.5, flange_h: float = 4.65, flange_r: float = 27.8, stock_r_top: float = 30.0, stock_r_base: float = 28.0, epsilon: float = 0.003, flange_shape_h: float = 2.7100000000000004, flange_shape_r: float = 28.0, flange_shape_inner_r: float = 26.32, fn: float = 128, fa: float = None, fs: float = None, flange_extrude_path: pathlib.Path = None, flange_extrude_angle: float = 55, flange_extrude_convexity: int = 10, flange_extrude_path_fn: int = None, flange_extrude_use_polyhedrons: bool = True, flange_extrude_profile: anchorscad.extrude.Path = None, flange_extrude_profile_fn: int = None, flange_cage_hide_cage: bool = True, flange_cage_cage_name: object = None, flange_cage_properties: anchorscad.core.CageOfProperties = CageOfProperties(name=&#x27;cage&#x27;, colour=(0.0, 1.0, 0.35, 0.4)))<br/>Args:<br/>    flange_shape_h: Length of cylinder.<br/>    flange_shape_r: Radius of cylinder.<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    flange_extrude_convexity: Openscad convexity parameter.<br/>    flange_extrude_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    flange_extrude_profile: Open path of (signed offset, angle in degrees).<br/>    flange_extrude_profile_fn: Sampling resolution for the profile.<br/>Other args:<br/>    inner_h, inner_r, flange_h, flange_r, stock_r_top, stock_r_base, epsilon, flange_shape_inner_r, fn, flange_extrude_path, flange_extrude_angle, flange_extrude_path_fn, flange_cage_hide_cage, flange_cage_cage_name, flange_cage_properties</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>epsilon</td>
+                    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>flange_cage_cage_name</td>
+                    <td>cage_name</td>
+                    <td><a href='<function cageof at 0x108f8eca0>'>cageof</a></td>
+                </tr>
+                
+                <tr>
+                    <td>flange_cage_hide_cage</td>
+                    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x108f8eca0>'>cageof</a></td>
+                </tr>
+                
+                <tr>
+                    <td>flange_cage_properties</td>
+                    <td>properties</td>
+                    <td><a href='<function cageof at 0x108f8eca0>'>cageof</a></td>
+                </tr>
+                
+                <tr>
+                    <td>flange_cage_shape</td>
+                    <td>shape</td>
+                    <td><a href='<function cageof at 0x108f8eca0>'>cageof</a></td>
+                </tr>
+                
+                <tr>
+                    <td>flange_extrude_angle</td>
+                    <td>flange_extrude_angle</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>flange_extrude_convexity</td>
+                    <td>flange_extrude_convexity</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>flange_extrude_path</td>
+                    <td>flange_extrude_path</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>flange_extrude_path_fn</td>
+                    <td>flange_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>flange_extrude_profile</td>
+                    <td>flange_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>flange_extrude_profile_fn</td>
+                    <td>flange_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>flange_extrude_use_polyhedrons</td>
+                    <td>flange_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>flange_h</td>
+                    <td>flange_h</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                <tr>
+                    <td>flange_r</td>
+                    <td>flange_r</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                <tr>
+                    <td>flange_shape_h</td>
+                    <td>flange_shape_h</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>flange_shape_inner_r</td>
+                    <td>flange_shape_inner_r</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                <tr>
+                    <td>flange_shape_r</td>
+                    <td>flange_shape_r</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>inner_h</td>
+                    <td>inner_h</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                <tr>
+                    <td>inner_r</td>
+                    <td>inner_r</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                <tr>
+                    <td>stock_r_base</td>
+                    <td>stock_r_base</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                <tr>
+                    <td>stock_r_top</td>
+                    <td>stock_r_top</td>
+                    <td><a href='<class 'anchorscad_models.lens_cap.lens_cap.TaperedFlange'>'>TaperedFlange</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

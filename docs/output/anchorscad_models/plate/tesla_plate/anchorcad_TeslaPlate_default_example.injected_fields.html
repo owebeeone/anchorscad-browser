@@ -1,0 +1,415 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for TeslaPlate</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for TeslaPlate</h1>
+            <p>    A shape that imports a Tesla logo and extrudes it.<br/>    <br/>Args:<br/>    logo_error_handler: None<br/>    logo_path_id: The ID of the path to import<br/>    logo_target_bounds: The target bounds of the shape<br/>    logo_svg_input: The SVG input to import<br/>    logo_h: Height of the shape<br/>    logo_twist: The twist of the extrusion in degrees.<br/>    logo_slices: The number of slices to use for the extrusion if twist is applied.<br/>    logo_scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    logo_path_fn: The number of facets to use for the extrusion.<br/>    logo_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    logo_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    logo_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    logo_profile: Open path of (signed offset, height).<br/>    logo_profile_fn: Sampling resolution for the profile.<br/>    h: Height of the shape<br/>    bsb_bevel_radius: The bevel radius of the box side bevels<br/>Other args:<br/>    logo_dpi, bsb_cage_shape, bsb_cage_hide_cage, bsb_cage_cage_name, bsb_cage_properties, fa, fs, bsb_profile</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>bsb_bevel_radius</td>
+                    <td>bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>bsb_cage_cage_name</td>
+                    <td>cage_cage_name</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cage_name</td>
+                    <td><a href='<function cageof at 0x10afa2ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bsb_cage_hide_cage</td>
+                    <td>cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10afa2ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bsb_cage_properties</td>
+                    <td>cage_properties</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>properties</td>
+                    <td><a href='<function cageof at 0x10afa2ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bsb_cage_shape</td>
+                    <td>cage_shape</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shape</td>
+                    <td><a href='<function cageof at 0x10afa2ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bsb_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>bsb_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>logo_cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>logo_cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>logo_dpi</td>
+                    <td>dpi</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>dpi</td>
+                    <td><a href='<function svg_to_path at 0x10e403e20>'>svg_to_path</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>logo_error_handler</td>
+                    <td>error_handler</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>error_handler</td>
+                    <td><a href='<function svg_to_path at 0x10e403e20>'>svg_to_path</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>logo_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>logo_path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>logo_path_id</td>
+                    <td>path_id</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_id</td>
+                    <td><a href='<function svg_to_path at 0x10e403e20>'>svg_to_path</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>logo_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>logo_profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>logo_scale</td>
+                    <td>scale</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>logo_slices</td>
+                    <td>slices</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>logo_svg_input</td>
+                    <td>svg_input</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>svg_input</td>
+                    <td><a href='<function svg_to_path at 0x10e403e20>'>svg_to_path</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>logo_target_bounds</td>
+                    <td>target_bounds</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>target_bounds</td>
+                    <td><a href='<function svg_to_path at 0x10e403e20>'>svg_to_path</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>logo_twist</td>
+                    <td>twist</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>logo_use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.plate.tesla_plate.TeslaLogo'>'>TeslaLogo</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

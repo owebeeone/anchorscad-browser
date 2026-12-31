@@ -1,0 +1,124 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nExp32Assembly&quot;; console.log(s); alert(s);" tooltip=Exp32Assembly]
+	pcb_3 [label=pcb href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;pcb&#x27;\)\nPrototypePcbOutline&quot;; console.log(s); alert(s);" tooltip=PrototypePcbOutline]
+	board_4 [label=board href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;pcb&#x27;,\ &#x27;board&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_5 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;pcb&#x27;,\ &#x27;board&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_6 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;pcb&#x27;,\ &#x27;board&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	mount_hole_7 [label="\('mount_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;pcb&#x27;,\ \(&#x27;mount_hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_8 [label="\('mount_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;pcb&#x27;,\ \(&#x27;mount_hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_9 [label="\('mount_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;pcb&#x27;,\ \(&#x27;mount_hole&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_10 [label="\('mount_hole',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;pcb&#x27;,\ \(&#x27;mount_hole&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	esp32_11 [label=esp32 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;esp32&#x27;\)\nEsp32Outline&quot;; console.log(s); alert(s);" tooltip=Esp32Outline]
+	board_12 [label=board href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;esp32&#x27;,\ &#x27;board&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_13 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;esp32&#x27;,\ &#x27;board&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_14 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;esp32&#x27;,\ &#x27;board&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	mount_hole_15 [label="\('mount_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;esp32&#x27;,\ \(&#x27;mount_hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_16 [label="\('mount_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;esp32&#x27;,\ \(&#x27;mount_hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_17 [label="\('mount_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;esp32&#x27;,\ \(&#x27;mount_hole&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_18 [label="\('mount_hole',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;esp32&#x27;,\ \(&#x27;mount_hole&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	usbC_19 [label=usbC href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;esp32&#x27;,\ &#x27;usbC&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	usbC_20 [label="\('usbC',\ 'outer'\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;esp32&#x27;,\ \(&#x27;usbC&#x27;,\ &#x27;outer&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	cpu_21 [label=cpu href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;esp32&#x27;,\ &#x27;cpu&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	tactile_switch_22 [label="\('tactile_switch',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\)\)\nTactileSwitchTL59&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59]
+	body_23 [label=body href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\),\ &#x27;body&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	shaft_24 [label=shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\),\ &#x27;shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	lead_pos_cage_25 [label="\('lead_pos_cage',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\),\ \(&#x27;lead_pos_cage&#x27;,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	lead_26 [label="\('lead',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\),\ \(&#x27;lead&#x27;,\ 1\)\)\nTactileSwitchTL59Lead&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59Lead]
+	terminal_27 [label=terminal href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\),\ \(&#x27;lead&#x27;,\ 1\),\ &#x27;terminal&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	lead_28 [label="\('lead',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\),\ \(&#x27;lead&#x27;,\ 2\)\)\nTactileSwitchTL59Lead&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59Lead]
+	terminal_29 [label=terminal href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\),\ \(&#x27;lead&#x27;,\ 2\),\ &#x27;terminal&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	tactile_switch_30 [label="\('tactile_switch',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\)\)\nTactileSwitchTL59&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59]
+	body_31 [label=body href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\),\ &#x27;body&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	shaft_32 [label=shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\),\ &#x27;shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	lead_pos_cage_33 [label="\('lead_pos_cage',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\),\ \(&#x27;lead_pos_cage&#x27;,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	lead_34 [label="\('lead',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\),\ \(&#x27;lead&#x27;,\ 1\)\)\nTactileSwitchTL59Lead&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59Lead]
+	terminal_35 [label=terminal href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\),\ \(&#x27;lead&#x27;,\ 1\),\ &#x27;terminal&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	lead_36 [label="\('lead',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\),\ \(&#x27;lead&#x27;,\ 2\)\)\nTactileSwitchTL59Lead&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59Lead]
+	terminal_37 [label=terminal href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\),\ \(&#x27;lead&#x27;,\ 2\),\ &#x27;terminal&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	tactile_switch_38 [label="\('tactile_switch',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\)\)\nTactileSwitchTL59&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59]
+	body_39 [label=body href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\),\ &#x27;body&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	shaft_40 [label=shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\),\ &#x27;shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	lead_pos_cage_41 [label="\('lead_pos_cage',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\),\ \(&#x27;lead_pos_cage&#x27;,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	lead_42 [label="\('lead',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\),\ \(&#x27;lead&#x27;,\ 1\)\)\nTactileSwitchTL59Lead&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59Lead]
+	terminal_43 [label=terminal href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\),\ \(&#x27;lead&#x27;,\ 1\),\ &#x27;terminal&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	lead_44 [label="\('lead',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\),\ \(&#x27;lead&#x27;,\ 2\)\)\nTactileSwitchTL59Lead&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59Lead]
+	terminal_45 [label=terminal href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\),\ \(&#x27;lead&#x27;,\ 2\),\ &#x27;terminal&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	46 [label="'mount_hole',\ 0,\ 'base',\ " href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_47 [label=coords href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_48 [label=origin href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_49 [label=x_arrow href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_50 [label=stem href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_51 [label=head href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_52 [label=y_arrow href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_53 [label=stem href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_54 [label=head href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_55 [label=z_arrow href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_56 [label=stem href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_57 [label=head href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_58 [label=x href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_59 [label=y href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_60 [label=z href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_61 [label=label href="javascript:s=&quot;\(&quot;&#x27;mount_hole&#x27;,\ 0,\ &#x27;base&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_1 -> default_2
+	default_2 -> pcb_3
+	pcb_3 -> board_4
+	board_4 -> shell_5
+	board_4 -> hull_6
+	pcb_3 -> mount_hole_7
+	pcb_3 -> mount_hole_8
+	pcb_3 -> mount_hole_9
+	pcb_3 -> mount_hole_10
+	default_2 -> esp32_11
+	esp32_11 -> board_12
+	board_12 -> shell_13
+	board_12 -> hull_14
+	esp32_11 -> mount_hole_15
+	esp32_11 -> mount_hole_16
+	esp32_11 -> mount_hole_17
+	esp32_11 -> mount_hole_18
+	esp32_11 -> usbC_19
+	esp32_11 -> usbC_20
+	esp32_11 -> cpu_21
+	default_2 -> tactile_switch_22
+	tactile_switch_22 -> body_23
+	tactile_switch_22 -> shaft_24
+	tactile_switch_22 -> lead_pos_cage_25
+	tactile_switch_22 -> lead_26
+	lead_26 -> terminal_27
+	tactile_switch_22 -> lead_28
+	lead_28 -> terminal_29
+	default_2 -> tactile_switch_30
+	tactile_switch_30 -> body_31
+	tactile_switch_30 -> shaft_32
+	tactile_switch_30 -> lead_pos_cage_33
+	tactile_switch_30 -> lead_34
+	lead_34 -> terminal_35
+	tactile_switch_30 -> lead_36
+	lead_36 -> terminal_37
+	default_2 -> tactile_switch_38
+	tactile_switch_38 -> body_39
+	tactile_switch_38 -> shaft_40
+	tactile_switch_38 -> lead_pos_cage_41
+	tactile_switch_38 -> lead_42
+	lead_42 -> terminal_43
+	tactile_switch_38 -> lead_44
+	lead_44 -> terminal_45
+	root_1 -> 46
+	46 -> coords_47
+	coords_47 -> origin_48
+	coords_47 -> x_arrow_49
+	x_arrow_49 -> stem_50
+	x_arrow_49 -> head_51
+	coords_47 -> y_arrow_52
+	y_arrow_52 -> stem_53
+	y_arrow_52 -> head_54
+	coords_47 -> z_arrow_55
+	z_arrow_55 -> stem_56
+	z_arrow_55 -> head_57
+	46 -> x_58
+	46 -> y_59
+	46 -> z_60
+	46 -> label_61
+}

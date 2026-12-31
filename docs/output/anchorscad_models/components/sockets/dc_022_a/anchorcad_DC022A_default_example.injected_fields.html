@@ -21,7 +21,7 @@
         </head>
         <body>
             <h1>Datatree Injected Fields for DC022A</h1>
-            <p>An outline of a DC-022-2.5A-2.0 socket.<br/>Args:<br/>    top_r: Top radius of the socket<br/>    top_h: Height of top of the socket<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    top_access_hole_r: Front access hole radius, only used for clearance for inserting the jack and plug.<br/>    top_access_hole_h: Height of rear access hole<br/>    body_r: Body radius of the socket<br/>    body_flat_r: Flat radius of the socket<br/>    body_h: Height of body of the socket<br/>    body_twist: The twist of the extrusion in degrees.<br/>    body_slices: The number of slices to use for the extrusion if twist is applied.<br/>    body_scale: The scale of the extrusion in X and Y.<br/>    body_path_fn: The number of facets to use for the extrusion.<br/>    body_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    rear_access_hole_r: Rear access hole radius, must take mounting bolt<br/>    rear_access_hole_h: Height of rear access hole<br/>    plug_r: Plug radius of the socket<br/>    plug_h: Height of plug hole of the socket<br/>    add_access_holes: Add access holes for inserting the plug and jack<br/>    thickness: Thickness of the housing wall</p>
+            <p>An outline of a DC-022-2.5A-2.0 socket.<br/>Args:<br/>    top_r: Top radius of the socket<br/>    top_h: Height of top of the socket<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    top_access_hole_r: Front access hole radius, only used for clearance for inserting the jack and plug.<br/>    top_access_hole_h: Height of rear access hole<br/>    body_r: Body radius of the socket<br/>    body_flat_r: Flat radius of the socket<br/>    body_h: Height of body of the socket<br/>    body_twist: The twist of the extrusion in degrees.<br/>    body_slices: The number of slices to use for the extrusion if twist is applied.<br/>    body_scale: The scale of the extrusion in X and Y.<br/>    body_path_fn: The number of facets to use for the extrusion.<br/>    body_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    body_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    body_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    body_profile: Open path of (signed offset, height).<br/>    body_profile_fn: Sampling resolution for the profile.<br/>    rear_access_hole_r: Rear access hole radius, must take mounting bolt<br/>    rear_access_hole_h: Height of rear access hole<br/>    plug_r: Plug radius of the socket<br/>    plug_h: Height of plug hole of the socket<br/>    add_access_holes: Add access holes for inserting the plug and jack<br/>    thickness: Thickness of the housing wall</p>
             <table>
                 <thead>
                     <tr>
@@ -32,6 +32,18 @@
                 </thead>
                 <tbody>
         
+                <tr>
+                    <td>body_cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>body_cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
                 <tr>
                     <td>body_flat_r</td>
                     <td>body_flat_r</td>
@@ -53,6 +65,18 @@
                 <tr>
                     <td>body_path_fn</td>
                     <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>body_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>body_profile_fn</td>
+                    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
                 </tr>
                 

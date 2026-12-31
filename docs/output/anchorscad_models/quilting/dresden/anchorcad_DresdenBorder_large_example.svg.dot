@@ -1,0 +1,8 @@
+digraph large {
+	graph [rankdir=LR]
+	root_7 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	large_8 [label=large href="javascript:s=&quot;\(&#x27;large&#x27;,\)\nDresdenBorder&quot;; console.log(s); alert(s);" tooltip=DresdenBorder]
+	dresden_9 [label=dresden href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;dresden&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_7 -> large_8
+	large_8 -> dresden_9
+}

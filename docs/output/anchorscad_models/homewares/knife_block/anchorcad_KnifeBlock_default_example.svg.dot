@@ -1,0 +1,28 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nKnifeBlock&quot;; console.log(s); alert(s);" tooltip=KnifeBlock]
+	final_block_solid_3 [label=final_block_solid href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;final_block_solid&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	base_block_solid_4 [label=base_block_solid href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;final_block_solid&#x27;,\ &#x27;base_block_solid&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_5 [label="\('slot',\ 0,\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;final_block_solid&#x27;,\ \(&#x27;slot&#x27;,\ 0,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_6 [label="\('slot',\ 0,\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;final_block_solid&#x27;,\ \(&#x27;slot&#x27;,\ 0,\ 1\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_7 [label="\('slot',\ 0,\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;final_block_solid&#x27;,\ \(&#x27;slot&#x27;,\ 0,\ 2\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_8 [label="\('slot',\ 1,\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;final_block_solid&#x27;,\ \(&#x27;slot&#x27;,\ 1,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_9 [label="\('slot',\ 1,\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;final_block_solid&#x27;,\ \(&#x27;slot&#x27;,\ 1,\ 1\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_10 [label="\('slot',\ 1,\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;final_block_solid&#x27;,\ \(&#x27;slot&#x27;,\ 1,\ 2\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_11 [label="\('slot',\ 1,\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;final_block_solid&#x27;,\ \(&#x27;slot&#x27;,\ 1,\ 3\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_12 [label="\('slot',\ 2,\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;final_block_solid&#x27;,\ \(&#x27;slot&#x27;,\ 2,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_13 [label="\('slot',\ 2,\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;final_block_solid&#x27;,\ \(&#x27;slot&#x27;,\ 2,\ 1\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	root_1 -> default_2
+	default_2 -> final_block_solid_3
+	final_block_solid_3 -> base_block_solid_4
+	final_block_solid_3 -> slot_5
+	final_block_solid_3 -> slot_6
+	final_block_solid_3 -> slot_7
+	final_block_solid_3 -> slot_8
+	final_block_solid_3 -> slot_9
+	final_block_solid_3 -> slot_10
+	final_block_solid_3 -> slot_11
+	final_block_solid_3 -> slot_12
+	final_block_solid_3 -> slot_13
+}

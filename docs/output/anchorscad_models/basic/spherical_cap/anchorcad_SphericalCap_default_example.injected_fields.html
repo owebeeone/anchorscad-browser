@@ -21,7 +21,7 @@
         </head>
         <body>
             <h1>Datatree Injected Fields for SphericalCap</h1>
-            <p>A cap of a sphere.<br/><br/>Args:<br/>    degrees: The angle of the cap in degrees<br/>    radians: The angle of the cap in radians. If provided, degrees is ignored.<br/>    sinr_cosr: The sin and cos of the angle. If provided, degrees and radians are ignored.<br/>    r: Radius of sphere<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    rotate_angle: The sweep angle to extrude.<br/>    rotate_convexity: Openscad convexity parameter.<br/>    rotate_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>Other args:<br/>    hide_cage, rotate_path_fn</p>
+            <p>    A cap of a sphere.<br/>    <br/>Args:<br/>    degrees: The angle of the cap in degrees<br/>    radians: The angle of the cap in radians. If provided, degrees is ignored.<br/>    sinr_cosr: The sin and cos of the angle. If provided, degrees and radians are ignored.<br/>    r: Radius of sphere<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    rotate_angle: The sweep angle to extrude.<br/>    rotate_convexity: Openscad convexity parameter.<br/>    rotate_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    rotate_profile: Open path of (signed offset, angle in degrees).<br/>    rotate_profile_fn: Sampling resolution for the profile.<br/>Other args:<br/>    hide_cage, rotate_path_fn</p>
             <table>
                 <thead>
                     <tr>
@@ -71,7 +71,7 @@
                 <tr>
                     <td>hide_cage</td>
                     <td>hide_cage</td>
-                    <td><a href='<function cageof at 0x0000021FC2807740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10b162ca0>'>cageof</a></td>
                 </tr>
                 
                 <tr>
@@ -95,6 +95,18 @@
                 <tr>
                     <td>rotate_path_fn</td>
                     <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>rotate_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>rotate_profile_fn</td>
+                    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
                 </tr>
                 

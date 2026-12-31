@@ -1,0 +1,37 @@
+digraph default {
+    root_5 [label="root"];
+    default_6 [label="default"];
+    cage_7 [label="cage"];
+    flange_8 [label="\('flange',\ 0\)"];
+    tapered_flange_9 [label="tapered_flange"];
+    extrusion_10 [label="extrusion"];
+    intersector_11 [label="intersector"];
+    stopper_12 [label="stopper"];
+    flange_13 [label="\('flange',\ 1\)"];
+    tapered_flange_14 [label="tapered_flange"];
+    extrusion_15 [label="extrusion"];
+    intersector_16 [label="intersector"];
+    stopper_17 [label="stopper"];
+    flange_18 [label="\('flange',\ 2\)"];
+    tapered_flange_19 [label="tapered_flange"];
+    extrusion_20 [label="extrusion"];
+    intersector_21 [label="intersector"];
+    stopper_22 [label="stopper"];
+    root_5 -> default_6;
+    default_6 -> cage_7;
+    default_6 -> flange_8;
+    flange_8 -> tapered_flange_9;
+    tapered_flange_9 -> extrusion_10;
+    tapered_flange_9 -> intersector_11;
+    flange_8 -> stopper_12;
+    default_6 -> flange_13;
+    flange_13 -> tapered_flange_14;
+    tapered_flange_14 -> extrusion_15;
+    tapered_flange_14 -> intersector_16;
+    flange_13 -> stopper_17;
+    default_6 -> flange_18;
+    flange_18 -> tapered_flange_19;
+    tapered_flange_19 -> extrusion_20;
+    tapered_flange_19 -> intersector_21;
+    flange_18 -> stopper_22;
+}

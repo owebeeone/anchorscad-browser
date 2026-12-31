@@ -1,0 +1,54 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nAnchor&quot;; console.log(s); alert(s);" tooltip=Anchor]
+	ring_3 [label=ring href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;\)\nTorus&quot;; console.log(s); alert(s);" tooltip=Torus]
+	torus_4 [label=torus href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ &#x27;torus&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	cage_5 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ &#x27;cage&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	shank_6 [label=shank href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;shank&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	stock_7 [label=stock href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	stock_end_0_8 [label=stock_end_0 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_end_0&#x27;\)\nSphere&quot;; console.log(s); alert(s);" tooltip=Sphere]
+	stock_end_1_9 [label=stock_end_1 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_end_1&#x27;\)\nSphere&quot;; console.log(s); alert(s);" tooltip=Sphere]
+	head_10 [label=head href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;head&#x27;\)\nSphere&quot;; console.log(s); alert(s);" tooltip=Sphere]
+	11 [label="'surface',\ post=tranZ\(\-10\)" href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_12 [label=coords href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_13 [label=origin href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_14 [label=x_arrow href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_15 [label=stem href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_16 [label=head href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_17 [label=y_arrow href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_18 [label=stem href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_19 [label=head href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_20 [label=z_arrow href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_21 [label=stem href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_22 [label=head href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_23 [label=x href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_24 [label=y href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_25 [label=z href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_26 [label=label href="javascript:s=&quot;\(&quot;&#x27;surface&#x27;,\ post=tranZ\(\-10\)&quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_1 -> default_2
+	default_2 -> ring_3
+	ring_3 -> torus_4
+	ring_3 -> cage_5
+	default_2 -> shank_6
+	default_2 -> stock_7
+	default_2 -> stock_end_0_8
+	default_2 -> stock_end_1_9
+	default_2 -> head_10
+	root_1 -> 11
+	11 -> coords_12
+	coords_12 -> origin_13
+	coords_12 -> x_arrow_14
+	x_arrow_14 -> stem_15
+	x_arrow_14 -> head_16
+	coords_12 -> y_arrow_17
+	y_arrow_17 -> stem_18
+	y_arrow_17 -> head_19
+	coords_12 -> z_arrow_20
+	z_arrow_20 -> stem_21
+	z_arrow_20 -> head_22
+	11 -> x_23
+	11 -> y_24
+	11 -> z_25
+	11 -> label_26
+}

@@ -1,0 +1,1586 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>AnchorScad Paths</title>
+    <style type="text/css">
+        .main-container {
+            text-align: center;
+            width: 640px;
+            margin: 0px;
+        }
+        .svg-path {
+            width: 600px;
+            margin-top: 10px;
+            margin-bottom: 0px;
+            padding: 2px 20px;
+        }
+        .svg-container {
+            width: 600px;
+            margin-top: 10px;
+            margin-bottom: 0px;
+            padding: 0px;
+        }
+        .download-button {
+            display: inline-block;
+            margin-top: 0px;
+            margin-bottom: 10px;
+            padding: 2px 20px;
+            font-size: 16px;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            margin: 0;
+            padding: 0;
+        }
+        .tooltip {
+            position: absolute;
+            background-color: #ffffff;
+            box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            padding: 5px;
+            border: 1px solid #ffffff;
+            z-index: 100;
+        }
+        #infoArea {
+            width: 50%; /* Set the width of the text area */
+            z-index: 1000; /* Ensure it floats above other elements */
+            background-color: #fff;
+            border: 1px solid #ccc;
+            padding: 10px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            resize: none; /* Optional: Disable resize if desired */
+        }
+        #infoArea.hovering {
+            height: 30%;
+        }
+        #infoArea.selected {
+            height: 50%;
+        }
+        @media print {
+            .no-print {
+                display: none;
+            }
+            .print-flow {
+                display: none;
+                position: static;
+                top: auto;
+                right: auto; 
+                height: 200px;
+                min-height: 50px;     /* Minimum height */
+                max-height: 300px;    /* Maximum height to prevent excessive growth */
+                overflow: hidden;     /* Hide scrollbars */
+                resize: none;         /* Disable manual resizing */
+            }
+        }
+        @media screen {      
+            .screen-flow {
+                position: fixed;
+                top: 10px; /* Adjust as needed */
+                right: 10px; /* Adjust as needed */
+                height: 40px; /* Set the height of the text area */
+            }
+        }
+        
+    </style>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script type="text/javascript">
+    
+        let image_metadata = {
+  "path_items": {
+    "path0": {
+      "id": 0,
+      "div_id": "div0",
+      "path_id": "path0",
+      "anchors": {
+        "anchor_paths": [
+          {
+            "shape_path": [
+              "root",
+              "test",
+              "block",
+              "hull"
+            ]
+          }
+        ]
+      }
+    },
+    "path1": {
+      "id": 1,
+      "div_id": "div1",
+      "path_id": "path1",
+      "anchors": {
+        "anchor_paths": [
+          {
+            "shape_path": [
+              "root",
+              "test",
+              "hole"
+            ]
+          }
+        ]
+      }
+    }
+  }
+};
+        let segment_metadata = {
+  "segdict": {
+    "seg_id17": {
+      "path_id": "path0",
+      "name": null,
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        80
+      ],
+      "shape_type": "moveto",
+      "path": "M 4 0",
+      "points": [
+        [
+          4.0,
+          0.0
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id17",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id18": {
+      "path_id": "path0",
+      "name": "face_0",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        81
+      ],
+      "shape_type": "lineto",
+      "path": "M 4 0 L 30.2 0",
+      "points": [
+        [
+          4.0,
+          0.0
+        ],
+        [
+          30.200000000000003,
+          0.0
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id18",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id19": {
+      "path_id": "path0",
+      "name": "edge_0_5",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        82
+      ],
+      "shape_type": "arcto1",
+      "path": "M 30.2 0 A 4 4 0 0 1 34.2 4",
+      "points": [
+        [
+          30.200000000000003,
+          0.0
+        ],
+        [
+          34.2,
+          4.0
+        ],
+        [
+          30.20000000000001,
+          3.9999999999999813
+        ]
+      ],
+      "sweep_angle": 1.570796326794903,
+      "sweep_flag": 1,
+      "id": "seg_id19",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id20": {
+      "path_id": "path0",
+      "name": "face_5",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        83
+      ],
+      "shape_type": "lineto",
+      "path": "M 34.2 4 L 34.2 30.2",
+      "points": [
+        [
+          34.2,
+          4.0
+        ],
+        [
+          34.2,
+          30.200000000000003
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id20",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id21": {
+      "path_id": "path0",
+      "name": "edge_5_3",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        84
+      ],
+      "shape_type": "arcto1",
+      "path": "M 34.2 30.2 A 4 4 0 0 1 30.2 34.2",
+      "points": [
+        [
+          34.2,
+          30.200000000000003
+        ],
+        [
+          30.200000000000003,
+          34.2
+        ],
+        [
+          30.20000000000001,
+          30.20000000000001
+        ]
+      ],
+      "sweep_angle": 1.5707963267949,
+      "sweep_flag": 1,
+      "id": "seg_id21",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id22": {
+      "path_id": "path0",
+      "name": "face_3",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        85
+      ],
+      "shape_type": "lineto",
+      "path": "M 30.2 34.2 L 4 34.2",
+      "points": [
+        [
+          30.200000000000003,
+          34.2
+        ],
+        [
+          4.0,
+          34.2
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id22",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id23": {
+      "path_id": "path0",
+      "name": "edge_3_2",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        86
+      ],
+      "shape_type": "arcto1",
+      "path": "M 4 34.2 A 4 4 0 0 1 0 30.2",
+      "points": [
+        [
+          4.0,
+          34.2
+        ],
+        [
+          0.0,
+          30.200000000000003
+        ],
+        [
+          4.0,
+          30.2
+        ]
+      ],
+      "sweep_angle": 1.5707963267948957,
+      "sweep_flag": 1,
+      "id": "seg_id23",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id24": {
+      "path_id": "path0",
+      "name": "face_2",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        87
+      ],
+      "shape_type": "lineto",
+      "path": "M 0 30.2 L 0 4",
+      "points": [
+        [
+          0.0,
+          30.200000000000003
+        ],
+        [
+          0.0,
+          4.0
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id24",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id25": {
+      "path_id": "path0",
+      "name": "edge_3_0",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        88
+      ],
+      "shape_type": "arcto1",
+      "path": "M 0 4 A 4 4 0 0 1 4 0",
+      "points": [
+        [
+          0.0,
+          4.0
+        ],
+        [
+          4.0,
+          0.0
+        ],
+        [
+          4.0,
+          4.0
+        ]
+      ],
+      "sweep_angle": 1.5707963267948966,
+      "sweep_flag": 1,
+      "id": "seg_id25",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id26": {
+      "path_id": "path1",
+      "name": null,
+      "trace": [
+        "anchorscad_models/quilting/machne/carriage_bushing.py",
+        23
+      ],
+      "shape_type": "moveto",
+      "path": "M 0 -0.005",
+      "points": [
+        [
+          0.0,
+          -0.005
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id26",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id27": {
+      "path_id": "path1",
+      "name": "base",
+      "trace": [
+        "anchorscad_models/quilting/machne/carriage_bushing.py",
+        24
+      ],
+      "shape_type": "lineto",
+      "path": "M 0 -0.005 L 12.5 -0.005",
+      "points": [
+        [
+          0.0,
+          -0.005
+        ],
+        [
+          12.5,
+          -0.005
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id27",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id28": {
+      "path_id": "path1",
+      "name": "base_bevel",
+      "trace": [
+        "anchorscad_models/quilting/machne/carriage_bushing.py",
+        25
+      ],
+      "shape_type": "lineto",
+      "path": "M 12.5 -0.005 L 11 3",
+      "points": [
+        [
+          12.5,
+          -0.005
+        ],
+        [
+          11.0,
+          3.0
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id28",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id29": {
+      "path_id": "path1",
+      "name": "surface",
+      "trace": [
+        "anchorscad_models/quilting/machne/carriage_bushing.py",
+        26
+      ],
+      "shape_type": "lineto",
+      "path": "M 11 3 L 11 7",
+      "points": [
+        [
+          11.0,
+          3.0
+        ],
+        [
+          11.0,
+          7.0
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id29",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id30": {
+      "path_id": "path1",
+      "name": "top_bevel",
+      "trace": [
+        "anchorscad_models/quilting/machne/carriage_bushing.py",
+        27
+      ],
+      "shape_type": "lineto",
+      "path": "M 11 7 L 12.5 10.005",
+      "points": [
+        [
+          11.0,
+          7.0
+        ],
+        [
+          12.5,
+          10.005
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id30",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id31": {
+      "path_id": "path1",
+      "name": "top",
+      "trace": [
+        "anchorscad_models/quilting/machne/carriage_bushing.py",
+        28
+      ],
+      "shape_type": "lineto",
+      "path": "M 12.5 10.005 L 0 10.005",
+      "points": [
+        [
+          12.5,
+          10.005
+        ],
+        [
+          0.0,
+          10.005
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id31",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id32": {
+      "path_id": "path1",
+      "name": "centre",
+      "trace": [
+        "anchorscad_models/quilting/machne/carriage_bushing.py",
+        29
+      ],
+      "shape_type": "lineto",
+      "path": "M 0 10.005 L 0 -0.005",
+      "points": [
+        [
+          0.0,
+          10.005
+        ],
+        [
+          0.0,
+          -0.005
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id32",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    }
+  }
+};
+    
+        /**
+         * Downloads an SVG element as a file.
+         *
+         * @param {string} svgId - The ID of the SVG element to download.
+         * @param {string} filename - The name of the file to be downloaded (e.g., "image.svg").
+         */
+        function downloadSVG(svgId, filename) {
+            // Get the SVG element by its ID
+            const svgElement = document.getElementById(svgId);
+            if (!svgElement) {
+                console.error(`No SVG element found with ID "${svgId}".`);
+                return;
+            }
+
+            // Clone the SVG node to avoid modifying the original
+            const clonedSvg = svgElement.cloneNode(true);
+
+            // Serialize the SVG to a string
+            const serializer = new XMLSerializer();
+            let svgString = serializer.serializeToString(clonedSvg);
+
+            // Create a Blob from the SVG string
+            const blob = new Blob([svgString], { type: "image/svg+xml;charset=utf-8" });
+
+            // Create a temporary link element
+            const link = document.createElement("a");
+            link.href = URL.createObjectURL(blob);
+            link.download = filename;
+
+            // Append the link to the body (required for Firefox)
+            document.body.appendChild(link);
+
+            // Trigger the download by simulating a click
+            link.click();
+
+            // Clean up by removing the link and revoking the object URL
+            document.body.removeChild(link);
+            URL.revokeObjectURL(link.href);
+        }
+    
+        /**
+         * Downloads an SVG element as a PNG file.
+         *
+         * @param {string} svgId - The ID of the SVG element to download.
+         * @param {string} filename - The name of the file to be downloaded (e.g., "image.png").
+         */
+        function downloadPNG(svgId, filename) {
+            const svg = document.getElementById(svgId);
+
+            // Serialize the SVG XML
+            const serializer = new XMLSerializer();
+            let svgString = serializer.serializeToString(svg);
+
+            // Convert SVG string to a data URL
+            const svgData = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgString);
+
+            // Create an Image object
+            const img = new Image();
+            
+            // Handle CORS if necessary (uncomment if your SVG uses external resources)
+            // img.crossOrigin = 'anonymous';
+
+            img.onload = function () {
+                // Create a canvas element
+                const canvas = document.createElement('canvas');
+                canvas.width = svg.clientWidth;
+                canvas.height = svg.clientHeight;
+
+                // Draw the SVG image onto the canvas
+                const ctx = canvas.getContext('2d');
+                ctx.drawImage(img, 0, 0);
+
+                // Convert the canvas to a PNG data URL
+                const pngData = canvas.toDataURL('image/png');
+
+                // Create a temporary link to trigger the download
+                const downloadLink = document.createElement('a');
+                downloadLink.href = pngData;
+                downloadLink.download = filename;
+
+                // Append the link, click it, and remove it
+                document.body.appendChild(downloadLink);
+                downloadLink.click();
+                document.body.removeChild(downloadLink);
+            };
+
+            // Set the source of the Image to the SVG data URL
+            img.src = svgData;
+        }
+        
+        function deferrred() {
+            let JQ = $;  // Alias for jQuery.
+            
+            // Updates the text area with metadata information.
+            function updateTextArea(content) {
+                JQ('#infoArea').val(content);
+            }
+            
+            function clearSelected(includeVisuals=true) {
+                JQ('.selected').removeClass('selected');
+                if (includeVisuals) {
+                    JQ('.metadata-visuals').remove();
+                }
+            }
+            
+            function addDots(points, svgGroup, segId) {
+                points.forEach(point => {
+                    const dot = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+                    dot.setAttribute('cx', point[0]);
+                    dot.setAttribute('cy', point[1]);
+                    dot.classList.add('dot', 'metadata-visuals', segId);
+                    svgGroup.append(dot, document.createTextNode('\n        '));
+                });
+            }
+            
+            function addCursorDot(point, svgGroup, segId) {
+                const dot = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+                dot.setAttribute('cx', point[0]);
+                dot.setAttribute('cy', point[1]);
+                // Remove existing cursor dots with the same ID.
+                JQ(`.cursor-dot`).remove();
+                dot.classList.add('cursor-dot', 'metadata-visuals', segId);
+                svgGroup.append(dot, document.createTextNode('\n        '));
+            }
+            
+            function addControlLine(p1, p2, svgGroup, segId) {
+                const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+                line.setAttribute('x1', p1[0]);
+                line.setAttribute('y1', p1[1]);
+                line.setAttribute('x2', p2[0]);
+                line.setAttribute('y2', p2[1]);
+                line.classList.add('control-line', 'metadata-visuals', segId);
+                svgGroup.append(line, document.createTextNode('\n        '));
+            }
+            
+            function handleArc(segmentData, svgGroup, segId) {
+                addDots(segmentData.points, svgGroup, segId);
+                addControlLine(segmentData.points[0], segmentData.points[2], svgGroup, segId);
+                addControlLine(segmentData.points[1], segmentData.points[2], svgGroup, segId);
+            }
+
+            function handleSpline(segmentData, svgGroup, segId) {
+                addDots(segmentData.points, svgGroup, segId);
+                addControlLine(segmentData.points[0], segmentData.points[1], svgGroup, segId);
+                addControlLine(segmentData.points[2], segmentData.points[3], svgGroup, segId);
+            }
+
+            function handleLine(segmentData, svgGroup, segId) {
+                addDots(segmentData.points, svgGroup, segId);
+            }
+            
+            function handleQuadSpline(segmentData, svgGroup, segId) {
+                addDots(segmentData.points, svgGroup, segId);
+                addControlLine(segmentData.points[0], segmentData.points[1], svgGroup, segId);
+                addControlLine(segmentData.points[1], segmentData.points[2], svgGroup, segId);
+            }
+            
+            class Handler {
+                constructor(renderHandler, evaluator) {
+                    this.renderHandler = renderHandler;
+                    this.evaluator = evaluator;
+                }
+            }
+                        
+            function evaluateCubicBezier(segmentData, t) {
+                const [p0, p1, p2, p3] = segmentData.points;
+
+                const x = (1 - t) ** 3 * p0[0] 
+                        + 3 * (1 - t) ** 2 * t * p1[0] 
+                        + 3 * (1 - t) * t ** 2 * p2[0] 
+                        + t ** 3 * p3[0];
+                const y = (1 - t) ** 3 * p0[1] 
+                        + 3 * (1 - t) ** 2 * t * p1[1] 
+                        + 3 * (1 - t) * t ** 2 * p2[1] 
+                        + t ** 3 * p3[1];
+
+                return [x, y];
+            }
+
+            function evaluateQuadraticBezier(segmentData, t) {
+                const [p0, p1, p2] = segmentData.points;
+
+                const x = (1 - t) ** 2 * p0[0] 
+                        + 2 * (1 - t) * t * p1[0] 
+                        + t ** 2 * p2[0];
+                const y = (1 - t) ** 2 * p0[1] 
+                        + 2 * (1 - t) * t * p1[1] 
+                        + t ** 2 * p2[1];
+
+                return [x, y];
+            }
+
+            function evaluateArc(segmentData, t) {
+                const [startPoint, endPoint, centerPoint] = segmentData.points;
+
+                // Calculate initial radius
+                const radius1 = Math.sqrt(
+                    (startPoint[0] - centerPoint[0]) ** 2 + (startPoint[1] - centerPoint[1]) ** 2);
+
+                // Calculate final radius
+                const radius2 = Math.sqrt(
+                    (endPoint[0] - centerPoint[0]) ** 2 + (endPoint[1] - centerPoint[1]) ** 2);
+
+                // Interpolate radius
+                const interpolatedRadius = radius1 + (radius2 - radius1) * t;
+
+                // Calculate initial angle
+                const initialAngle = Math.atan2(
+                    startPoint[1] - centerPoint[1], startPoint[0] - centerPoint[0]);
+
+                const sweepAngle = segmentData.sweep_flag ? segmentData.sweep_angle : -segmentData.sweep_angle;
+                //const sweepAngle = segmentData.sweep_angle;
+                
+                // Calculate final angle
+                const finalAngle = sweepAngle * t + initialAngle;;
+
+                // Calculate point on arc
+                const x = centerPoint[0] + interpolatedRadius * Math.cos(finalAngle);
+                const y = centerPoint[1] + interpolatedRadius * Math.sin(finalAngle);
+
+                return [x, y];
+            }
+
+            function evaluateLine(segmentData, t) {
+                const [startPoint, endPoint] = segmentData.points;
+
+                // Calculate point on line based on t
+                const x = startPoint[0] + t * (endPoint[0] - startPoint[0]);
+                const y = startPoint[1] + t * (endPoint[1] - startPoint[1]);
+
+                return [x, y];
+            }
+
+            const SEGMENT_HANDLERS = {
+                'arcto1': new Handler(handleArc, evaluateArc),
+                'splineto': new Handler(handleSpline, evaluateCubicBezier),
+                'lineto': new Handler(handleLine, evaluateLine),
+                'qsplineto': new Handler(handleQuadSpline, evaluateQuadraticBezier),
+                // Add more shape types as needed
+            };
+            
+            function handleSegment(node, segmentData, event, segId) {
+                const handler = SEGMENT_HANDLERS[segmentData.shape_type];
+                if (handler) {         
+                    const svg = document.getElementById(segmentData.path_id);
+                    const group = svg.querySelector('g');
+                    const pointer = getSVGCoordinates(event, svg, group);
+                    const t = findClosestT(handler.evaluator, segmentData, pointer);
+                    const actualPoint = handler.evaluator(segmentData, t);
+                    const svgGroup = getSvgGroup(segmentData.path_id);
+                
+                    // Remove existing visual elements.
+                    JQ(`.dot.${segId}`).remove();
+                    JQ(`.control-line.${segId}`).remove();
+                    handler.renderHandler(segmentData, svgGroup, segId);
+                    addCursorDot(actualPoint, group, segId);
+                    return { 'point': actualPoint, 't': t };
+                } else {
+                    console.error(`No handler found for shape_type: ${segmentData.shape_type}`);
+                }
+                return null;
+            }
+            
+            function getSvgGroup(pathId) {
+                return JQ(`#${pathId} > g`);
+            }
+            
+            function findClosestT(evaluator, segmentData, point) {
+                function distanceSquared(t) {
+                    const evaluatedPoint = evaluator(segmentData, t);
+                    const dx = evaluatedPoint[0] - point[0];
+                    const dy = evaluatedPoint[1] - point[1];
+                    return dx * dx + dy * dy;
+                }
+
+                const t = newtonRaphson(distanceSquared, 0.5); // Initial guess: t = 0.5
+
+                return t;
+            }
+
+            function newtonRaphson(f, x0, tol = 1e-6, maxIter = 100) {
+                let x = x0;
+                let fx = f(x);
+                let df = numericalDerivative(f, x);
+
+                for (let i = 0; i < maxIter; i++) {
+                    if (Math.abs(df) < tol) {
+                        break;
+                    }
+
+                    const dx = -fx / df;
+                    x += dx;
+                    if (x < 0) {
+                        x = i * 1.0 / maxIter;
+                    } else if (x > 1) {
+                        x = 1.0 - i * 1.0 / maxIter;
+                    }
+                    fx = f(x);
+                    df = numericalDerivative(f, x);
+                }
+
+                return x;
+            }
+
+            function numericalDerivative(f, x, h = 1e-6) {
+                return (f(x + h) - f(x)) / h;
+            }
+            
+            function getSVGCoordinates(evt, svg, group) {
+                // Create an SVGPoint instance to hold the mouse coordinates
+                const point = svg.createSVGPoint();
+
+                // Set the point's x and y to the mouse event's client coordinates
+                point.x = evt.clientX;
+                point.y = evt.clientY;
+
+                // Get the current transformation matrix of the SVG element
+                const ctm = group.getScreenCTM();
+
+                if (ctm === null) {
+                    return null;
+                }
+
+                // Apply the inverse of the CTM to the point to transform it into SVG coordinates
+                const svgPoint = point.matrixTransform(ctm.inverse());
+
+                return [svgPoint.x, svgPoint.y];
+            }
+    
+            var doclear = true;
+            var timeSelected = 0;
+            var lastEntered = null;
+            
+            // Run this function after the document has fully loaded
+            JQ(document).ready(function() {
+                // Add event listeners to each segment using jQuery
+                JQ('.segment').on('mouseenter', function(event) {
+                    // Get segment id and use it to fetch metadata from image_metadata
+                    if (this === lastEntered) {
+                        return;
+                    }
+                    const isShift = event.shiftKey;
+                    JQ('#infoArea').addClass('selected').addClass('hovering');
+                    if (!isShift) {
+                        clearSelected();
+                    }
+                    const segId = JQ(this).attr('id');
+                    const segmentData = segment_metadata.segdict[segId];
+                    const cursorResult = handleSegment(this, segmentData, event, segId);
+                    const pathId = segmentData.path_id;
+                    const metadata = image_metadata.path_items[pathId]; // Assuming segment data from image_metadata map
+                    const pathList = [];
+                    metadata.anchors.anchor_paths.forEach(function(anchorPath) {
+                        pathList.push(``);
+                        pathList.push(anchorPath.shape_path.join(', ') + ', ' + segmentData.name);
+                    });
+                    var pointInfo = '';
+                    if (cursorResult) {
+                        const {point, t} = cursorResult;
+                        pointInfo = `Point: (${point[0].toFixed(3)}, ${point[1].toFixed(3)})\n`
+                            + `Paraneter t: ${t.toFixed(3)}\n`;
+                    }
+                    const segmentInfo = `name: ${segmentData.name}\n`
+                            + `type: ${segmentData.shape_type}\n`
+                            + pointInfo
+                            + `call site: ${segmentData.trace[0]}:${segmentData.trace[1]}\n`
+                            + `Shape anchor paths:\n${pathList.join('\n')}`;
+
+                    updateTextArea(segmentInfo);
+                    doclear = true;
+                });
+
+                    
+                JQ('.segment').on('mouseleave', function(event) {
+                    const isShift = event.shiftKey;
+                    const isSelected = JQ(this).hasClass('selected');
+                    if (doclear && !isShift) {
+                        // Clear text area when mouse leaves the segment
+                        updateTextArea('');
+                        clearSelected();
+                        lastEntered = null;
+                    } else if (!isSelected) {
+                        // Remove the visual elements when the mouse leaves the segment
+                        // if the segment is not selected.
+                        JQ(`.${JQ(this).attr('id')}`).remove();
+                    }
+                    JQ('#infoArea').removeClass('hovering');
+                    const currentTime = Date.now();
+                    const elapsed = currentTime - timeSelected;
+                    if (elapsed > 1000) {
+                        doclear = true;
+                    }
+                });
+                
+                JQ('.segment').on('click', function(event) {
+                    // Persist the text area content when clicked.
+                    doclear = false;
+                    const isShift = event.shiftKey;
+                    if (!isShift) {
+                        clearSelected(false);
+                    }
+                    const isSelected = JQ(this).hasClass('selected');
+                    if (!isShift || !isSelected) {
+                        timeSelected = Date.now();
+                        JQ(this).addClass('selected');
+                        JQ('#infoArea').addClass('selected').removeClass('hovering');
+                    } else {
+                        // Deselect this segment.
+                        JQ(this).removeClass('selected');
+                        const segId = JQ(this).attr('id');
+                        JQ(`.${segId}`).remove();  
+                    }
+
+                });
+            });
+        }
+        document.addEventListener('DOMContentLoaded', deferrred);
+    </script>
+</head>
+<body>
+</body>
+  <!-- Text area to display segment information -->
+  <textarea 
+        id="infoArea" 
+        class="print-flow screen-flow"
+        placeholder="Hover over a path segment to display information. Click to select."></textarea>
+  <div class="main-container">
+      <div class="svg-path" id="div0">
+      <div class="svg-container">
+        <svg width="600.0" height="600.0" id="path0" class="svg_path" xmlns="http://www.w3.org/2000/svg">
+        <style>
+        #path0 > g > .shape {
+                    stroke: black;
+                    stroke-width: 0.109149;
+                    fill: #bfbf10;
+                }
+        #path0 > g > .construction_shape {
+                    stroke: black;
+                    stroke-width: 0.109149;
+                    fill: None;
+                }
+        #path0 > g > .path {
+                    stroke: black;
+                    stroke-width: 0.109149;
+                    fill: none;
+                    pointer-events: stroke;
+                }
+        #path0 > g > .construction {
+                    stroke: deepskyblue;
+                    stroke-width: 0.109149;
+                    fill: none;
+                    pointer-events: stroke;
+                }
+        #path0 > g > .path.selected,
+        #path0 > g > .path.selected:hover {
+                    stroke: green;
+                    stroke-width: 0.472979;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path0 > g > .path:hover {
+                    stroke: red;
+                    stroke-width: 0.327447;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path0 > g > .construction.selected,
+        #path0 > g > .construction.selected:hover {
+                    stroke: purple;
+                    stroke-width: 0.327447;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path0 > g > .construction:hover {
+                    stroke: orange;
+                    stroke-width: 0.254681;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path0 > g > .dot {
+                    fill: darkgreen;
+                    r: 0.472979;
+                    pointer-events: none;
+                }
+        #path0 > g > .cursor-dot {
+                    fill: yellow;
+                    r: 0.254681;
+                    pointer-events: none;
+                }
+        #path0 > g > .control-line {
+                    stroke: blue;
+                    stroke-width: 0.254681;
+                    stroke-dasharray: 0.72766;
+                }
+        #path0 > g > .graduation_small {
+                    stroke: #0000af;
+                    stroke-width: 0.07276595744680853;
+                    fill: none;
+                }
+        #path0 > g > .graduation_medium {
+                    stroke: #0000af;
+                    stroke-width: 0.10914893617021279;
+                    fill: none;
+                }
+        #path0 > g > .graduation_large {
+                    stroke: #0000af;
+                    stroke-width: 0.1237021276595745;
+                    fill: none;
+                }
+        #path0 > g > .grid_fives {
+                    stroke: #7010500f;
+                    stroke-width: 0.07276595744680853;
+                    }
+        #path0 > g > .grid_tens {
+                    stroke: #0070102f;
+                    stroke-width: 0.10914893617021279;
+                    }
+        #path0 > g > .grid_axes {
+                    stroke: #0000ffff;
+                    stroke-width: 0.1237021276595745;
+                    }
+        #path0 > g > text {
+                    fill: #101010;
+                    font-size: 0.07276595744680853em;
+                    }
+        #path0 > g > .frame {
+                    stroke: #00003f;
+                    stroke-width: 0.14553191489361705;
+                    fill: #f7f7f7;
+                }
+        </style>
+        <g transform="matrix(13.7427,0,0,-13.7427,65,535)">
+        <path d="M -1.09149 35.2915 L 35.2915 35.2915 L 35.2915 -1.09149 L -1.09149 -1.09149 Z" class="frame"/>
+        <path d="M 0 34.5638 L 0 -0.36383" class="grid_axes"/>
+        <path d="M -0.36383 0 L 34.5638 0" class="grid_axes"/>
+        <path d="M 4 0 L 30.2 0 A 4 4 0 0 1 34.2 4 L 34.2 30.2 A 4 4 0 0 1 30.2 34.2 L 4 34.2 A 4 4 0 0 1 0 30.2 L 0 4 A 4 4 0 0 1 4 0 Z" class="shape"/>
+        <path d="M -1 35.2915 L -1 35.0732" class="graduation_small"/>
+        <path d="M -1 -1.09149 L -1 -0.873191" class="graduation_small"/>
+        <path d="M 0 35.2915 L 0 34.5638" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.36383 35.6553) rotate(270) scale(1, -1)">0</text>
+        <path d="M 0 -1.09149 L 0 -0.36383" class="graduation_large"/>
+        <path d="M 0 34.5638 L 0 -0.36383" class="grid_tens"/>
+        <path d="M 1 35.2915 L 1 35.0732" class="graduation_small"/>
+        <path d="M 1 -1.09149 L 1 -0.873191" class="graduation_small"/>
+        <path d="M 2 35.2915 L 2 35.0732" class="graduation_small"/>
+        <path d="M 2 -1.09149 L 2 -0.873191" class="graduation_small"/>
+        <path d="M 3 35.2915 L 3 35.0732" class="graduation_small"/>
+        <path d="M 3 -1.09149 L 3 -0.873191" class="graduation_small"/>
+        <path d="M 4 35.2915 L 4 35.0732" class="graduation_small"/>
+        <path d="M 4 -1.09149 L 4 -0.873191" class="graduation_small"/>
+        <path d="M 5 35.2915 L 5 34.9277" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(4.63617 35.6553) rotate(270) scale(1, -1)">5</text>
+        <path d="M 5 -1.09149 L 5 -0.72766" class="graduation_medium"/>
+        <path d="M 5 34.9277 L 5 -0.72766" class="grid_fives"/>
+        <path d="M 6 35.2915 L 6 35.0732" class="graduation_small"/>
+        <path d="M 6 -1.09149 L 6 -0.873191" class="graduation_small"/>
+        <path d="M 7 35.2915 L 7 35.0732" class="graduation_small"/>
+        <path d="M 7 -1.09149 L 7 -0.873191" class="graduation_small"/>
+        <path d="M 8 35.2915 L 8 35.0732" class="graduation_small"/>
+        <path d="M 8 -1.09149 L 8 -0.873191" class="graduation_small"/>
+        <path d="M 9 35.2915 L 9 35.0732" class="graduation_small"/>
+        <path d="M 9 -1.09149 L 9 -0.873191" class="graduation_small"/>
+        <path d="M 10 35.2915 L 10 34.5638" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(9.63617 35.6553) rotate(270) scale(1, -1)">10</text>
+        <path d="M 10 -1.09149 L 10 -0.36383" class="graduation_large"/>
+        <path d="M 10 34.5638 L 10 -0.36383" class="grid_tens"/>
+        <path d="M 11 35.2915 L 11 35.0732" class="graduation_small"/>
+        <path d="M 11 -1.09149 L 11 -0.873191" class="graduation_small"/>
+        <path d="M 12 35.2915 L 12 35.0732" class="graduation_small"/>
+        <path d="M 12 -1.09149 L 12 -0.873191" class="graduation_small"/>
+        <path d="M 13 35.2915 L 13 35.0732" class="graduation_small"/>
+        <path d="M 13 -1.09149 L 13 -0.873191" class="graduation_small"/>
+        <path d="M 14 35.2915 L 14 35.0732" class="graduation_small"/>
+        <path d="M 14 -1.09149 L 14 -0.873191" class="graduation_small"/>
+        <path d="M 15 35.2915 L 15 34.9277" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(14.6362 35.6553) rotate(270) scale(1, -1)">15</text>
+        <path d="M 15 -1.09149 L 15 -0.72766" class="graduation_medium"/>
+        <path d="M 15 34.9277 L 15 -0.72766" class="grid_fives"/>
+        <path d="M 16 35.2915 L 16 35.0732" class="graduation_small"/>
+        <path d="M 16 -1.09149 L 16 -0.873191" class="graduation_small"/>
+        <path d="M 17 35.2915 L 17 35.0732" class="graduation_small"/>
+        <path d="M 17 -1.09149 L 17 -0.873191" class="graduation_small"/>
+        <path d="M 18 35.2915 L 18 35.0732" class="graduation_small"/>
+        <path d="M 18 -1.09149 L 18 -0.873191" class="graduation_small"/>
+        <path d="M 19 35.2915 L 19 35.0732" class="graduation_small"/>
+        <path d="M 19 -1.09149 L 19 -0.873191" class="graduation_small"/>
+        <path d="M 20 35.2915 L 20 34.5638" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(19.6362 35.6553) rotate(270) scale(1, -1)">20</text>
+        <path d="M 20 -1.09149 L 20 -0.36383" class="graduation_large"/>
+        <path d="M 20 34.5638 L 20 -0.36383" class="grid_tens"/>
+        <path d="M 21 35.2915 L 21 35.0732" class="graduation_small"/>
+        <path d="M 21 -1.09149 L 21 -0.873191" class="graduation_small"/>
+        <path d="M 22 35.2915 L 22 35.0732" class="graduation_small"/>
+        <path d="M 22 -1.09149 L 22 -0.873191" class="graduation_small"/>
+        <path d="M 23 35.2915 L 23 35.0732" class="graduation_small"/>
+        <path d="M 23 -1.09149 L 23 -0.873191" class="graduation_small"/>
+        <path d="M 24 35.2915 L 24 35.0732" class="graduation_small"/>
+        <path d="M 24 -1.09149 L 24 -0.873191" class="graduation_small"/>
+        <path d="M 25 35.2915 L 25 34.9277" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(24.6362 35.6553) rotate(270) scale(1, -1)">25</text>
+        <path d="M 25 -1.09149 L 25 -0.72766" class="graduation_medium"/>
+        <path d="M 25 34.9277 L 25 -0.72766" class="grid_fives"/>
+        <path d="M 26 35.2915 L 26 35.0732" class="graduation_small"/>
+        <path d="M 26 -1.09149 L 26 -0.873191" class="graduation_small"/>
+        <path d="M 27 35.2915 L 27 35.0732" class="graduation_small"/>
+        <path d="M 27 -1.09149 L 27 -0.873191" class="graduation_small"/>
+        <path d="M 28 35.2915 L 28 35.0732" class="graduation_small"/>
+        <path d="M 28 -1.09149 L 28 -0.873191" class="graduation_small"/>
+        <path d="M 29 35.2915 L 29 35.0732" class="graduation_small"/>
+        <path d="M 29 -1.09149 L 29 -0.873191" class="graduation_small"/>
+        <path d="M 30 35.2915 L 30 34.5638" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(29.6362 35.6553) rotate(270) scale(1, -1)">30</text>
+        <path d="M 30 -1.09149 L 30 -0.36383" class="graduation_large"/>
+        <path d="M 30 34.5638 L 30 -0.36383" class="grid_tens"/>
+        <path d="M 31 35.2915 L 31 35.0732" class="graduation_small"/>
+        <path d="M 31 -1.09149 L 31 -0.873191" class="graduation_small"/>
+        <path d="M 32 35.2915 L 32 35.0732" class="graduation_small"/>
+        <path d="M 32 -1.09149 L 32 -0.873191" class="graduation_small"/>
+        <path d="M 33 35.2915 L 33 35.0732" class="graduation_small"/>
+        <path d="M 33 -1.09149 L 33 -0.873191" class="graduation_small"/>
+        <path d="M 34 35.2915 L 34 35.0732" class="graduation_small"/>
+        <path d="M 34 -1.09149 L 34 -0.873191" class="graduation_small"/>
+        <path d="M 35 35.2915 L 35 34.9277" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(34.6362 35.6553) rotate(270) scale(1, -1)">35</text>
+        <path d="M 35 -1.09149 L 35 -0.72766" class="graduation_medium"/>
+        <path d="M 35 34.9277 L 35 -0.72766" class="grid_fives"/>
+        <path d="M -1.09149 -1 L -0.873191 -1" class="graduation_small"/>
+        <path d="M 35.2915 -1 L 35.0732 -1" class="graduation_small"/>
+        <path d="M -1.09149 0 L -0.36383 0" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-1.45532 -0.36383) rotate(0) scale(1, -1)">0</text>
+        <path d="M 35.2915 0 L 34.5638 0" class="graduation_large"/>
+        <path d="M -0.36383 0 L 34.5638 0" class="grid_tens"/>
+        <path d="M -1.09149 1 L -0.873191 1" class="graduation_small"/>
+        <path d="M 35.2915 1 L 35.0732 1" class="graduation_small"/>
+        <path d="M -1.09149 2 L -0.873191 2" class="graduation_small"/>
+        <path d="M 35.2915 2 L 35.0732 2" class="graduation_small"/>
+        <path d="M -1.09149 3 L -0.873191 3" class="graduation_small"/>
+        <path d="M 35.2915 3 L 35.0732 3" class="graduation_small"/>
+        <path d="M -1.09149 4 L -0.873191 4" class="graduation_small"/>
+        <path d="M 35.2915 4 L 35.0732 4" class="graduation_small"/>
+        <path d="M -1.09149 5 L -0.72766 5" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(-1.45532 4.63617) rotate(0) scale(1, -1)">5</text>
+        <path d="M 35.2915 5 L 34.9277 5" class="graduation_medium"/>
+        <path d="M -0.72766 5 L 34.9277 5" class="grid_fives"/>
+        <path d="M -1.09149 6 L -0.873191 6" class="graduation_small"/>
+        <path d="M 35.2915 6 L 35.0732 6" class="graduation_small"/>
+        <path d="M -1.09149 7 L -0.873191 7" class="graduation_small"/>
+        <path d="M 35.2915 7 L 35.0732 7" class="graduation_small"/>
+        <path d="M -1.09149 8 L -0.873191 8" class="graduation_small"/>
+        <path d="M 35.2915 8 L 35.0732 8" class="graduation_small"/>
+        <path d="M -1.09149 9 L -0.873191 9" class="graduation_small"/>
+        <path d="M 35.2915 9 L 35.0732 9" class="graduation_small"/>
+        <path d="M -1.09149 10 L -0.36383 10" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-1.45532 9.63617) rotate(0) scale(1, -1)">10</text>
+        <path d="M 35.2915 10 L 34.5638 10" class="graduation_large"/>
+        <path d="M -0.36383 10 L 34.5638 10" class="grid_tens"/>
+        <path d="M -1.09149 11 L -0.873191 11" class="graduation_small"/>
+        <path d="M 35.2915 11 L 35.0732 11" class="graduation_small"/>
+        <path d="M -1.09149 12 L -0.873191 12" class="graduation_small"/>
+        <path d="M 35.2915 12 L 35.0732 12" class="graduation_small"/>
+        <path d="M -1.09149 13 L -0.873191 13" class="graduation_small"/>
+        <path d="M 35.2915 13 L 35.0732 13" class="graduation_small"/>
+        <path d="M -1.09149 14 L -0.873191 14" class="graduation_small"/>
+        <path d="M 35.2915 14 L 35.0732 14" class="graduation_small"/>
+        <path d="M -1.09149 15 L -0.72766 15" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(-1.45532 14.6362) rotate(0) scale(1, -1)">15</text>
+        <path d="M 35.2915 15 L 34.9277 15" class="graduation_medium"/>
+        <path d="M -0.72766 15 L 34.9277 15" class="grid_fives"/>
+        <path d="M -1.09149 16 L -0.873191 16" class="graduation_small"/>
+        <path d="M 35.2915 16 L 35.0732 16" class="graduation_small"/>
+        <path d="M -1.09149 17 L -0.873191 17" class="graduation_small"/>
+        <path d="M 35.2915 17 L 35.0732 17" class="graduation_small"/>
+        <path d="M -1.09149 18 L -0.873191 18" class="graduation_small"/>
+        <path d="M 35.2915 18 L 35.0732 18" class="graduation_small"/>
+        <path d="M -1.09149 19 L -0.873191 19" class="graduation_small"/>
+        <path d="M 35.2915 19 L 35.0732 19" class="graduation_small"/>
+        <path d="M -1.09149 20 L -0.36383 20" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-1.45532 19.6362) rotate(0) scale(1, -1)">20</text>
+        <path d="M 35.2915 20 L 34.5638 20" class="graduation_large"/>
+        <path d="M -0.36383 20 L 34.5638 20" class="grid_tens"/>
+        <path d="M -1.09149 21 L -0.873191 21" class="graduation_small"/>
+        <path d="M 35.2915 21 L 35.0732 21" class="graduation_small"/>
+        <path d="M -1.09149 22 L -0.873191 22" class="graduation_small"/>
+        <path d="M 35.2915 22 L 35.0732 22" class="graduation_small"/>
+        <path d="M -1.09149 23 L -0.873191 23" class="graduation_small"/>
+        <path d="M 35.2915 23 L 35.0732 23" class="graduation_small"/>
+        <path d="M -1.09149 24 L -0.873191 24" class="graduation_small"/>
+        <path d="M 35.2915 24 L 35.0732 24" class="graduation_small"/>
+        <path d="M -1.09149 25 L -0.72766 25" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(-1.45532 24.6362) rotate(0) scale(1, -1)">25</text>
+        <path d="M 35.2915 25 L 34.9277 25" class="graduation_medium"/>
+        <path d="M -0.72766 25 L 34.9277 25" class="grid_fives"/>
+        <path d="M -1.09149 26 L -0.873191 26" class="graduation_small"/>
+        <path d="M 35.2915 26 L 35.0732 26" class="graduation_small"/>
+        <path d="M -1.09149 27 L -0.873191 27" class="graduation_small"/>
+        <path d="M 35.2915 27 L 35.0732 27" class="graduation_small"/>
+        <path d="M -1.09149 28 L -0.873191 28" class="graduation_small"/>
+        <path d="M 35.2915 28 L 35.0732 28" class="graduation_small"/>
+        <path d="M -1.09149 29 L -0.873191 29" class="graduation_small"/>
+        <path d="M 35.2915 29 L 35.0732 29" class="graduation_small"/>
+        <path d="M -1.09149 30 L -0.36383 30" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-1.45532 29.6362) rotate(0) scale(1, -1)">30</text>
+        <path d="M 35.2915 30 L 34.5638 30" class="graduation_large"/>
+        <path d="M -0.36383 30 L 34.5638 30" class="grid_tens"/>
+        <path d="M -1.09149 31 L -0.873191 31" class="graduation_small"/>
+        <path d="M 35.2915 31 L 35.0732 31" class="graduation_small"/>
+        <path d="M -1.09149 32 L -0.873191 32" class="graduation_small"/>
+        <path d="M 35.2915 32 L 35.0732 32" class="graduation_small"/>
+        <path d="M -1.09149 33 L -0.873191 33" class="graduation_small"/>
+        <path d="M 35.2915 33 L 35.0732 33" class="graduation_small"/>
+        <path d="M -1.09149 34 L -0.873191 34" class="graduation_small"/>
+        <path d="M 35.2915 34 L 35.0732 34" class="graduation_small"/>
+        <path d="M -1.09149 35 L -0.72766 35" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(-1.45532 34.6362) rotate(0) scale(1, -1)">35</text>
+        <path d="M 35.2915 35 L 34.9277 35" class="graduation_medium"/>
+        <path d="M -0.72766 35 L 34.9277 35" class="grid_fives"/>
+        <path d="M 4 0" id="seg_id17" class="segment path"/>
+        <path d="M 4 0 L 30.2 0" id="seg_id18" class="segment path"/>
+        <path d="M 30.2 0 A 4 4 0 0 1 34.2 4" id="seg_id19" class="segment path"/>
+        <path d="M 34.2 4 L 34.2 30.2" id="seg_id20" class="segment path"/>
+        <path d="M 34.2 30.2 A 4 4 0 0 1 30.2 34.2" id="seg_id21" class="segment path"/>
+        <path d="M 30.2 34.2 L 4 34.2" id="seg_id22" class="segment path"/>
+        <path d="M 4 34.2 A 4 4 0 0 1 0 30.2" id="seg_id23" class="segment path"/>
+        <path d="M 0 30.2 L 0 4" id="seg_id24" class="segment path"/>
+        <path d="M 0 4 A 4 4 0 0 1 4 0" id="seg_id25" class="segment path"/>
+        </g>
+        </svg>
+
+      </div>
+      <div class="buttons-container no-print">
+        <button class="download-button" onclick="downloadSVG('path0', 'anchorscad_path.svg')">Download SVG</button>
+        <button class="download-button" onclick="downloadPNG('path0', 'anchorscad_path.png')">Download PNG</button>
+      </div>
+    </div>
+    <div class="svg-path" id="div1">
+      <div class="svg-container">
+        <svg width="600.0" height="600.0" id="path1" class="svg_path" xmlns="http://www.w3.org/2000/svg">
+        <style>
+        #path1 > g > .shape {
+                    stroke: black;
+                    stroke-width: 0.0398936;
+                    fill: #bfbf10;
+                }
+        #path1 > g > .construction_shape {
+                    stroke: black;
+                    stroke-width: 0.0398936;
+                    fill: None;
+                }
+        #path1 > g > .path {
+                    stroke: black;
+                    stroke-width: 0.0398936;
+                    fill: none;
+                    pointer-events: stroke;
+                }
+        #path1 > g > .construction {
+                    stroke: deepskyblue;
+                    stroke-width: 0.0398936;
+                    fill: none;
+                    pointer-events: stroke;
+                }
+        #path1 > g > .path.selected,
+        #path1 > g > .path.selected:hover {
+                    stroke: green;
+                    stroke-width: 0.172872;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path1 > g > .path:hover {
+                    stroke: red;
+                    stroke-width: 0.119681;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path1 > g > .construction.selected,
+        #path1 > g > .construction.selected:hover {
+                    stroke: purple;
+                    stroke-width: 0.119681;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path1 > g > .construction:hover {
+                    stroke: orange;
+                    stroke-width: 0.0930851;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path1 > g > .dot {
+                    fill: darkgreen;
+                    r: 0.172872;
+                    pointer-events: none;
+                }
+        #path1 > g > .cursor-dot {
+                    fill: yellow;
+                    r: 0.0930851;
+                    pointer-events: none;
+                }
+        #path1 > g > .control-line {
+                    stroke: blue;
+                    stroke-width: 0.0930851;
+                    stroke-dasharray: 0.265957;
+                }
+        #path1 > g > .graduation_small {
+                    stroke: #0000af;
+                    stroke-width: 0.026595744680851064;
+                    fill: none;
+                }
+        #path1 > g > .graduation_medium {
+                    stroke: #0000af;
+                    stroke-width: 0.03989361702127659;
+                    fill: none;
+                }
+        #path1 > g > .graduation_large {
+                    stroke: #0000af;
+                    stroke-width: 0.045212765957446804;
+                    fill: none;
+                }
+        #path1 > g > .grid_fives {
+                    stroke: #7010500f;
+                    stroke-width: 0.026595744680851064;
+                    }
+        #path1 > g > .grid_tens {
+                    stroke: #0070102f;
+                    stroke-width: 0.03989361702127659;
+                    }
+        #path1 > g > .grid_axes {
+                    stroke: #0000ffff;
+                    stroke-width: 0.045212765957446804;
+                    }
+        #path1 > g > text {
+                    fill: #101010;
+                    font-size: 0.026595744680851064em;
+                    }
+        #path1 > g > .frame {
+                    stroke: #00003f;
+                    stroke-width: 0.05319148936170213;
+                    fill: #f7f7f7;
+                }
+        </style>
+        <g transform="matrix(37.6,0,0,-37.6,65,488)">
+        <path d="M -0.398936 11.6489 L 12.8989 11.6489 L 12.8989 -1.64894 L -0.398936 -1.64894 Z" class="frame"/>
+        <path d="M 0 11.383 L 0 -1.38298" class="grid_axes"/>
+        <path d="M -0.132979 0 L 12.633 0" class="grid_axes"/>
+        <path d="M 0 -0.005 L 12.5 -0.005 L 11 3 L 11 7 L 12.5 10.005 L 0 10.005 L 0 -0.005 Z" class="shape"/>
+        <path d="M 0 11.6489 L 0 11.383" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.132979 11.7819) rotate(270) scale(1, -1)">0</text>
+        <path d="M 0 -1.64894 L 0 -1.38298" class="graduation_large"/>
+        <path d="M 0 11.383 L 0 -1.38298" class="grid_tens"/>
+        <path d="M 0.5 11.6489 L 0.5 11.516" class="graduation_medium"/>
+        <path d="M 0.5 -1.64894 L 0.5 -1.51596" class="graduation_medium"/>
+        <path d="M 0.5 11.516 L 0.5 -1.51596" class="grid_fives"/>
+        <path d="M 1 11.6489 L 1 11.383" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(0.867021 11.7819) rotate(270) scale(1, -1)">1</text>
+        <path d="M 1 -1.64894 L 1 -1.38298" class="graduation_large"/>
+        <path d="M 1 11.383 L 1 -1.38298" class="grid_tens"/>
+        <path d="M 1.5 11.6489 L 1.5 11.516" class="graduation_medium"/>
+        <path d="M 1.5 -1.64894 L 1.5 -1.51596" class="graduation_medium"/>
+        <path d="M 1.5 11.516 L 1.5 -1.51596" class="grid_fives"/>
+        <path d="M 2 11.6489 L 2 11.383" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(1.86702 11.7819) rotate(270) scale(1, -1)">2</text>
+        <path d="M 2 -1.64894 L 2 -1.38298" class="graduation_large"/>
+        <path d="M 2 11.383 L 2 -1.38298" class="grid_tens"/>
+        <path d="M 2.5 11.6489 L 2.5 11.516" class="graduation_medium"/>
+        <path d="M 2.5 -1.64894 L 2.5 -1.51596" class="graduation_medium"/>
+        <path d="M 2.5 11.516 L 2.5 -1.51596" class="grid_fives"/>
+        <path d="M 3 11.6489 L 3 11.383" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(2.86702 11.7819) rotate(270) scale(1, -1)">3</text>
+        <path d="M 3 -1.64894 L 3 -1.38298" class="graduation_large"/>
+        <path d="M 3 11.383 L 3 -1.38298" class="grid_tens"/>
+        <path d="M 3.5 11.6489 L 3.5 11.516" class="graduation_medium"/>
+        <path d="M 3.5 -1.64894 L 3.5 -1.51596" class="graduation_medium"/>
+        <path d="M 3.5 11.516 L 3.5 -1.51596" class="grid_fives"/>
+        <path d="M 4 11.6489 L 4 11.383" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(3.86702 11.7819) rotate(270) scale(1, -1)">4</text>
+        <path d="M 4 -1.64894 L 4 -1.38298" class="graduation_large"/>
+        <path d="M 4 11.383 L 4 -1.38298" class="grid_tens"/>
+        <path d="M 4.5 11.6489 L 4.5 11.516" class="graduation_medium"/>
+        <path d="M 4.5 -1.64894 L 4.5 -1.51596" class="graduation_medium"/>
+        <path d="M 4.5 11.516 L 4.5 -1.51596" class="grid_fives"/>
+        <path d="M 5 11.6489 L 5 11.383" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(4.86702 11.7819) rotate(270) scale(1, -1)">5</text>
+        <path d="M 5 -1.64894 L 5 -1.38298" class="graduation_large"/>
+        <path d="M 5 11.383 L 5 -1.38298" class="grid_tens"/>
+        <path d="M 5.5 11.6489 L 5.5 11.516" class="graduation_medium"/>
+        <path d="M 5.5 -1.64894 L 5.5 -1.51596" class="graduation_medium"/>
+        <path d="M 5.5 11.516 L 5.5 -1.51596" class="grid_fives"/>
+        <path d="M 6 11.6489 L 6 11.383" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(5.86702 11.7819) rotate(270) scale(1, -1)">6</text>
+        <path d="M 6 -1.64894 L 6 -1.38298" class="graduation_large"/>
+        <path d="M 6 11.383 L 6 -1.38298" class="grid_tens"/>
+        <path d="M 6.5 11.6489 L 6.5 11.516" class="graduation_medium"/>
+        <path d="M 6.5 -1.64894 L 6.5 -1.51596" class="graduation_medium"/>
+        <path d="M 6.5 11.516 L 6.5 -1.51596" class="grid_fives"/>
+        <path d="M 7 11.6489 L 7 11.383" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(6.86702 11.7819) rotate(270) scale(1, -1)">7</text>
+        <path d="M 7 -1.64894 L 7 -1.38298" class="graduation_large"/>
+        <path d="M 7 11.383 L 7 -1.38298" class="grid_tens"/>
+        <path d="M 7.5 11.6489 L 7.5 11.516" class="graduation_medium"/>
+        <path d="M 7.5 -1.64894 L 7.5 -1.51596" class="graduation_medium"/>
+        <path d="M 7.5 11.516 L 7.5 -1.51596" class="grid_fives"/>
+        <path d="M 8 11.6489 L 8 11.383" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(7.86702 11.7819) rotate(270) scale(1, -1)">8</text>
+        <path d="M 8 -1.64894 L 8 -1.38298" class="graduation_large"/>
+        <path d="M 8 11.383 L 8 -1.38298" class="grid_tens"/>
+        <path d="M 8.5 11.6489 L 8.5 11.516" class="graduation_medium"/>
+        <path d="M 8.5 -1.64894 L 8.5 -1.51596" class="graduation_medium"/>
+        <path d="M 8.5 11.516 L 8.5 -1.51596" class="grid_fives"/>
+        <path d="M 9 11.6489 L 9 11.383" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(8.86702 11.7819) rotate(270) scale(1, -1)">9</text>
+        <path d="M 9 -1.64894 L 9 -1.38298" class="graduation_large"/>
+        <path d="M 9 11.383 L 9 -1.38298" class="grid_tens"/>
+        <path d="M 9.5 11.6489 L 9.5 11.516" class="graduation_medium"/>
+        <path d="M 9.5 -1.64894 L 9.5 -1.51596" class="graduation_medium"/>
+        <path d="M 9.5 11.516 L 9.5 -1.51596" class="grid_fives"/>
+        <path d="M 10 11.6489 L 10 11.383" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(9.86702 11.7819) rotate(270) scale(1, -1)">10</text>
+        <path d="M 10 -1.64894 L 10 -1.38298" class="graduation_large"/>
+        <path d="M 10 11.383 L 10 -1.38298" class="grid_tens"/>
+        <path d="M 10.5 11.6489 L 10.5 11.516" class="graduation_medium"/>
+        <path d="M 10.5 -1.64894 L 10.5 -1.51596" class="graduation_medium"/>
+        <path d="M 10.5 11.516 L 10.5 -1.51596" class="grid_fives"/>
+        <path d="M 11 11.6489 L 11 11.383" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(10.867 11.7819) rotate(270) scale(1, -1)">11</text>
+        <path d="M 11 -1.64894 L 11 -1.38298" class="graduation_large"/>
+        <path d="M 11 11.383 L 11 -1.38298" class="grid_tens"/>
+        <path d="M 11.5 11.6489 L 11.5 11.516" class="graduation_medium"/>
+        <path d="M 11.5 -1.64894 L 11.5 -1.51596" class="graduation_medium"/>
+        <path d="M 11.5 11.516 L 11.5 -1.51596" class="grid_fives"/>
+        <path d="M 12 11.6489 L 12 11.383" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(11.867 11.7819) rotate(270) scale(1, -1)">12</text>
+        <path d="M 12 -1.64894 L 12 -1.38298" class="graduation_large"/>
+        <path d="M 12 11.383 L 12 -1.38298" class="grid_tens"/>
+        <path d="M 12.5 11.6489 L 12.5 11.516" class="graduation_medium"/>
+        <path d="M 12.5 -1.64894 L 12.5 -1.51596" class="graduation_medium"/>
+        <path d="M 12.5 11.516 L 12.5 -1.51596" class="grid_fives"/>
+        <path d="M -0.398936 -1.5 L -0.265957 -1.5" class="graduation_medium"/>
+        <path d="M 12.8989 -1.5 L 12.766 -1.5" class="graduation_medium"/>
+        <path d="M -0.265957 -1.5 L 12.766 -1.5" class="grid_fives"/>
+        <path d="M -0.398936 -1 L -0.132979 -1" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.531915 -1.13298) rotate(0) scale(1, -1)">-1</text>
+        <path d="M 12.8989 -1 L 12.633 -1" class="graduation_large"/>
+        <path d="M -0.132979 -1 L 12.633 -1" class="grid_tens"/>
+        <path d="M -0.398936 -0.5 L -0.265957 -0.5" class="graduation_medium"/>
+        <path d="M 12.8989 -0.5 L 12.766 -0.5" class="graduation_medium"/>
+        <path d="M -0.265957 -0.5 L 12.766 -0.5" class="grid_fives"/>
+        <path d="M -0.398936 0 L -0.132979 0" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.531915 -0.132979) rotate(0) scale(1, -1)">0</text>
+        <path d="M 12.8989 0 L 12.633 0" class="graduation_large"/>
+        <path d="M -0.132979 0 L 12.633 0" class="grid_tens"/>
+        <path d="M -0.398936 0.5 L -0.265957 0.5" class="graduation_medium"/>
+        <path d="M 12.8989 0.5 L 12.766 0.5" class="graduation_medium"/>
+        <path d="M -0.265957 0.5 L 12.766 0.5" class="grid_fives"/>
+        <path d="M -0.398936 1 L -0.132979 1" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.531915 0.867021) rotate(0) scale(1, -1)">1</text>
+        <path d="M 12.8989 1 L 12.633 1" class="graduation_large"/>
+        <path d="M -0.132979 1 L 12.633 1" class="grid_tens"/>
+        <path d="M -0.398936 1.5 L -0.265957 1.5" class="graduation_medium"/>
+        <path d="M 12.8989 1.5 L 12.766 1.5" class="graduation_medium"/>
+        <path d="M -0.265957 1.5 L 12.766 1.5" class="grid_fives"/>
+        <path d="M -0.398936 2 L -0.132979 2" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.531915 1.86702) rotate(0) scale(1, -1)">2</text>
+        <path d="M 12.8989 2 L 12.633 2" class="graduation_large"/>
+        <path d="M -0.132979 2 L 12.633 2" class="grid_tens"/>
+        <path d="M -0.398936 2.5 L -0.265957 2.5" class="graduation_medium"/>
+        <path d="M 12.8989 2.5 L 12.766 2.5" class="graduation_medium"/>
+        <path d="M -0.265957 2.5 L 12.766 2.5" class="grid_fives"/>
+        <path d="M -0.398936 3 L -0.132979 3" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.531915 2.86702) rotate(0) scale(1, -1)">3</text>
+        <path d="M 12.8989 3 L 12.633 3" class="graduation_large"/>
+        <path d="M -0.132979 3 L 12.633 3" class="grid_tens"/>
+        <path d="M -0.398936 3.5 L -0.265957 3.5" class="graduation_medium"/>
+        <path d="M 12.8989 3.5 L 12.766 3.5" class="graduation_medium"/>
+        <path d="M -0.265957 3.5 L 12.766 3.5" class="grid_fives"/>
+        <path d="M -0.398936 4 L -0.132979 4" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.531915 3.86702) rotate(0) scale(1, -1)">4</text>
+        <path d="M 12.8989 4 L 12.633 4" class="graduation_large"/>
+        <path d="M -0.132979 4 L 12.633 4" class="grid_tens"/>
+        <path d="M -0.398936 4.5 L -0.265957 4.5" class="graduation_medium"/>
+        <path d="M 12.8989 4.5 L 12.766 4.5" class="graduation_medium"/>
+        <path d="M -0.265957 4.5 L 12.766 4.5" class="grid_fives"/>
+        <path d="M -0.398936 5 L -0.132979 5" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.531915 4.86702) rotate(0) scale(1, -1)">5</text>
+        <path d="M 12.8989 5 L 12.633 5" class="graduation_large"/>
+        <path d="M -0.132979 5 L 12.633 5" class="grid_tens"/>
+        <path d="M -0.398936 5.5 L -0.265957 5.5" class="graduation_medium"/>
+        <path d="M 12.8989 5.5 L 12.766 5.5" class="graduation_medium"/>
+        <path d="M -0.265957 5.5 L 12.766 5.5" class="grid_fives"/>
+        <path d="M -0.398936 6 L -0.132979 6" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.531915 5.86702) rotate(0) scale(1, -1)">6</text>
+        <path d="M 12.8989 6 L 12.633 6" class="graduation_large"/>
+        <path d="M -0.132979 6 L 12.633 6" class="grid_tens"/>
+        <path d="M -0.398936 6.5 L -0.265957 6.5" class="graduation_medium"/>
+        <path d="M 12.8989 6.5 L 12.766 6.5" class="graduation_medium"/>
+        <path d="M -0.265957 6.5 L 12.766 6.5" class="grid_fives"/>
+        <path d="M -0.398936 7 L -0.132979 7" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.531915 6.86702) rotate(0) scale(1, -1)">7</text>
+        <path d="M 12.8989 7 L 12.633 7" class="graduation_large"/>
+        <path d="M -0.132979 7 L 12.633 7" class="grid_tens"/>
+        <path d="M -0.398936 7.5 L -0.265957 7.5" class="graduation_medium"/>
+        <path d="M 12.8989 7.5 L 12.766 7.5" class="graduation_medium"/>
+        <path d="M -0.265957 7.5 L 12.766 7.5" class="grid_fives"/>
+        <path d="M -0.398936 8 L -0.132979 8" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.531915 7.86702) rotate(0) scale(1, -1)">8</text>
+        <path d="M 12.8989 8 L 12.633 8" class="graduation_large"/>
+        <path d="M -0.132979 8 L 12.633 8" class="grid_tens"/>
+        <path d="M -0.398936 8.5 L -0.265957 8.5" class="graduation_medium"/>
+        <path d="M 12.8989 8.5 L 12.766 8.5" class="graduation_medium"/>
+        <path d="M -0.265957 8.5 L 12.766 8.5" class="grid_fives"/>
+        <path d="M -0.398936 9 L -0.132979 9" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.531915 8.86702) rotate(0) scale(1, -1)">9</text>
+        <path d="M 12.8989 9 L 12.633 9" class="graduation_large"/>
+        <path d="M -0.132979 9 L 12.633 9" class="grid_tens"/>
+        <path d="M -0.398936 9.5 L -0.265957 9.5" class="graduation_medium"/>
+        <path d="M 12.8989 9.5 L 12.766 9.5" class="graduation_medium"/>
+        <path d="M -0.265957 9.5 L 12.766 9.5" class="grid_fives"/>
+        <path d="M -0.398936 10 L -0.132979 10" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.531915 9.86702) rotate(0) scale(1, -1)">10</text>
+        <path d="M 12.8989 10 L 12.633 10" class="graduation_large"/>
+        <path d="M -0.132979 10 L 12.633 10" class="grid_tens"/>
+        <path d="M -0.398936 10.5 L -0.265957 10.5" class="graduation_medium"/>
+        <path d="M 12.8989 10.5 L 12.766 10.5" class="graduation_medium"/>
+        <path d="M -0.265957 10.5 L 12.766 10.5" class="grid_fives"/>
+        <path d="M -0.398936 11 L -0.132979 11" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.531915 10.867) rotate(0) scale(1, -1)">11</text>
+        <path d="M 12.8989 11 L 12.633 11" class="graduation_large"/>
+        <path d="M -0.132979 11 L 12.633 11" class="grid_tens"/>
+        <path d="M -0.398936 11.5 L -0.265957 11.5" class="graduation_medium"/>
+        <path d="M 12.8989 11.5 L 12.766 11.5" class="graduation_medium"/>
+        <path d="M -0.265957 11.5 L 12.766 11.5" class="grid_fives"/>
+        <path d="M 0 -0.005" id="seg_id26" class="segment path"/>
+        <path d="M 0 -0.005 L 12.5 -0.005" id="seg_id27" class="segment path"/>
+        <path d="M 12.5 -0.005 L 11 3" id="seg_id28" class="segment path"/>
+        <path d="M 11 3 L 11 7" id="seg_id29" class="segment path"/>
+        <path d="M 11 7 L 12.5 10.005" id="seg_id30" class="segment path"/>
+        <path d="M 12.5 10.005 L 0 10.005" id="seg_id31" class="segment path"/>
+        <path d="M 0 10.005 L 0 -0.005" id="seg_id32" class="segment path"/>
+        </g>
+        </svg>
+
+      </div>
+      <div class="buttons-container no-print">
+        <button class="download-button" onclick="downloadSVG('path1', 'anchorscad_path.svg')">Download SVG</button>
+        <button class="download-button" onclick="downloadPNG('path1', 'anchorscad_path.png')">Download PNG</button>
+      </div>
+    </div>
+  </div>
+</html>

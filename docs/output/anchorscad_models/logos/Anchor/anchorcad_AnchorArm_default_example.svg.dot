@@ -1,0 +1,8 @@
+digraph default {
+	graph [rankdir=LR]
+	root_27 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_28 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nAnchorArm&quot;; console.log(s); alert(s);" tooltip=AnchorArm]
+	29 [label="temporary\ will\ go" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;temporary\ will\ go&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	root_27 -> default_28
+	default_28 -> 29
+}

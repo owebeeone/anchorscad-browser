@@ -1,0 +1,11 @@
+digraph default {
+    root_599 [label="root"];
+    default_600 [label="default"];
+    inner_601 [label="inner"];
+    outer_602 [label="outer"];
+    blade_hole_603 [label="blade_hole"];
+    root_599 -> default_600;
+    default_600 -> inner_601;
+    default_600 -> outer_602;
+    default_600 -> blade_hole_603;
+}

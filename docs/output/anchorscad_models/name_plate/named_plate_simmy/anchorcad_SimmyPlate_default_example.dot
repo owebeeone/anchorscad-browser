@@ -1,0 +1,17 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    plate_3 [label="plate"];
+    cage_4 [label="cage"];
+    plate_5 [label="plate"];
+    shell_6 [label="shell"];
+    hull_7 [label="hull"];
+    label_8 [label="label"];
+    root_1 -> default_2;
+    default_2 -> plate_3;
+    plate_3 -> cage_4;
+    plate_3 -> plate_5;
+    plate_5 -> shell_6;
+    plate_5 -> hull_7;
+    plate_3 -> label_8;
+}

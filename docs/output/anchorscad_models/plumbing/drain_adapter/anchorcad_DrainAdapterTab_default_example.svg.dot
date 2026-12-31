@@ -1,0 +1,8 @@
+digraph default {
+	graph [rankdir=LR]
+	root_85 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_86 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nDrainAdapterTab&quot;; console.log(s); alert(s);" tooltip=DrainAdapterTab]
+	extrusion_87 [label=extrusion href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;extrusion&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_85 -> default_86
+	default_86 -> extrusion_87
+}

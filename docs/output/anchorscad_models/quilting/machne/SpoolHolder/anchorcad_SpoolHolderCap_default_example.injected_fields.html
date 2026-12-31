@@ -1,0 +1,207 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for SpoolHolderCap</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for SpoolHolderCap</h1>
+            <p>    End caps for spool holder.<br/>    These should fit on the shaft with an interference fit hence the split<br/>    hole on one side to allow for expansion.<br/>    <br/>Args:<br/>    h: Overall height of spool holder.<br/>    shaft_r: Nominal radius of shaft.<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    shrink_r: Shaft radius shrink allowance.<br/>    washer_h: Height of washer component of holder.<br/>    washer_r: Radius of washer component of holder.<br/>    stem_top_rd: Size of outer stem wall.<br/>    stem_base_rd: Size of base of stem wall.<br/>    top_r_delta: Shrink delta for top radius of stem hole.<br/>    slicer_width: Width of split to allow for expansion.<br/>    epsilon: A small number used as a hole extender for eliminating aliasing from floating point noise.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>shaft_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>slicer_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Box'>'>Box</a></td>
+                </tr>
+                
+                <tr>
+                    <td>stem_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>stem_r_base</td>
+                    <td>r_base</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>stem_r_top</td>
+                    <td>r_top</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>top_hole_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>top_hole_r_base</td>
+                    <td>r_base</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>top_hole_r_top</td>
+                    <td>r_top</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>washer_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>washer_hole_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>washer_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

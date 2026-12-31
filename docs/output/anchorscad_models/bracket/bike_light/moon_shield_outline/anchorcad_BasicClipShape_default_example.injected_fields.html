@@ -1,0 +1,266 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for BasicClipShape</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for BasicClipShape</h1>
+            <p>    A basic clip shape .<br/>    <br/>Args:<br/>    h: The depth of the clip.<br/>    n: The number of caps.<br/>    path_h: The height of the path.<br/>    path_d: The depth of the clip.<br/>    path_base_w: The width of the clip at the base.<br/>    path_outer_w: The width at the outer part.<br/>    path_curvature: Relative spline curvature.<br/>    path_outer_lower_w: The width at the lower part.<br/>    path_lower_h: The height of the lower curve<br/>    path_lower_curvature: Relative spline curvature.<br/>    path_separation: The separation between upper and lower.<br/>    path_end_d: The depth of the end.<br/>    path_end_h: The height of the end.<br/>    path_end_w: The width of the end.<br/>    twist: The twist of the extrusion in degrees.<br/>    slices: The number of slices to use for the extrusion if twist is applied.<br/>    scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    path_fn: The number of facets to use for the extrusion.<br/>    use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    profile: Open path of (signed offset, height).<br/>    profile_fn: Sampling resolution for the profile.<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>cap_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.basic.spherical_cap.SphericalCap'>'>SphericalCap</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Sphere'>'>Sphere</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.spherical_cap.SphericalCap'>'>SphericalCap</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Sphere'>'>Sphere</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.spherical_cap.SphericalCap'>'>SphericalCap</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Sphere'>'>Sphere</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.spherical_cap.SphericalCap'>'>SphericalCap</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Sphere'>'>Sphere</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path</td>
+                    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_base_w</td>
+                    <td>base_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_curvature</td>
+                    <td>curvature</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_d</td>
+                    <td>d</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_end_d</td>
+                    <td>end_d</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_end_h</td>
+                    <td>end_h</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_end_w</td>
+                    <td>end_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_lower_curvature</td>
+                    <td>lower_curvature</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_lower_h</td>
+                    <td>lower_h</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_outer_lower_w</td>
+                    <td>outer_lower_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_outer_w</td>
+                    <td>outer_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_separation</td>
+                    <td>separation</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>scale</td>
+                    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>slices</td>
+                    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>twist</td>
+                    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

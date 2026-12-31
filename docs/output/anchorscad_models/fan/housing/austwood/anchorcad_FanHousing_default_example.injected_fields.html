@@ -1,0 +1,1358 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for FanHousing</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for FanHousing</h1>
+            <p>Housing for a austwood centrigulal fan.<br/>Args:<br/>    fan_outside_r: Outer radius<br/>    fan_fan_h: Fan height<br/>    fan_inner_rim_r: Inner radius of top ring<br/>    fan_blade_w: Width of blade ring<br/>    fan_motor_base_offset: height of <br/>    fan_sweep_angle: Angle of the pie slice<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    fan_motor_case_segments: Shape of motor case<br/>    fan_motor_case_angle: The sweep angle to extrude.<br/>    fan_motor_case_convexity: Openscad convexity parameter.<br/>    fan_motor_case_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    fan_motor_case_profile: Open path of (signed offset, angle in degrees).<br/>    fan_motor_case_profile_fn: Sampling resolution for the profile.<br/>    fan_plate_path: Path for fan rotor plate.<br/>    fan_plate_angle: The sweep angle to extrude.<br/>    fan_plate_convexity: Openscad convexity parameter.<br/>    fan_plate_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    fan_plate_profile: Open path of (signed offset, angle in degrees).<br/>    fan_plate_profile_fn: Sampling resolution for the profile.<br/>    gap_small: Small side gap between fan and housing<br/>    gap_large: Large side gap between fan and housing<br/>    gap_vertical: Vertical gap between fan and housing<br/>    wall_thickness: Thickness of wall<br/>    base_thickness: Thickness of base<br/>    base_bevel_radius: Bevel radius of base<br/>    screw_r: Screw radius<br/>    epsilon: A small value to avoid rounding errors<br/>    screw_head_r: Screw head radius<br/>    screw_head_h: Screw head height<br/>    cable_r: Cable hole radius<br/>    mount_screw_r: Mount screw radius<br/>    mount_screw_margin: Mount screw margin<br/>Other args:<br/>    fan_w_centres, fan_w_ground, fan_w_cable, fan_hole_h_delta, fan_motor_case_path_fn, fan_plate_path_fn, hide_cage, base_cage_shape, base_cage_hide_cage, base_cage_cage_name, base_cage_properties, base_profile, cable_channel_box_cage_shape, cable_channel_box_cage_hide_cage, cable_channel_box_cage_cage_name, cable_channel_box_cage_properties, cable_channel_cylinder_cage_shape, cable_channel_cylinder_cage_hide_cage, cable_channel_cylinder_cage_cage_name, cable_channel_cylinder_cage_properties</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>base_bevel_radius</td>
+                    <td>bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_cage_cage_name</td>
+                    <td>cage_cage_name</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cage_name</td>
+                    <td><a href='<function cageof at 0x10aa82ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>base_cage_hide_cage</td>
+                    <td>cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10aa82ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>base_cage_properties</td>
+                    <td>cage_properties</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>properties</td>
+                    <td><a href='<function cageof at 0x10aa82ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>base_cage_shape</td>
+                    <td>cage_shape</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shape</td>
+                    <td><a href='<function cageof at 0x10aa82ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>base_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cable_channel_box_cage_cage_name</td>
+                    <td>box_cage_cage_name</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cage_name</td>
+                    <td><a href='<function cageof at 0x10aa82ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cable_channel_box_cage_hide_cage</td>
+                    <td>box_cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10aa82ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cable_channel_box_cage_properties</td>
+                    <td>box_cage_properties</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>properties</td>
+                    <td><a href='<function cageof at 0x10aa82ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cable_channel_box_cage_shape</td>
+                    <td>box_cage_shape</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shape</td>
+                    <td><a href='<function cageof at 0x10aa82ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cable_channel_cylinder_cage_cage_name</td>
+                    <td>cylinder_cage_cage_name</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cage_name</td>
+                    <td><a href='<function cageof at 0x10aa82ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cable_channel_cylinder_cage_hide_cage</td>
+                    <td>cylinder_cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10aa82ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cable_channel_cylinder_cage_properties</td>
+                    <td>cylinder_cage_properties</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>properties</td>
+                    <td><a href='<function cageof at 0x10aa82ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cable_channel_cylinder_cage_shape</td>
+                    <td>cylinder_cage_shape</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shape</td>
+                    <td><a href='<function cageof at 0x10aa82ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cable_channel_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cable_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.poly_conical.PolyConical'>'>PolyConical</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanRotorPlate'>'>FanRotorPlate</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fan_blade_w</td>
+                    <td>blade_w</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fan_fan_h</td>
+                    <td>fan_h</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_hole_h_delta</td>
+                    <td>hole_h_delta</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hole_h_delta</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_inner_rim_r</td>
+                    <td>inner_rim_r</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fan_motor_base_offset</td>
+                    <td>motor_base_offset</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fan_motor_case_angle</td>
+                    <td>motor_case_angle</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.poly_conical.PolyConical'>'>PolyConical</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_motor_case_convexity</td>
+                    <td>motor_case_convexity</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>convexity</td>
+                    <td><a href='<class 'anchorscad_models.basic.poly_conical.PolyConical'>'>PolyConical</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_motor_case_path_fn</td>
+                    <td>motor_case_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.poly_conical.PolyConical'>'>PolyConical</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_motor_case_profile</td>
+                    <td>motor_case_profile</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.poly_conical.PolyConical'>'>PolyConical</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_motor_case_profile_fn</td>
+                    <td>motor_case_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.poly_conical.PolyConical'>'>PolyConical</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_motor_case_segments</td>
+                    <td>motor_case_segments</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>segments</td>
+                    <td><a href='<class 'anchorscad_models.basic.poly_conical.PolyConical'>'>PolyConical</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_motor_case_use_polyhedrons</td>
+                    <td>motor_case_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.basic.poly_conical.PolyConical'>'>PolyConical</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_outside_r</td>
+                    <td>outside_r</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outside_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_plate_angle</td>
+                    <td>plate_angle</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>plate_angle</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanRotorPlate'>'>FanRotorPlate</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_plate_convexity</td>
+                    <td>plate_convexity</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>plate_convexity</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanRotorPlate'>'>FanRotorPlate</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_plate_path</td>
+                    <td>plate_path</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>plate_path</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanRotorPlate'>'>FanRotorPlate</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_plate_path_fn</td>
+                    <td>plate_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>plate_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanRotorPlate'>'>FanRotorPlate</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_plate_profile</td>
+                    <td>plate_profile</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>plate_profile</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanRotorPlate'>'>FanRotorPlate</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_plate_profile_fn</td>
+                    <td>plate_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>plate_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanRotorPlate'>'>FanRotorPlate</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_plate_use_polyhedrons</td>
+                    <td>plate_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>plate_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanRotorPlate'>'>FanRotorPlate</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_sweep_angle</td>
+                    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_w_cable</td>
+                    <td>w_cable</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w_cable</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.HoleLocations'>'>HoleLocations</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_w_centres</td>
+                    <td>w_centres</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w_centres</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.HoleLocations'>'>HoleLocations</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fan_w_ground</td>
+                    <td>w_ground</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w_ground</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.HoleLocations'>'>HoleLocations</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.poly_conical.PolyConical'>'>PolyConical</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanRotorPlate'>'>FanRotorPlate</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanModel'>'>FanModel</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.poly_conical.PolyConical'>'>PolyConical</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.fan.housing.austwood.FanRotorPlate'>'>FanRotorPlate</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hide_cage</td>
+                    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10aa82ca0>'>cageof</a></td>
+                </tr>
+                
+                <tr>
+                    <td>mount_screw_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>mount_screw_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_head_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_head_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

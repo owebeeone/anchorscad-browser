@@ -1,0 +1,443 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for BoltCover</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for BoltCover</h1>
+            <p>    Battery terminal cover where the terminal is a hex bolt. Has space for<br/>    cables terminating at the battery terminal.<br/>    <br/>Args:<br/>    cover_r_top: Top radius<br/>    cover_r_base: Base radius<br/>    cover_h: Height of cone<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    base_cover_hole_r: Radius of cylinder.<br/>    base_cover_hole_h: Length of cylinder.<br/>    upper_bolt_h: The height of the extrusion.<br/>    upper_bolt_sides: Number of sides of regular prism<br/>    lower_bolt_h: The height of the extrusion.<br/>    lower_bolt_sides: Number of sides of regular prism<br/>    r: Radius of cylinder.<br/>    h: Length of cylinder.<br/>    tie_r: Radius of cylinder.<br/>    tie_h: Length of cylinder.<br/>Other args:<br/>    upper_bolt_head_d, upper_head_turns, lower_bolt_head_d, lower_head_turns, tie_count, epsilon</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>base_cover_hole_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_cover_hole_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cover_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cover_r_base</td>
+                    <td>r_base</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cover_r_top</td>
+                    <td>r_top</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>epsilon</td>
+                    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltCoverHat'>'>BoltCoverHat</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltCoverHat'>'>BoltCoverHat</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltHeadRecess'>'>BoltHeadRecess</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.regular_prism.RegularPrism'>'>RegularPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltHeadRecess'>'>BoltHeadRecess</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.regular_prism.RegularPrism'>'>RegularPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltCoverHat'>'>BoltCoverHat</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltCoverHat'>'>BoltCoverHat</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltCoverHat'>'>BoltCoverHat</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lower_bolt_h</td>
+                    <td>bolt_h</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltHeadRecess'>'>BoltHeadRecess</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.basic.regular_prism.RegularPrism'>'>RegularPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lower_bolt_head_d</td>
+                    <td>bolt_head_d</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltHeadRecess'>'>BoltHeadRecess</a></td>
+                </tr>
+                
+                <tr>
+                    <td>lower_bolt_sides</td>
+                    <td>bolt_sides</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltHeadRecess'>'>BoltHeadRecess</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nsides</td>
+                    <td><a href='<class 'anchorscad_models.basic.regular_prism.RegularPrism'>'>RegularPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nsides</td>
+                    <td><a href='<function regular_polygon at 0x1108e16c0>'>regular_polygon</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lower_head_turns</td>
+                    <td>head_turns</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltHeadRecess'>'>BoltHeadRecess</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltCoverHat'>'>BoltCoverHat</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>tie_count</td>
+                    <td>tie_count</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltCoverHat'>'>BoltCoverHat</a></td>
+                </tr>
+                
+                <tr>
+                    <td>tie_h</td>
+                    <td>tie_h</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltCoverHat'>'>BoltCoverHat</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>tie_r</td>
+                    <td>tie_r</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltCoverHat'>'>BoltCoverHat</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>upper_bolt_h</td>
+                    <td>bolt_h</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltHeadRecess'>'>BoltHeadRecess</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.basic.regular_prism.RegularPrism'>'>RegularPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>upper_bolt_head_d</td>
+                    <td>bolt_head_d</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltHeadRecess'>'>BoltHeadRecess</a></td>
+                </tr>
+                
+                <tr>
+                    <td>upper_bolt_sides</td>
+                    <td>bolt_sides</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltHeadRecess'>'>BoltHeadRecess</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nsides</td>
+                    <td><a href='<class 'anchorscad_models.basic.regular_prism.RegularPrism'>'>RegularPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nsides</td>
+                    <td><a href='<function regular_polygon at 0x1108e16c0>'>regular_polygon</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>upper_head_turns</td>
+                    <td>head_turns</td>
+                    <td><a href='<class 'anchorscad_models.covers.bolt_cover.BoltHeadRecess'>'>BoltHeadRecess</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

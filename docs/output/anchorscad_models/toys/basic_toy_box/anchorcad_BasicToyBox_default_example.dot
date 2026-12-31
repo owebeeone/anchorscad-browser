@@ -1,0 +1,13 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    box_3 [label="box"];
+    shell_4 [label="shell"];
+    hull_5 [label="hull"];
+    text_6 [label="text"];
+    root_1 -> default_2;
+    default_2 -> box_3;
+    box_3 -> shell_4;
+    box_3 -> hull_5;
+    default_2 -> text_6;
+}

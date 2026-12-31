@@ -1,0 +1,23 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    outer_3 [label="outer"];
+    inner_4 [label="inner"];
+    key_5 [label="key"];
+    wing_6 [label="\('wing',\ 0\)"];
+    lhs_7 [label="lhs"];
+    rhs_8 [label="rhs"];
+    wing_9 [label="\('wing',\ 1\)"];
+    lhs_10 [label="lhs"];
+    rhs_11 [label="rhs"];
+    root_1 -> default_2;
+    default_2 -> outer_3;
+    default_2 -> inner_4;
+    default_2 -> key_5;
+    default_2 -> wing_6;
+    wing_6 -> lhs_7;
+    wing_6 -> rhs_8;
+    default_2 -> wing_9;
+    wing_9 -> lhs_10;
+    wing_9 -> rhs_11;
+}

@@ -1,0 +1,13 @@
+digraph mirror_adjuster {
+    root_397 [label="root"];
+    mirror_adjuster_398 [label="mirror_adjuster"];
+    adjuster_399 [label="adjuster"];
+    inner_400 [label="inner"];
+    outer_401 [label="outer"];
+    blade_hole_402 [label="blade_hole"];
+    root_397 -> mirror_adjuster_398;
+    mirror_adjuster_398 -> adjuster_399;
+    adjuster_399 -> inner_400;
+    adjuster_399 -> outer_401;
+    adjuster_399 -> blade_hole_402;
+}

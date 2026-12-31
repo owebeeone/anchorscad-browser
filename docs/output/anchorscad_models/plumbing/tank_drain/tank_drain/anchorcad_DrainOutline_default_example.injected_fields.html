@@ -1,0 +1,153 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for DrainOutline</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for DrainOutline</h1>
+            <p>Model of the drain to be used as an outline for inserts.<br/>    <br/>Args:<br/>    r_flange: Outer radius of drain<br/>    r_flange_inner_flat: Flat component of inner flange<br/>    r_flange_inner: Inner radius of drain<br/>    h_flange_inner: Height of flange<br/>    r_drain_inner: Inner radius of drain<br/>    h_drain_inner: Height of drain<br/>    r_drain_lip: Radius of drain lip<br/>    h_small_drain: Height of small drain<br/>    t_flange: Thickness of flange<br/>    drain_outline_angle: The sweep angle to extrude.<br/>    drain_outline_convexity: Openscad convexity parameter.<br/>    fn: Number of facets for the linear extrusion<br/>    drain_outline_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    drain_outline_profile: Open path of (signed offset, angle in degrees).<br/>    drain_outline_profile_fn: Sampling resolution for the profile.<br/>Other args:<br/>    drain_outline_path_fn, fa, fs</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>drain_outline_angle</td>
+                    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>drain_outline_convexity</td>
+                    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>drain_outline_path</td>
+                    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>drain_outline_path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>drain_outline_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>drain_outline_profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>drain_outline_use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h_drain_inner</td>
+                    <td>h_drain_inner</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainProfile'>'>DrainProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h_flange_inner</td>
+                    <td>h_flange_inner</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainProfile'>'>DrainProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h_small_drain</td>
+                    <td>h_small_drain</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainProfile'>'>DrainProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_drain_inner</td>
+                    <td>r_drain_inner</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainProfile'>'>DrainProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_drain_lip</td>
+                    <td>r_drain_lip</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainProfile'>'>DrainProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_flange</td>
+                    <td>r_flange</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainProfile'>'>DrainProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_flange_inner</td>
+                    <td>r_flange_inner</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainProfile'>'>DrainProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_flange_inner_flat</td>
+                    <td>r_flange_inner_flat</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainProfile'>'>DrainProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>t_flange</td>
+                    <td>t_flange</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainProfile'>'>DrainProfile</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

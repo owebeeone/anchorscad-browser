@@ -1,0 +1,17 @@
+digraph default {
+    root_42 [label="root"];
+    default_43 [label="default"];
+    bolt_head_44 [label="\('bolt_head',\ 0\)"];
+    prism_45 [label="prism"];
+    bolt_head_46 [label="\('bolt_head',\ 1\)"];
+    prism_47 [label="prism"];
+    bolt_head_48 [label="\('bolt_head',\ 2\)"];
+    prism_49 [label="prism"];
+    root_42 -> default_43;
+    default_43 -> bolt_head_44;
+    bolt_head_44 -> prism_45;
+    default_43 -> bolt_head_46;
+    bolt_head_46 -> prism_47;
+    default_43 -> bolt_head_48;
+    bolt_head_48 -> prism_49;
+}

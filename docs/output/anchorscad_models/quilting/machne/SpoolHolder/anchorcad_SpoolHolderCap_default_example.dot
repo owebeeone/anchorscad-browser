@@ -1,0 +1,17 @@
+digraph default {
+    root_10 [label="root"];
+    default_11 [label="default"];
+    shaft_cage_12 [label="shaft_cage"];
+    washer_13 [label="washer"];
+    washer_hole_14 [label="washer_hole"];
+    stem_15 [label="stem"];
+    top_hole_16 [label="top_hole"];
+    slicer_17 [label="slicer"];
+    root_10 -> default_11;
+    default_11 -> shaft_cage_12;
+    default_11 -> washer_13;
+    default_11 -> washer_hole_14;
+    default_11 -> stem_15;
+    default_11 -> top_hole_16;
+    default_11 -> slicer_17;
+}

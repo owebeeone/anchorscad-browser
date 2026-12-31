@@ -1,0 +1,195 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for FibreOpticLampLargeLens</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for FibreOpticLampLargeLens</h1>
+            <p>    A place for a lens for the fibre optic lamp.<br/>    <br/>Args:<br/>    lge_inner_lens_hole_r: Radius of the innerlens hole<br/>    lge_inner_lens_hole_h: Length of cylinder.<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    lge_outer_lens_hole_r: Radius of the innerlens hole<br/>    lge_outer_lens_hole_h: Height of the outer lens hole<br/>    wing_w_tag: Width of tag<br/>    wing_h_tag: Height of tag<br/>    wing_w_shelf: Width of shelf<br/>    wing_h_stem: Height of stem<br/>    wing_h: Width of wing<br/>    wing_twist: The twist of the extrusion in degrees.<br/>    wing_slices: The number of slices to use for the extrusion if twist is applied.<br/>    wing_scale: The scale of the extrusion in X and Y.<br/>    wing_path_fn: The number of facets to use for the extrusion.<br/>    wing_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    wing_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    wing_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    wing_profile: Open path of (signed offset, height).<br/>    wing_profile_fn: Sampling resolution for the profile.<br/>    epsilon: Small offset to avoid z-fighting</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>lge_inner_lens_hole_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>lge_inner_lens_hole_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>lge_outer_lens_hole_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>lge_outer_lens_hole_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_h_stem</td>
+                    <td>h_stem</td>
+                    <td><a href='<class 'anchorscad_models.toys.fibre_optic_lamp_base.WingProfileBuilder'>'>WingProfileBuilder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_h_tag</td>
+                    <td>h_tag</td>
+                    <td><a href='<class 'anchorscad_models.toys.fibre_optic_lamp_base.WingProfileBuilder'>'>WingProfileBuilder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_path</td>
+                    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_scale</td>
+                    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_slices</td>
+                    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_twist</td>
+                    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_w_shelf</td>
+                    <td>w_shelf</td>
+                    <td><a href='<class 'anchorscad_models.toys.fibre_optic_lamp_base.WingProfileBuilder'>'>WingProfileBuilder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wing_w_tag</td>
+                    <td>w_tag</td>
+                    <td><a href='<class 'anchorscad_models.toys.fibre_optic_lamp_base.WingProfileBuilder'>'>WingProfileBuilder</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

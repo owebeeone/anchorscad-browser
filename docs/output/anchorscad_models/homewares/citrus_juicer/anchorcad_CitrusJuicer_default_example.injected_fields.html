@@ -1,0 +1,424 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for CitrusJuicer</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for CitrusJuicer</h1>
+            <p>    A functional citrus juicer designed for 3D printing as one piece.<br/>    <br/>Args:<br/>    bowl_r: Radius of the main juice bowl in mm<br/>    bowl_h: Total height of bowl walls in mm<br/>    bowl_depth: Depth of the juice bowl in mm<br/>    wall_thickness: Thickness of bowl walls in mm<br/>    base_r: Radius of the base for stability in mm<br/>    base_h: Height of the base in mm<br/>    cavity_r: Radius of the bowl cavity in mm<br/>    cavity_h: Height of the bowl cavity in mm<br/>    spout_size: Size of the pouring spout (length, width, height) in mm<br/>    channel_size: Size of the spout channel (length, width, height) in mm<br/>    fn: Number of facets for cylinders<br/>    fs: Minimum facet size<br/>    fa: Minimum facet angle<br/>    bump_fn: Number of facets for bumps (lower for performance)<br/>    num_height_levels: Number of height levels for bumps<br/>    bumps_per_level: Number of spherical bumps on the reamer<br/>    bump_r: Radius of texture bumps in mm<br/>    h: Height of the reamer in mm<br/>    r: Base radius of the reamer profile in mm (actual max may vary with spline)<br/>    taper_slope: Taper control at base in mm<br/>    height_slope: Height slope control at top in mm<br/>    cv_len: Control vector lengths for spline (start, end)<br/>    reamer_angle: The sweep angle to extrude.<br/>    reamer_convexity: Openscad convexity parameter.<br/>    reamer_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    reamer_profile: Open path of (signed offset, angle in degrees).<br/>    reamer_profile_fn: Sampling resolution for the profile.<br/>Other args:<br/>    reamer_path_fn</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>base_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>bowl_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>bowl_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>bump_fn</td>
+                    <td>bump_fn</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Sphere'>'>Sphere</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bump_r</td>
+                    <td>bump_r</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                <tr>
+                    <td>bumps_per_level</td>
+                    <td>bumps_per_level</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cavity_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cavity_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>channel_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Box'>'>Box</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cv_len</td>
+                    <td>cv_len</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cv_len</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerPath'>'>ReamerPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Sphere'>'>Sphere</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Sphere'>'>Sphere</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerPath'>'>ReamerPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>height_slope</td>
+                    <td>height_slope</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>height_slope</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerPath'>'>ReamerPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>num_height_levels</td>
+                    <td>num_height_levels</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerPath'>'>ReamerPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>reamer_angle</td>
+                    <td>reamer_angle</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>reamer_convexity</td>
+                    <td>reamer_convexity</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>reamer_path_fn</td>
+                    <td>reamer_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>reamer_profile</td>
+                    <td>reamer_profile</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>reamer_profile_fn</td>
+                    <td>reamer_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>reamer_use_polyhedrons</td>
+                    <td>reamer_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>spout_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Box'>'>Box</a></td>
+                </tr>
+                
+                <tr>
+                    <td>taper_slope</td>
+                    <td>taper_slope</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerOnly'>'>ReamerOnly</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>taper_slope</td>
+                    <td><a href='<class 'anchorscad_models.homewares.citrus_juicer.ReamerPath'>'>ReamerPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

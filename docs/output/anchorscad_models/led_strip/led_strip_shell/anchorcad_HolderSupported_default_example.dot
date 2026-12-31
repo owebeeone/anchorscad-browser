@@ -1,0 +1,13 @@
+digraph default {
+    root_4 [label="root"];
+    default_5 [label="default"];
+    holder_supported_6 [label="holder_supported"];
+    holder_outline_7 [label="holder_outline"];
+    lens_outline_8 [label="lens_outline"];
+    strip_outline_9 [label="strip_outline"];
+    root_4 -> default_5;
+    default_5 -> holder_supported_6;
+    holder_supported_6 -> holder_outline_7;
+    default_5 -> lens_outline_8;
+    lens_outline_8 -> strip_outline_9;
+}

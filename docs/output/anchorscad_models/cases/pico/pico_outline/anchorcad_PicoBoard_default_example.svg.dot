@@ -1,0 +1,560 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nPicoBoard&quot;; console.log(s); alert(s);" tooltip=PicoBoard]
+	board_3 [label=board href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;board&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_4 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;board&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_5 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;board&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	mount_hole_6 [label="\('mount_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;mount_hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_7 [label="\('mount_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;mount_hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_8 [label="\('mount_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;mount_hole&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_9 [label="\('mount_hole',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;mount_hole&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	usb_10 [label=usb href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;usb&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	bootsel_11 [label=bootsel href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;bootsel&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	rp2040_12 [label=rp2040 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;rp2040&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	flash_13 [label=flash href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flash&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	crystal_14 [label=crystal href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;crystal&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	regulator_15 [label=regulator href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;regulator&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	inductor_16 [label=inductor href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;inductor&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	diode_17 [label=diode href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;diode&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	input_capacitor_18 [label=input_capacitor href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;input_capacitor&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	output_capacitor_19 [label=output_capacitor href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;output_capacitor&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	led_20 [label=led href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;led&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_21 [label="\('pad',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 1\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_22 [label="\('pad_end',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_23 [label="\('pin',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_24 [label="\('castellation',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_25 [label="\('pad',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 2\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_26 [label="\('pad_end',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_27 [label="\('pin',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_28 [label="\('castellation',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_29 [label="\('pad',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 3\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pin_30 [label="\('pin',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_31 [label="\('castellation',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_32 [label="\('pad',\ 4\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 4\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_33 [label="\('pad_end',\ 4\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 4\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_34 [label="\('pin',\ 4\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 4\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_35 [label="\('castellation',\ 4\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 4\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_36 [label="\('pad',\ 5\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 5\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_37 [label="\('pad_end',\ 5\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 5\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_38 [label="\('pin',\ 5\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 5\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_39 [label="\('castellation',\ 5\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 5\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_40 [label="\('pad',\ 6\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 6\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_41 [label="\('pad_end',\ 6\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 6\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_42 [label="\('pin',\ 6\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 6\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_43 [label="\('castellation',\ 6\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 6\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_44 [label="\('pad',\ 7\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 7\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_45 [label="\('pad_end',\ 7\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 7\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_46 [label="\('pin',\ 7\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 7\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_47 [label="\('castellation',\ 7\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 7\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_48 [label="\('pad',\ 8\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 8\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pin_49 [label="\('pin',\ 8\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 8\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_50 [label="\('castellation',\ 8\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 8\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_51 [label="\('pad',\ 9\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 9\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_52 [label="\('pad_end',\ 9\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 9\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_53 [label="\('pin',\ 9\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 9\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_54 [label="\('castellation',\ 9\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 9\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_55 [label="\('pad',\ 10\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 10\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_56 [label="\('pad_end',\ 10\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 10\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_57 [label="\('pin',\ 10\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 10\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_58 [label="\('castellation',\ 10\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 10\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_59 [label="\('pad',\ 11\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 11\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_60 [label="\('pad_end',\ 11\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 11\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_61 [label="\('pin',\ 11\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 11\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_62 [label="\('castellation',\ 11\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 11\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_63 [label="\('pad',\ 12\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 12\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_64 [label="\('pad_end',\ 12\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 12\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_65 [label="\('pin',\ 12\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 12\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_66 [label="\('castellation',\ 12\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 12\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_67 [label="\('pad',\ 13\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 13\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pin_68 [label="\('pin',\ 13\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 13\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_69 [label="\('castellation',\ 13\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 13\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_70 [label="\('pad',\ 14\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 14\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_71 [label="\('pad_end',\ 14\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 14\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_72 [label="\('pin',\ 14\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 14\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_73 [label="\('castellation',\ 14\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 14\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_74 [label="\('pad',\ 15\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 15\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_75 [label="\('pad_end',\ 15\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 15\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_76 [label="\('pin',\ 15\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 15\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_77 [label="\('castellation',\ 15\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 15\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_78 [label="\('pad',\ 16\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 16\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_79 [label="\('pad_end',\ 16\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 16\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_80 [label="\('pin',\ 16\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 16\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_81 [label="\('castellation',\ 16\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 16\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_82 [label="\('pad',\ 17\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 17\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_83 [label="\('pad_end',\ 17\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 17\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_84 [label="\('pin',\ 17\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 17\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_85 [label="\('castellation',\ 17\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 17\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_86 [label="\('pad',\ 18\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 18\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pin_87 [label="\('pin',\ 18\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 18\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_88 [label="\('castellation',\ 18\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 18\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_89 [label="\('pad',\ 19\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 19\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_90 [label="\('pad_end',\ 19\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 19\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_91 [label="\('pin',\ 19\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 19\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_92 [label="\('castellation',\ 19\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 19\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_93 [label="\('pad',\ 20\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 20\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_94 [label="\('pad_end',\ 20\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 20\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_95 [label="\('pin',\ 20\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 20\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_96 [label="\('castellation',\ 20\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 20\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_97 [label="\('pad',\ 21\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 21\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_98 [label="\('pad_end',\ 21\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 21\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_99 [label="\('pin',\ 21\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 21\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_100 [label="\('castellation',\ 21\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 21\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_101 [label="\('pad',\ 22\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 22\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_102 [label="\('pad_end',\ 22\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 22\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_103 [label="\('pin',\ 22\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 22\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_104 [label="\('castellation',\ 22\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 22\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_105 [label="\('pad',\ 23\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 23\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pin_106 [label="\('pin',\ 23\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 23\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_107 [label="\('castellation',\ 23\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 23\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_108 [label="\('pad',\ 24\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 24\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_109 [label="\('pad_end',\ 24\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 24\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_110 [label="\('pin',\ 24\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 24\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_111 [label="\('castellation',\ 24\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 24\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_112 [label="\('pad',\ 25\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 25\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_113 [label="\('pad_end',\ 25\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 25\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_114 [label="\('pin',\ 25\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 25\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_115 [label="\('castellation',\ 25\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 25\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_116 [label="\('pad',\ 26\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 26\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_117 [label="\('pad_end',\ 26\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 26\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_118 [label="\('pin',\ 26\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 26\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_119 [label="\('castellation',\ 26\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 26\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_120 [label="\('pad',\ 27\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 27\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_121 [label="\('pad_end',\ 27\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 27\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_122 [label="\('pin',\ 27\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 27\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_123 [label="\('castellation',\ 27\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 27\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_124 [label="\('pad',\ 28\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 28\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pin_125 [label="\('pin',\ 28\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 28\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_126 [label="\('castellation',\ 28\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 28\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_127 [label="\('pad',\ 29\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 29\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_128 [label="\('pad_end',\ 29\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 29\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_129 [label="\('pin',\ 29\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 29\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_130 [label="\('castellation',\ 29\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 29\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_131 [label="\('pad',\ 30\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 30\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_132 [label="\('pad_end',\ 30\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 30\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_133 [label="\('pin',\ 30\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 30\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_134 [label="\('castellation',\ 30\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 30\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_135 [label="\('pad',\ 31\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 31\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_136 [label="\('pad_end',\ 31\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 31\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_137 [label="\('pin',\ 31\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 31\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_138 [label="\('castellation',\ 31\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 31\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_139 [label="\('pad',\ 32\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 32\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_140 [label="\('pad_end',\ 32\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 32\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_141 [label="\('pin',\ 32\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 32\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_142 [label="\('castellation',\ 32\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 32\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_143 [label="\('pad',\ 33\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 33\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pin_144 [label="\('pin',\ 33\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 33\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_145 [label="\('castellation',\ 33\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 33\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_146 [label="\('pad',\ 34\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 34\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_147 [label="\('pad_end',\ 34\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 34\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_148 [label="\('pin',\ 34\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 34\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_149 [label="\('castellation',\ 34\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 34\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_150 [label="\('pad',\ 35\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 35\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_151 [label="\('pad_end',\ 35\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 35\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_152 [label="\('pin',\ 35\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 35\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_153 [label="\('castellation',\ 35\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 35\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_154 [label="\('pad',\ 36\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 36\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_155 [label="\('pad_end',\ 36\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 36\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_156 [label="\('pin',\ 36\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 36\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_157 [label="\('castellation',\ 36\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 36\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_158 [label="\('pad',\ 37\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 37\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_159 [label="\('pad_end',\ 37\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 37\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_160 [label="\('pin',\ 37\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 37\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_161 [label="\('castellation',\ 37\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 37\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_162 [label="\('pad',\ 38\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 38\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pin_163 [label="\('pin',\ 38\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 38\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_164 [label="\('castellation',\ 38\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 38\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_165 [label="\('pad',\ 39\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 39\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_166 [label="\('pad_end',\ 39\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 39\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_167 [label="\('pin',\ 39\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 39\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_168 [label="\('castellation',\ 39\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 39\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_169 [label="\('pad',\ 40\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 40\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_170 [label="\('pad_end',\ 40\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 40\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_171 [label="\('pin',\ 40\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 40\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_172 [label="\('castellation',\ 40\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 40\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_173 [label="\('pad',\ 41\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 41\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_174 [label="\('pad_end',\ 41\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 41\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_175 [label="\('pin',\ 41\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 41\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_176 [label="\('castellation',\ 41\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 41\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_177 [label="\('pad',\ 42\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 42\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pin_178 [label="\('pin',\ 42\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 42\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_179 [label="\('castellation',\ 42\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 42\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pad_180 [label="\('pad',\ 43\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad&#x27;,\ 43\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pad_end_181 [label="\('pad_end',\ 43\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pad_end&#x27;,\ 43\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pin_182 [label="\('pin',\ 43\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pin&#x27;,\ 43\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	castellation_183 [label="\('castellation',\ 43\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;castellation&#x27;,\ 43\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	184 [label="\('mount_hole',\ 0\),\ 'top',\ " href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_185 [label=coords href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_186 [label=origin href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_187 [label=x_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_188 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_189 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_190 [label=y_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_191 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_192 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_193 [label=z_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_194 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_195 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_196 [label=x href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_197 [label=y href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_198 [label=z href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_199 [label=label href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	200 [label="\('mount_hole',\ 1\),\ 'top',\ " href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_201 [label=coords href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_202 [label=origin href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_203 [label=x_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_204 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_205 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_206 [label=y_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_207 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_208 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_209 [label=z_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_210 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_211 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_212 [label=x href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_213 [label=y href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_214 [label=z href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_215 [label=label href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	216 [label="\('mount_hole',\ 2\),\ 'top',\ " href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_217 [label=coords href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_218 [label=origin href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_219 [label=x_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_220 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_221 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_222 [label=y_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_223 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_224 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_225 [label=z_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_226 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_227 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_228 [label=x href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_229 [label=y href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_230 [label=z href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_231 [label=label href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	232 [label="\('mount_hole',\ 3\),\ 'top',\ " href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_233 [label=coords href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_234 [label=origin href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_235 [label=x_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_236 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_237 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_238 [label=y_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_239 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_240 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_241 [label=z_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_242 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_243 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_244 [label=x href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_245 [label=y href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_246 [label=z href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_247 [label=label href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	248 [label="'usb',\ 'face_centre',\ 3,\ " href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_249 [label=coords href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_250 [label=origin href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_251 [label=x_arrow href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_252 [label=stem href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_253 [label=head href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_254 [label=y_arrow href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_255 [label=stem href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_256 [label=head href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_257 [label=z_arrow href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_258 [label=stem href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_259 [label=head href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_260 [label=x href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_261 [label=y href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_262 [label=z href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_263 [label=label href="javascript:s=&quot;\(&quot;&#x27;usb&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	264 [label="'bootsel',\ 'face_centre',\ 4,\ " href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_265 [label=coords href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_266 [label=origin href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_267 [label=x_arrow href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_268 [label=stem href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_269 [label=head href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_270 [label=y_arrow href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_271 [label=stem href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_272 [label=head href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_273 [label=z_arrow href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_274 [label=stem href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_275 [label=head href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_276 [label=x href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_277 [label=y href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_278 [label=z href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_279 [label=label href="javascript:s=&quot;\(&quot;&#x27;bootsel&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_1 -> default_2
+	default_2 -> board_3
+	board_3 -> shell_4
+	board_3 -> hull_5
+	default_2 -> mount_hole_6
+	default_2 -> mount_hole_7
+	default_2 -> mount_hole_8
+	default_2 -> mount_hole_9
+	default_2 -> usb_10
+	default_2 -> bootsel_11
+	default_2 -> rp2040_12
+	default_2 -> flash_13
+	default_2 -> crystal_14
+	default_2 -> regulator_15
+	default_2 -> inductor_16
+	default_2 -> diode_17
+	default_2 -> input_capacitor_18
+	default_2 -> output_capacitor_19
+	default_2 -> led_20
+	default_2 -> pad_21
+	default_2 -> pad_end_22
+	default_2 -> pin_23
+	default_2 -> castellation_24
+	default_2 -> pad_25
+	default_2 -> pad_end_26
+	default_2 -> pin_27
+	default_2 -> castellation_28
+	default_2 -> pad_29
+	default_2 -> pin_30
+	default_2 -> castellation_31
+	default_2 -> pad_32
+	default_2 -> pad_end_33
+	default_2 -> pin_34
+	default_2 -> castellation_35
+	default_2 -> pad_36
+	default_2 -> pad_end_37
+	default_2 -> pin_38
+	default_2 -> castellation_39
+	default_2 -> pad_40
+	default_2 -> pad_end_41
+	default_2 -> pin_42
+	default_2 -> castellation_43
+	default_2 -> pad_44
+	default_2 -> pad_end_45
+	default_2 -> pin_46
+	default_2 -> castellation_47
+	default_2 -> pad_48
+	default_2 -> pin_49
+	default_2 -> castellation_50
+	default_2 -> pad_51
+	default_2 -> pad_end_52
+	default_2 -> pin_53
+	default_2 -> castellation_54
+	default_2 -> pad_55
+	default_2 -> pad_end_56
+	default_2 -> pin_57
+	default_2 -> castellation_58
+	default_2 -> pad_59
+	default_2 -> pad_end_60
+	default_2 -> pin_61
+	default_2 -> castellation_62
+	default_2 -> pad_63
+	default_2 -> pad_end_64
+	default_2 -> pin_65
+	default_2 -> castellation_66
+	default_2 -> pad_67
+	default_2 -> pin_68
+	default_2 -> castellation_69
+	default_2 -> pad_70
+	default_2 -> pad_end_71
+	default_2 -> pin_72
+	default_2 -> castellation_73
+	default_2 -> pad_74
+	default_2 -> pad_end_75
+	default_2 -> pin_76
+	default_2 -> castellation_77
+	default_2 -> pad_78
+	default_2 -> pad_end_79
+	default_2 -> pin_80
+	default_2 -> castellation_81
+	default_2 -> pad_82
+	default_2 -> pad_end_83
+	default_2 -> pin_84
+	default_2 -> castellation_85
+	default_2 -> pad_86
+	default_2 -> pin_87
+	default_2 -> castellation_88
+	default_2 -> pad_89
+	default_2 -> pad_end_90
+	default_2 -> pin_91
+	default_2 -> castellation_92
+	default_2 -> pad_93
+	default_2 -> pad_end_94
+	default_2 -> pin_95
+	default_2 -> castellation_96
+	default_2 -> pad_97
+	default_2 -> pad_end_98
+	default_2 -> pin_99
+	default_2 -> castellation_100
+	default_2 -> pad_101
+	default_2 -> pad_end_102
+	default_2 -> pin_103
+	default_2 -> castellation_104
+	default_2 -> pad_105
+	default_2 -> pin_106
+	default_2 -> castellation_107
+	default_2 -> pad_108
+	default_2 -> pad_end_109
+	default_2 -> pin_110
+	default_2 -> castellation_111
+	default_2 -> pad_112
+	default_2 -> pad_end_113
+	default_2 -> pin_114
+	default_2 -> castellation_115
+	default_2 -> pad_116
+	default_2 -> pad_end_117
+	default_2 -> pin_118
+	default_2 -> castellation_119
+	default_2 -> pad_120
+	default_2 -> pad_end_121
+	default_2 -> pin_122
+	default_2 -> castellation_123
+	default_2 -> pad_124
+	default_2 -> pin_125
+	default_2 -> castellation_126
+	default_2 -> pad_127
+	default_2 -> pad_end_128
+	default_2 -> pin_129
+	default_2 -> castellation_130
+	default_2 -> pad_131
+	default_2 -> pad_end_132
+	default_2 -> pin_133
+	default_2 -> castellation_134
+	default_2 -> pad_135
+	default_2 -> pad_end_136
+	default_2 -> pin_137
+	default_2 -> castellation_138
+	default_2 -> pad_139
+	default_2 -> pad_end_140
+	default_2 -> pin_141
+	default_2 -> castellation_142
+	default_2 -> pad_143
+	default_2 -> pin_144
+	default_2 -> castellation_145
+	default_2 -> pad_146
+	default_2 -> pad_end_147
+	default_2 -> pin_148
+	default_2 -> castellation_149
+	default_2 -> pad_150
+	default_2 -> pad_end_151
+	default_2 -> pin_152
+	default_2 -> castellation_153
+	default_2 -> pad_154
+	default_2 -> pad_end_155
+	default_2 -> pin_156
+	default_2 -> castellation_157
+	default_2 -> pad_158
+	default_2 -> pad_end_159
+	default_2 -> pin_160
+	default_2 -> castellation_161
+	default_2 -> pad_162
+	default_2 -> pin_163
+	default_2 -> castellation_164
+	default_2 -> pad_165
+	default_2 -> pad_end_166
+	default_2 -> pin_167
+	default_2 -> castellation_168
+	default_2 -> pad_169
+	default_2 -> pad_end_170
+	default_2 -> pin_171
+	default_2 -> castellation_172
+	default_2 -> pad_173
+	default_2 -> pad_end_174
+	default_2 -> pin_175
+	default_2 -> castellation_176
+	default_2 -> pad_177
+	default_2 -> pin_178
+	default_2 -> castellation_179
+	default_2 -> pad_180
+	default_2 -> pad_end_181
+	default_2 -> pin_182
+	default_2 -> castellation_183
+	root_1 -> 184
+	184 -> coords_185
+	coords_185 -> origin_186
+	coords_185 -> x_arrow_187
+	x_arrow_187 -> stem_188
+	x_arrow_187 -> head_189
+	coords_185 -> y_arrow_190
+	y_arrow_190 -> stem_191
+	y_arrow_190 -> head_192
+	coords_185 -> z_arrow_193
+	z_arrow_193 -> stem_194
+	z_arrow_193 -> head_195
+	184 -> x_196
+	184 -> y_197
+	184 -> z_198
+	184 -> label_199
+	root_1 -> 200
+	200 -> coords_201
+	coords_201 -> origin_202
+	coords_201 -> x_arrow_203
+	x_arrow_203 -> stem_204
+	x_arrow_203 -> head_205
+	coords_201 -> y_arrow_206
+	y_arrow_206 -> stem_207
+	y_arrow_206 -> head_208
+	coords_201 -> z_arrow_209
+	z_arrow_209 -> stem_210
+	z_arrow_209 -> head_211
+	200 -> x_212
+	200 -> y_213
+	200 -> z_214
+	200 -> label_215
+	root_1 -> 216
+	216 -> coords_217
+	coords_217 -> origin_218
+	coords_217 -> x_arrow_219
+	x_arrow_219 -> stem_220
+	x_arrow_219 -> head_221
+	coords_217 -> y_arrow_222
+	y_arrow_222 -> stem_223
+	y_arrow_222 -> head_224
+	coords_217 -> z_arrow_225
+	z_arrow_225 -> stem_226
+	z_arrow_225 -> head_227
+	216 -> x_228
+	216 -> y_229
+	216 -> z_230
+	216 -> label_231
+	root_1 -> 232
+	232 -> coords_233
+	coords_233 -> origin_234
+	coords_233 -> x_arrow_235
+	x_arrow_235 -> stem_236
+	x_arrow_235 -> head_237
+	coords_233 -> y_arrow_238
+	y_arrow_238 -> stem_239
+	y_arrow_238 -> head_240
+	coords_233 -> z_arrow_241
+	z_arrow_241 -> stem_242
+	z_arrow_241 -> head_243
+	232 -> x_244
+	232 -> y_245
+	232 -> z_246
+	232 -> label_247
+	root_1 -> 248
+	248 -> coords_249
+	coords_249 -> origin_250
+	coords_249 -> x_arrow_251
+	x_arrow_251 -> stem_252
+	x_arrow_251 -> head_253
+	coords_249 -> y_arrow_254
+	y_arrow_254 -> stem_255
+	y_arrow_254 -> head_256
+	coords_249 -> z_arrow_257
+	z_arrow_257 -> stem_258
+	z_arrow_257 -> head_259
+	248 -> x_260
+	248 -> y_261
+	248 -> z_262
+	248 -> label_263
+	root_1 -> 264
+	264 -> coords_265
+	coords_265 -> origin_266
+	coords_265 -> x_arrow_267
+	x_arrow_267 -> stem_268
+	x_arrow_267 -> head_269
+	coords_265 -> y_arrow_270
+	y_arrow_270 -> stem_271
+	y_arrow_270 -> head_272
+	coords_265 -> z_arrow_273
+	z_arrow_273 -> stem_274
+	z_arrow_273 -> head_275
+	264 -> x_276
+	264 -> y_277
+	264 -> z_278
+	264 -> label_279
+}

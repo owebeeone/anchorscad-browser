@@ -1,0 +1,217 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for HotAirHolderScrewLocator</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for HotAirHolderScrewLocator</h1>
+            <p>Provides screw holes for the hot air holder mounting against existing M3<br/>    threaded mounting holes on the preheating station. These holes were likely<br/>    originally for mounting an air gun holder rest but this is a good use for these<br/>    holes so there is it. The device has holes on the left and right sides of the<br/>    preheating station. Holes are provided for both sides but only one side is needed.<br/>Args:<br/>    plate_h: Height of plate<br/>    screw_sep: Separation between screws<br/>    screw_x_offset: X offset between screws<br/>    screw_y_offset: Y offset between screws<br/>    side: Side of preheating station 0=Left, 1=Right<br/>    screw_shaft_overall_length: The overall length of the screw shaft.<br/>    screw_size_name: The name of the screw size.<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>Other args:<br/>    screw_include_thru_shaft, screw_tap_shaft_dia_delta, screw_access_hole_depth, screw_shaft_taper_length, screw_shaft_dims, screw_head_dims, screw_head_depth_factor, screw_head_sink_factor, screw_as_solid, screw_hide_cage, screw_shaft_hide_cage</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>cage_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Box'>'>Box</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_access_hole_depth</td>
+                    <td>access_hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_as_solid</td>
+                    <td>as_solid</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_head_depth_factor</td>
+                    <td>head_depth_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_head_dims</td>
+                    <td>head_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_head_sink_factor</td>
+                    <td>head_sink_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_hide_cage</td>
+                    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_include_thru_shaft</td>
+                    <td>include_thru_shaft</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_dims</td>
+                    <td>shaft_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_hide_cage</td>
+                    <td>shaft_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_shaft_overall_length</td>
+                    <td>shaft_overall_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_taper_length</td>
+                    <td>shaft_taper_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_thru_length</td>
+                    <td>shaft_thru_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_size_name</td>
+                    <td>size_name</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_tap_shaft_dia_delta</td>
+                    <td>tap_shaft_dia_delta</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

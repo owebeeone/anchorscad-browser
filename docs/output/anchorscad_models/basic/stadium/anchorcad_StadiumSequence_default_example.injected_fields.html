@@ -21,7 +21,7 @@
         </head>
         <body>
             <h1>Datatree Injected Fields for StadiumSequence</h1>
-            <p>Assembles a sequence of stadium prisms and revolutions base-to-top.<br/>Args:<br/>    r: Radius of the stadium<br/>    w: Width of the stadium<br/>    t: Top width of the stadium<br/>    offset: Offset of the stadium path<br/>    square_left: Square the left side of the stadium<br/>    square_right: Square the right side of the stadium<br/>    h: The height of the extrusion.<br/>    lin_extrude_twist: The twist of the extrusion in degrees.<br/>    lin_extrude_slices: The number of slices to use for the extrusion if twist is applied.<br/>    lin_extrude_scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    lin_extrude_path_fn: The number of facets to use for the extrusion.<br/>    lin_extrude_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    inner_r: Offset of the stadium path<br/>    rot_extrude_convexity: Openscad convexity parameter.<br/>    rot_extrude_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>Other args:<br/>    hide_cage, sweep_angle, rot_extrude_path_fn, fa, fs, sequence</p>
+            <p>Assembles a sequence of stadium prisms and revolutions base-to-top.<br/>Args:<br/>    r: Radius of the stadium<br/>    w: Width of the stadium<br/>    t: Top width of the stadium<br/>    offset: Offset of the stadium path<br/>    square_left: Square the left side of the stadium<br/>    square_right: Square the right side of the stadium<br/>    h: The height of the extrusion.<br/>    lin_extrude_twist: The twist of the extrusion in degrees.<br/>    lin_extrude_slices: The number of slices to use for the extrusion if twist is applied.<br/>    lin_extrude_scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    lin_extrude_path_fn: The number of facets to use for the extrusion.<br/>    lin_extrude_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    lin_extrude_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    lin_extrude_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    lin_extrude_profile: Open path of (signed offset, height).<br/>    lin_extrude_profile_fn: Sampling resolution for the profile.<br/>    inner_r: Offset of the stadium path<br/>    rot_extrude_convexity: Openscad convexity parameter.<br/>    rot_extrude_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    rot_extrude_profile: Open path of (signed offset, angle in degrees).<br/>    rot_extrude_profile_fn: Sampling resolution for the profile.<br/>Other args:<br/>    hide_cage, sweep_angle, rot_extrude_path_fn, fa, fs, sequence</p>
             <table>
                 <thead>
                     <tr>
@@ -128,7 +128,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>hide_cage</td>
-                    <td><a href='<function cageof at 0x000001E6926C7740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x108ff6ca0>'>cageof</a></td>
                 </tr>
                 </table>
                         </td>
@@ -152,6 +152,40 @@
                     </tr>
                     
                 <tr>
+                    <td>lin_extrude_cut_planes</td>
+                    <td>lin_extrude_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lin_extrude_cut_planes_debug</td>
+                    <td>lin_extrude_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
                     <td>lin_extrude_path_fn</td>
                     <td>lin_extrude_path_fn</td>
                     <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
@@ -162,6 +196,40 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lin_extrude_profile</td>
+                    <td>lin_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lin_extrude_profile_fn</td>
+                    <td>lin_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
                 </tr>
                 </table>
@@ -315,6 +383,40 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rot_extrude_profile</td>
+                    <td>rot_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rot_extrude_profile_fn</td>
+                    <td>rot_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
                 </tr>
                 </table>

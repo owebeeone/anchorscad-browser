@@ -21,7 +21,7 @@
         </head>
         <body>
             <h1>Datatree Injected Fields for CircularBelt</h1>
-            <p>A basic torus, however paramerters are circumference diameter of the<br/>section. This is useful for making a belt with a specific length and diameter.<br/><br/>Args:<br/>    l: The length of the belt<br/>    d: The diameter of the belt<br/>    torus_metadata_fn: fn parameter for torus section<br/>    torus_angle: The sweep angle to extrude.<br/>    torus_convexity: Openscad convexity parameter.<br/>    torus_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>Other args:<br/>    torus_section_start_angle, torus_section_sweep_angle, torus_path_fn, fn, fa, fs, torus_hide_cage</p>
+            <p>A basic torus, however paramerters are circumference diameter of the<br/>    section. This is useful for making a belt with a specific length and diameter.<br/>    <br/>Args:<br/>    l: The length of the belt<br/>    d: The diameter of the belt<br/>    torus_metadata_fn: fn parameter for torus section<br/>    torus_angle: The sweep angle to extrude.<br/>    torus_convexity: Openscad convexity parameter.<br/>    torus_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    torus_profile: Open path of (signed offset, angle in degrees).<br/>    torus_profile_fn: Sampling resolution for the profile.<br/>Other args:<br/>    torus_section_start_angle, torus_section_sweep_angle, torus_path_fn, fn, fa, fs, torus_hide_cage</p>
             <table>
                 <thead>
                     <tr>
@@ -128,7 +128,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>hide_cage</td>
-                    <td><a href='<function cageof at 0x000001F889067740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10d0f2ca0>'>cageof</a></td>
                 </tr>
                 </table>
                         </td>
@@ -169,6 +169,40 @@
                     </tr>
                     
                 <tr>
+                    <td>torus_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.torus.Torus'>'>Torus</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>torus_profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.torus.Torus'>'>Torus</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
                     <td>torus_r_hole</td>
                     <td>r_hole</td>
                     <td><a href='<class 'anchorscad_models.basic.torus.Torus'>'>Torus</a></td>
@@ -179,7 +213,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>r_hole</td>
-                    <td><a href='<function torus_path at 0x000001F88B8E8CC0>'>torus_path</a></td>
+                    <td><a href='<function torus_path at 0x110875760>'>torus_path</a></td>
                 </tr>
                 </table>
                         </td>
@@ -196,7 +230,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>r_section</td>
-                    <td><a href='<function torus_path at 0x000001F88B8E8CC0>'>torus_path</a></td>
+                    <td><a href='<function torus_path at 0x110875760>'>torus_path</a></td>
                 </tr>
                 </table>
                         </td>
@@ -213,7 +247,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>section_start_angle</td>
-                    <td><a href='<function torus_path at 0x000001F88B8E8CC0>'>torus_path</a></td>
+                    <td><a href='<function torus_path at 0x110875760>'>torus_path</a></td>
                 </tr>
                 </table>
                         </td>
@@ -230,7 +264,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>section_sweep_angle</td>
-                    <td><a href='<function torus_path at 0x000001F88B8E8CC0>'>torus_path</a></td>
+                    <td><a href='<function torus_path at 0x110875760>'>torus_path</a></td>
                 </tr>
                 </table>
                         </td>

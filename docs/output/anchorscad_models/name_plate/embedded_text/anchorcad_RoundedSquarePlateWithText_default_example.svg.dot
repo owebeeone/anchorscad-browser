@@ -1,0 +1,48 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nRoundedSquarePlateWithText&quot;; console.log(s); alert(s);" tooltip=RoundedSquarePlateWithText]
+	cage_3 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	plate_4 [label=plate href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;plate&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_5 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;plate&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_6 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;plate&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	label_7 [label=label href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	8 [label="'plate',\ 'face_centre',\ 'top',\ " href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_9 [label=coords href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_10 [label=origin href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_11 [label=x_arrow href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_12 [label=stem href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_13 [label=head href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_14 [label=y_arrow href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_15 [label=stem href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_16 [label=head href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_17 [label=z_arrow href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_18 [label=stem href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_19 [label=head href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_20 [label=x href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_21 [label=y href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_22 [label=z href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_23 [label=label href="javascript:s=&quot;\(&quot;&#x27;plate&#x27;,\ &#x27;face_centre&#x27;,\ &#x27;top&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_1 -> default_2
+	default_2 -> cage_3
+	default_2 -> plate_4
+	plate_4 -> shell_5
+	plate_4 -> hull_6
+	default_2 -> label_7
+	root_1 -> 8
+	8 -> coords_9
+	coords_9 -> origin_10
+	coords_9 -> x_arrow_11
+	x_arrow_11 -> stem_12
+	x_arrow_11 -> head_13
+	coords_9 -> y_arrow_14
+	y_arrow_14 -> stem_15
+	y_arrow_14 -> head_16
+	coords_9 -> z_arrow_17
+	z_arrow_17 -> stem_18
+	z_arrow_17 -> head_19
+	8 -> x_20
+	8 -> y_21
+	8 -> z_22
+	8 -> label_23
+}

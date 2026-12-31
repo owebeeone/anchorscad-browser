@@ -1,0 +1,1813 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>AnchorScad Paths</title>
+    <style type="text/css">
+        .main-container {
+            text-align: center;
+            width: 640px;
+            margin: 0px;
+        }
+        .svg-path {
+            width: 600px;
+            margin-top: 10px;
+            margin-bottom: 0px;
+            padding: 2px 20px;
+        }
+        .svg-container {
+            width: 600px;
+            margin-top: 10px;
+            margin-bottom: 0px;
+            padding: 0px;
+        }
+        .download-button {
+            display: inline-block;
+            margin-top: 0px;
+            margin-bottom: 10px;
+            padding: 2px 20px;
+            font-size: 16px;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            margin: 0;
+            padding: 0;
+        }
+        .tooltip {
+            position: absolute;
+            background-color: #ffffff;
+            box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            padding: 5px;
+            border: 1px solid #ffffff;
+            z-index: 100;
+        }
+        #infoArea {
+            width: 50%; /* Set the width of the text area */
+            z-index: 1000; /* Ensure it floats above other elements */
+            background-color: #fff;
+            border: 1px solid #ccc;
+            padding: 10px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            resize: none; /* Optional: Disable resize if desired */
+        }
+        #infoArea.hovering {
+            height: 30%;
+        }
+        #infoArea.selected {
+            height: 50%;
+        }
+        @media print {
+            .no-print {
+                display: none;
+            }
+            .print-flow {
+                display: none;
+                position: static;
+                top: auto;
+                right: auto; 
+                height: 200px;
+                min-height: 50px;     /* Minimum height */
+                max-height: 300px;    /* Maximum height to prevent excessive growth */
+                overflow: hidden;     /* Hide scrollbars */
+                resize: none;         /* Disable manual resizing */
+            }
+        }
+        @media screen {      
+            .screen-flow {
+                position: fixed;
+                top: 10px; /* Adjust as needed */
+                right: 10px; /* Adjust as needed */
+                height: 40px; /* Set the height of the text area */
+            }
+        }
+        
+    </style>
+    <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script type="text/javascript">
+    
+        let image_metadata = {
+  "path_items": {
+    "path0": {
+      "id": 0,
+      "div_id": "div0",
+      "path_id": "path0",
+      "anchors": {
+        "anchor_paths": [
+          {
+            "shape_path": [
+              "root",
+              "bevelled_profile",
+              "hull"
+            ]
+          }
+        ]
+      }
+    },
+    "path1": {
+      "id": 1,
+      "div_id": "div1",
+      "path_id": "path1",
+      "anchors": {
+        "anchor_paths": [
+          {
+            "shape_path": [
+              "root",
+              "bevelled_profile",
+              "hull"
+            ]
+          }
+        ]
+      }
+    }
+  }
+};
+        let segment_metadata = {
+  "segdict": {
+    "seg_id82": {
+      "path_id": "path0",
+      "name": null,
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        80
+      ],
+      "shape_type": "moveto",
+      "path": "M 6 0",
+      "points": [
+        [
+          6.0,
+          0.0
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id82",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id83": {
+      "path_id": "path0",
+      "name": "face_0",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        81
+      ],
+      "shape_type": "lineto",
+      "path": "M 6 0 L 44 0",
+      "points": [
+        [
+          6.0,
+          0.0
+        ],
+        [
+          44.0,
+          0.0
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id83",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id84": {
+      "path_id": "path0",
+      "name": "edge_0_5",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        82
+      ],
+      "shape_type": "arcto1",
+      "path": "M 44 0 A 6 6 0 0 1 50 6",
+      "points": [
+        [
+          44.0,
+          0.0
+        ],
+        [
+          50.0,
+          6.0
+        ],
+        [
+          43.99999999999999,
+          6.000000000000006
+        ]
+      ],
+      "sweep_angle": 1.5707963267948943,
+      "sweep_flag": 1,
+      "id": "seg_id84",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id85": {
+      "path_id": "path0",
+      "name": "face_5",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        83
+      ],
+      "shape_type": "lineto",
+      "path": "M 50 6 L 50 24",
+      "points": [
+        [
+          50.0,
+          6.0
+        ],
+        [
+          50.0,
+          24.0
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id85",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id86": {
+      "path_id": "path0",
+      "name": "edge_5_3",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        84
+      ],
+      "shape_type": "arcto1",
+      "path": "M 50 24 A 6 6 0 0 1 44 30",
+      "points": [
+        [
+          50.0,
+          24.0
+        ],
+        [
+          44.0,
+          30.0
+        ],
+        [
+          43.99999999999999,
+          23.999999999999993
+        ]
+      ],
+      "sweep_angle": 1.5707963267948943,
+      "sweep_flag": 1,
+      "id": "seg_id86",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id87": {
+      "path_id": "path0",
+      "name": "face_3",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        85
+      ],
+      "shape_type": "lineto",
+      "path": "M 44 30 L 6 30",
+      "points": [
+        [
+          44.0,
+          30.0
+        ],
+        [
+          6.0,
+          30.0
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id87",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id88": {
+      "path_id": "path0",
+      "name": "edge_3_2",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        86
+      ],
+      "shape_type": "arcto1",
+      "path": "M 6 30 A 6 6 0 0 1 0 24",
+      "points": [
+        [
+          6.0,
+          30.0
+        ],
+        [
+          0.0,
+          24.0
+        ],
+        [
+          5.999999999999999,
+          23.999999999999993
+        ]
+      ],
+      "sweep_angle": 1.5707963267948957,
+      "sweep_flag": 1,
+      "id": "seg_id88",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id89": {
+      "path_id": "path0",
+      "name": "face_2",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        87
+      ],
+      "shape_type": "lineto",
+      "path": "M 0 24 L 0 6",
+      "points": [
+        [
+          0.0,
+          24.0
+        ],
+        [
+          0.0,
+          6.0
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id89",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id90": {
+      "path_id": "path0",
+      "name": "edge_3_0",
+      "trace": [
+        "anchorscad_models/basic/box_side_bevels.py",
+        88
+      ],
+      "shape_type": "arcto1",
+      "path": "M 0 6 A 6 6 0 0 1 6 0",
+      "points": [
+        [
+          0.0,
+          6.0
+        ],
+        [
+          6.0,
+          0.0
+        ],
+        [
+          5.999999999999999,
+          5.999999999999999
+        ]
+      ],
+      "sweep_angle": 1.5707963267948966,
+      "sweep_flag": 1,
+      "id": "seg_id90",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id91": {
+      "path_id": "path1",
+      "name": "base",
+      "trace": [
+        "anchorscad_models/basic/bevelled_profile.py",
+        42
+      ],
+      "shape_type": "moveto",
+      "path": "M -3 0",
+      "points": [
+        [
+          -3.0,
+          0.0
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id91",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id92": {
+      "path_id": "path1",
+      "name": "base_bevel",
+      "trace": [
+        "anchorscad_models/basic/bevelled_profile.py",
+        43
+      ],
+      "shape_type": "lineto",
+      "path": "M -3 0 L 0 3",
+      "points": [
+        [
+          -3.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.0
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id92",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id93": {
+      "path_id": "path1",
+      "name": "side",
+      "trace": [
+        "anchorscad_models/basic/bevelled_profile.py",
+        55
+      ],
+      "shape_type": "lineto",
+      "path": "M 0 3 L 0 16",
+      "points": [
+        [
+          0.0,
+          3.0
+        ],
+        [
+          0.0,
+          16.0
+        ]
+      ],
+      "sweep_angle": null,
+      "sweep_flag": null,
+      "id": "seg_id93",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    },
+    "seg_id94": {
+      "path_id": "path1",
+      "name": "top_bevel",
+      "trace": [
+        "anchorscad_models/basic/bevelled_profile.py",
+        61
+      ],
+      "shape_type": "arcto1",
+      "path": "M 0 16 A 4 4 0 0 1 -4 20",
+      "points": [
+        [
+          0.0,
+          16.0
+        ],
+        [
+          -3.9999999999999996,
+          20.0
+        ],
+        [
+          -4.0,
+          16.0
+        ]
+      ],
+      "sweep_angle": 1.5707963267948966,
+      "sweep_flag": 1,
+      "id": "seg_id94",
+      "css_clazz": "path",
+      "shape_css_clazz": "shape"
+    }
+  }
+};
+    
+        /**
+         * Downloads an SVG element as a file.
+         *
+         * @param {string} svgId - The ID of the SVG element to download.
+         * @param {string} filename - The name of the file to be downloaded (e.g., "image.svg").
+         */
+        function downloadSVG(svgId, filename) {
+            // Get the SVG element by its ID
+            const svgElement = document.getElementById(svgId);
+            if (!svgElement) {
+                console.error(`No SVG element found with ID "${svgId}".`);
+                return;
+            }
+
+            // Clone the SVG node to avoid modifying the original
+            const clonedSvg = svgElement.cloneNode(true);
+
+            // Serialize the SVG to a string
+            const serializer = new XMLSerializer();
+            let svgString = serializer.serializeToString(clonedSvg);
+
+            // Create a Blob from the SVG string
+            const blob = new Blob([svgString], { type: "image/svg+xml;charset=utf-8" });
+
+            // Create a temporary link element
+            const link = document.createElement("a");
+            link.href = URL.createObjectURL(blob);
+            link.download = filename;
+
+            // Append the link to the body (required for Firefox)
+            document.body.appendChild(link);
+
+            // Trigger the download by simulating a click
+            link.click();
+
+            // Clean up by removing the link and revoking the object URL
+            document.body.removeChild(link);
+            URL.revokeObjectURL(link.href);
+        }
+    
+        /**
+         * Downloads an SVG element as a PNG file.
+         *
+         * @param {string} svgId - The ID of the SVG element to download.
+         * @param {string} filename - The name of the file to be downloaded (e.g., "image.png").
+         */
+        function downloadPNG(svgId, filename) {
+            const svg = document.getElementById(svgId);
+
+            // Serialize the SVG XML
+            const serializer = new XMLSerializer();
+            let svgString = serializer.serializeToString(svg);
+
+            // Convert SVG string to a data URL
+            const svgData = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgString);
+
+            // Create an Image object
+            const img = new Image();
+            
+            // Handle CORS if necessary (uncomment if your SVG uses external resources)
+            // img.crossOrigin = 'anonymous';
+
+            img.onload = function () {
+                // Create a canvas element
+                const canvas = document.createElement('canvas');
+                canvas.width = svg.clientWidth;
+                canvas.height = svg.clientHeight;
+
+                // Draw the SVG image onto the canvas
+                const ctx = canvas.getContext('2d');
+                ctx.drawImage(img, 0, 0);
+
+                // Convert the canvas to a PNG data URL
+                const pngData = canvas.toDataURL('image/png');
+
+                // Create a temporary link to trigger the download
+                const downloadLink = document.createElement('a');
+                downloadLink.href = pngData;
+                downloadLink.download = filename;
+
+                // Append the link, click it, and remove it
+                document.body.appendChild(downloadLink);
+                downloadLink.click();
+                document.body.removeChild(downloadLink);
+            };
+
+            // Set the source of the Image to the SVG data URL
+            img.src = svgData;
+        }
+        
+        function deferrred() {
+            if (!window.jQuery) { return; } let JQ = $;  // Alias for jQuery.
+            
+            // Updates the text area with metadata information.
+            function updateTextArea(content) {
+                JQ('#infoArea').val(content);
+            }
+            
+            function clearSelected(includeVisuals=true) {
+                JQ('.selected').removeClass('selected');
+                if (includeVisuals) {
+                    JQ('.metadata-visuals').remove();
+                }
+            }
+            
+            function addDots(points, svgGroup, segId) {
+                points.forEach(point => {
+                    const dot = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+                    dot.setAttribute('cx', point[0]);
+                    dot.setAttribute('cy', point[1]);
+                    dot.classList.add('dot', 'metadata-visuals', segId);
+                    svgGroup.append(dot, document.createTextNode('\n        '));
+                });
+            }
+            
+            function addCursorDot(point, svgGroup, segId) {
+                const dot = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+                dot.setAttribute('cx', point[0]);
+                dot.setAttribute('cy', point[1]);
+                // Remove existing cursor dots with the same ID.
+                JQ(`.cursor-dot`).remove();
+                dot.classList.add('cursor-dot', 'metadata-visuals', segId);
+                svgGroup.append(dot, document.createTextNode('\n        '));
+            }
+            
+            function addControlLine(p1, p2, svgGroup, segId) {
+                const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+                line.setAttribute('x1', p1[0]);
+                line.setAttribute('y1', p1[1]);
+                line.setAttribute('x2', p2[0]);
+                line.setAttribute('y2', p2[1]);
+                line.classList.add('control-line', 'metadata-visuals', segId);
+                svgGroup.append(line, document.createTextNode('\n        '));
+            }
+            
+            function handleArc(segmentData, svgGroup, segId) {
+                addDots(segmentData.points, svgGroup, segId);
+                addControlLine(segmentData.points[0], segmentData.points[2], svgGroup, segId);
+                addControlLine(segmentData.points[1], segmentData.points[2], svgGroup, segId);
+            }
+
+            function handleSpline(segmentData, svgGroup, segId) {
+                addDots(segmentData.points, svgGroup, segId);
+                addControlLine(segmentData.points[0], segmentData.points[1], svgGroup, segId);
+                addControlLine(segmentData.points[2], segmentData.points[3], svgGroup, segId);
+            }
+
+            function handleLine(segmentData, svgGroup, segId) {
+                addDots(segmentData.points, svgGroup, segId);
+            }
+            
+            function handleQuadSpline(segmentData, svgGroup, segId) {
+                addDots(segmentData.points, svgGroup, segId);
+                addControlLine(segmentData.points[0], segmentData.points[1], svgGroup, segId);
+                addControlLine(segmentData.points[1], segmentData.points[2], svgGroup, segId);
+            }
+            
+            class Handler {
+                constructor(renderHandler, evaluator) {
+                    this.renderHandler = renderHandler;
+                    this.evaluator = evaluator;
+                }
+            }
+                        
+            function evaluateCubicBezier(segmentData, t) {
+                const [p0, p1, p2, p3] = segmentData.points;
+
+                const x = (1 - t) ** 3 * p0[0] 
+                        + 3 * (1 - t) ** 2 * t * p1[0] 
+                        + 3 * (1 - t) * t ** 2 * p2[0] 
+                        + t ** 3 * p3[0];
+                const y = (1 - t) ** 3 * p0[1] 
+                        + 3 * (1 - t) ** 2 * t * p1[1] 
+                        + 3 * (1 - t) * t ** 2 * p2[1] 
+                        + t ** 3 * p3[1];
+
+                return [x, y];
+            }
+
+            function evaluateQuadraticBezier(segmentData, t) {
+                const [p0, p1, p2] = segmentData.points;
+
+                const x = (1 - t) ** 2 * p0[0] 
+                        + 2 * (1 - t) * t * p1[0] 
+                        + t ** 2 * p2[0];
+                const y = (1 - t) ** 2 * p0[1] 
+                        + 2 * (1 - t) * t * p1[1] 
+                        + t ** 2 * p2[1];
+
+                return [x, y];
+            }
+
+            function evaluateArc(segmentData, t) {
+                const [startPoint, endPoint, centerPoint] = segmentData.points;
+
+                // Calculate initial radius
+                const radius1 = Math.sqrt(
+                    (startPoint[0] - centerPoint[0]) ** 2 + (startPoint[1] - centerPoint[1]) ** 2);
+
+                // Calculate final radius
+                const radius2 = Math.sqrt(
+                    (endPoint[0] - centerPoint[0]) ** 2 + (endPoint[1] - centerPoint[1]) ** 2);
+
+                // Interpolate radius
+                const interpolatedRadius = radius1 + (radius2 - radius1) * t;
+
+                // Calculate initial angle
+                const initialAngle = Math.atan2(
+                    startPoint[1] - centerPoint[1], startPoint[0] - centerPoint[0]);
+
+                const sweepAngle = segmentData.sweep_flag ? segmentData.sweep_angle : -segmentData.sweep_angle;
+                //const sweepAngle = segmentData.sweep_angle;
+                
+                // Calculate final angle
+                const finalAngle = sweepAngle * t + initialAngle;;
+
+                // Calculate point on arc
+                const x = centerPoint[0] + interpolatedRadius * Math.cos(finalAngle);
+                const y = centerPoint[1] + interpolatedRadius * Math.sin(finalAngle);
+
+                return [x, y];
+            }
+
+            function evaluateLine(segmentData, t) {
+                const [startPoint, endPoint] = segmentData.points;
+
+                // Calculate point on line based on t
+                const x = startPoint[0] + t * (endPoint[0] - startPoint[0]);
+                const y = startPoint[1] + t * (endPoint[1] - startPoint[1]);
+
+                return [x, y];
+            }
+
+            const SEGMENT_HANDLERS = {
+                'arcto1': new Handler(handleArc, evaluateArc),
+                'splineto': new Handler(handleSpline, evaluateCubicBezier),
+                'lineto': new Handler(handleLine, evaluateLine),
+                'qsplineto': new Handler(handleQuadSpline, evaluateQuadraticBezier),
+                // Add more shape types as needed
+            };
+            
+            function handleSegment(node, segmentData, event, segId) {
+                const handler = SEGMENT_HANDLERS[segmentData.shape_type];
+                if (handler) {         
+                    const svg = document.getElementById(segmentData.path_id);
+                    const group = svg.querySelector('g');
+                    const pointer = getSVGCoordinates(event, svg, group);
+                    const t = findClosestT(handler.evaluator, segmentData, pointer);
+                    const actualPoint = handler.evaluator(segmentData, t);
+                    const svgGroup = getSvgGroup(segmentData.path_id);
+                
+                    // Remove existing visual elements.
+                    JQ(`.dot.${segId}`).remove();
+                    JQ(`.control-line.${segId}`).remove();
+                    handler.renderHandler(segmentData, svgGroup, segId);
+                    addCursorDot(actualPoint, group, segId);
+                    return { 'point': actualPoint, 't': t };
+                } else {
+                    console.error(`No handler found for shape_type: ${segmentData.shape_type}`);
+                }
+                return null;
+            }
+            
+            function getSvgGroup(pathId) {
+                return JQ(`#${pathId} > g`);
+            }
+            
+            function findClosestT(evaluator, segmentData, point) {
+                function distanceSquared(t) {
+                    const evaluatedPoint = evaluator(segmentData, t);
+                    const dx = evaluatedPoint[0] - point[0];
+                    const dy = evaluatedPoint[1] - point[1];
+                    return dx * dx + dy * dy;
+                }
+
+                const t = newtonRaphson(distanceSquared, 0.5); // Initial guess: t = 0.5
+
+                return t;
+            }
+
+            function newtonRaphson(f, x0, tol = 1e-6, maxIter = 100) {
+                let x = x0;
+                let fx = f(x);
+                let df = numericalDerivative(f, x);
+
+                for (let i = 0; i < maxIter; i++) {
+                    if (Math.abs(df) < tol) {
+                        break;
+                    }
+
+                    const dx = -fx / df;
+                    x += dx;
+                    if (x < 0) {
+                        x = i * 1.0 / maxIter;
+                    } else if (x > 1) {
+                        x = 1.0 - i * 1.0 / maxIter;
+                    }
+                    fx = f(x);
+                    df = numericalDerivative(f, x);
+                }
+
+                return x;
+            }
+
+            function numericalDerivative(f, x, h = 1e-6) {
+                return (f(x + h) - f(x)) / h;
+            }
+            
+            function getSVGCoordinates(evt, svg, group) {
+                // Create an SVGPoint instance to hold the mouse coordinates
+                const point = svg.createSVGPoint();
+
+                // Set the point's x and y to the mouse event's client coordinates
+                point.x = evt.clientX;
+                point.y = evt.clientY;
+
+                // Get the current transformation matrix of the SVG element
+                const ctm = group.getScreenCTM();
+
+                if (ctm === null) {
+                    return null;
+                }
+
+                // Apply the inverse of the CTM to the point to transform it into SVG coordinates
+                const svgPoint = point.matrixTransform(ctm.inverse());
+
+                return [svgPoint.x, svgPoint.y];
+            }
+    
+            var doclear = true;
+            var timeSelected = 0;
+            var lastEntered = null;
+            
+            // Run this function after the document has fully loaded
+            JQ(document).ready(function() {
+                // Add event listeners to each segment using jQuery
+                JQ('.segment').on('mouseenter', function(event) {
+                    // Get segment id and use it to fetch metadata from image_metadata
+                    if (this === lastEntered) {
+                        return;
+                    }
+                    const isShift = event.shiftKey;
+                    JQ('#infoArea').addClass('selected').addClass('hovering');
+                    if (!isShift) {
+                        clearSelected();
+                    }
+                    const segId = JQ(this).attr('id');
+                    const segmentData = segment_metadata.segdict[segId];
+                    const cursorResult = handleSegment(this, segmentData, event, segId);
+                    const pathId = segmentData.path_id;
+                    const metadata = image_metadata.path_items[pathId]; // Assuming segment data from image_metadata map
+                    const pathList = [];
+                    metadata.anchors.anchor_paths.forEach(function(anchorPath) {
+                        pathList.push(``);
+                        pathList.push(anchorPath.shape_path.join(', ') + ', ' + segmentData.name);
+                    });
+                    var pointInfo = '';
+                    if (cursorResult) {
+                        const {point, t} = cursorResult;
+                        pointInfo = `Point: (${point[0].toFixed(3)}, ${point[1].toFixed(3)})\n`
+                            + `Paraneter t: ${t.toFixed(3)}\n`;
+                    }
+                    const segmentInfo = `name: ${segmentData.name}\n`
+                            + `type: ${segmentData.shape_type}\n`
+                            + pointInfo
+                            + `call site: ${segmentData.trace[0]}:${segmentData.trace[1]}\n`
+                            + `Shape anchor paths:\n${pathList.join('\n')}`;
+
+                    updateTextArea(segmentInfo);
+                    doclear = true;
+                });
+
+                    
+                JQ('.segment').on('mouseleave', function(event) {
+                    const isShift = event.shiftKey;
+                    const isSelected = JQ(this).hasClass('selected');
+                    if (doclear && !isShift) {
+                        // Clear text area when mouse leaves the segment
+                        updateTextArea('');
+                        clearSelected();
+                        lastEntered = null;
+                    } else if (!isSelected) {
+                        // Remove the visual elements when the mouse leaves the segment
+                        // if the segment is not selected.
+                        JQ(`.${JQ(this).attr('id')}`).remove();
+                    }
+                    JQ('#infoArea').removeClass('hovering');
+                    const currentTime = Date.now();
+                    const elapsed = currentTime - timeSelected;
+                    if (elapsed > 1000) {
+                        doclear = true;
+                    }
+                });
+                
+                JQ('.segment').on('click', function(event) {
+                    // Persist the text area content when clicked.
+                    doclear = false;
+                    const isShift = event.shiftKey;
+                    if (!isShift) {
+                        clearSelected(false);
+                    }
+                    const isSelected = JQ(this).hasClass('selected');
+                    if (!isShift || !isSelected) {
+                        timeSelected = Date.now();
+                        JQ(this).addClass('selected');
+                        JQ('#infoArea').addClass('selected').removeClass('hovering');
+                    } else {
+                        // Deselect this segment.
+                        JQ(this).removeClass('selected');
+                        const segId = JQ(this).attr('id');
+                        JQ(`.${segId}`).remove();  
+                    }
+
+                });
+            });
+        }
+        document.addEventListener('DOMContentLoaded', deferrred);
+    </script>
+</head>
+<body><style>
+body {background:#f5f7fa}
+#sweep,#original-paths {max-width:1080px;margin:30px auto;padding:0 24px;color:#172c43;font:14px/1.45 system-ui,sans-serif}
+#sweep header,#sweep footer,#sweep .row {display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+#sweep h1 {font-size:26px;letter-spacing:-.8px;margin:0 auto 0 0}
+#sweep small {display:block;font-size:11px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:#52677b}
+#sweep select,#sweep button {font:inherit;font-weight:550;background:white;color:inherit;cursor:pointer;border:1px solid #ccd6df;border-radius:7px;padding:8px 12px;max-width:100%}
+#sweep button:disabled {opacity:.45}
+#sweep .card {margin-top:18px;border:1px solid #d5e0e9;background:white;border-radius:14px;overflow:hidden;box-shadow:0 5px 16px #14335208}
+#sweep .layout {display:grid;grid-template-columns:minmax(0,1fr) 300px}
+#sweep .drawing {position:relative;background:radial-gradient(#cad7e1 .85px,transparent 1px) 0 0/16px 16px}
+#sweep .drawing svg {width:100%;height:clamp(320px,57vh,620px);display:block}
+#sweep .legend {position:absolute;top:16px;left:20px;display:flex;align-items:center;gap:16px;color:#445d72;font-size:12px;background:#ffffffed}
+#sweep input {accent-color:#087e79}
+#sweep aside {padding:22px;border-left:1px solid #d5e0e9;overflow-wrap:anywhere}
+#sweep .metric {flex:1}
+#sweep strong {font-size:20px;letter-spacing:-.5px;display:block;font-variant-numeric:tabular-nums}
+#sweep .block {border-top:1px solid #e2e8ef;padding-top:16px;margin-top:16px}
+#sweep a {display:block;color:#12649e;text-underline-offset:3px;font:13px/1.8 monospace}
+#sweep .labels {display:flex;flex-wrap:wrap;gap:5px;margin-top:9px;max-height:145px;overflow:auto}
+#sweep .labels button {font-size:12px;padding:5px 9px}
+#sweep button:hover {background:#edf7f7}
+#sweep button[aria-pressed=true] {background:#fff2db;border-color:#ed9e35;color:#95420d}
+#sweep .edges path {cursor:pointer;stroke:#087e79;stroke-width:2.5}
+#sweep .edges path:hover,#sweep .edges path.active {stroke:#e97713;stroke-width:4}
+#sweep footer {padding:15px 22px;border-top:1px solid #d5e0e9}
+#sweep footer input {flex:1;min-width:80px}
+#sweep output {font-weight:600;font-variant-numeric:tabular-nums;min-width:105px}
+#sweep .note {margin-top:12px;color:#546879;font-size:13px}
+#original-paths summary {cursor:pointer;font-weight:600}
+#original-paths:not([open]) #infoArea {display:none}
+#sweep .layout.profile {grid-template-columns:minmax(0,1fr) 200px 280px}
+#sweep .track {background:#f8fafc;border-left:1px solid #d5e0e9;padding:18px 12px;text-align:center}
+#sweep .track svg {display:block;width:100%;max-height:370px;cursor:crosshair;margin:10px auto}
+#sweep .track text {font:11px system-ui;fill:#496179}
+#sweep .track path {stroke:#087e79;stroke-width:2.5;fill:none;vector-effect:non-scaling-stroke}
+#sweep .track path.current {stroke:#e97713;stroke-width:4}
+@media(max-width:950px){#sweep .layout.profile {grid-template-columns:minmax(0,1fr) 180px}#sweep .profile aside{grid-column:1/-1}}
+@media(max-width:760px){#sweep .layout,#sweep .layout.profile{grid-template-columns:1fr}#sweep aside{border-left:none;border-top:1px solid #d5e0e9}}
+</style>
+<section id="sweep">
+<header><h1>Extrusion sections</h1><select aria-label="Extrusion"></select><button id="save-section">Download SVG</button></header>
+<div class="card">
+<div class="layout">
+<div class="drawing">
+<div class="legend"><small>Local outline</small><label><input type="checkbox" checked> First layer</label></div>
+<svg aria-label="Selected section" xmlns="http://www.w3.org/2000/svg">
+<path fill="#0c9985" fill-opacity=".12" fill-rule="evenodd" stroke="#087e79" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+<path fill="none" stroke="#61768b" stroke-width="1.5" stroke-dasharray="6 5" vector-effect="non-scaling-stroke"/>
+<g class="edges" fill="none"></g>
+</svg>
+</div>
+<div class="track" hidden>
+<small>Sweep profile</small>
+<svg viewBox="0 0 172 330" aria-label="Offset versus sweep position">
+<g stroke="#cddae4" stroke-dasharray="3 4"><line x1="34" x2="155" y1="25" y2="25"/><line x1="34" x2="155" y1="293" y2="293"/></g>
+<g class="curve"></g>
+<g class="stations"></g>
+<line class="guide" x1="8" x2="166" stroke="#e97713" stroke-dasharray="4 4"/>
+<circle class="marker" r="6" fill="#e97713" stroke="white" stroke-width="2"/>
+<text x="30" y="29" text-anchor="end"></text><text x="30" y="297" text-anchor="end"></text>
+<text x="40" y="315" text-anchor="middle"></text><text x="150" y="315" text-anchor="middle"></text>
+</svg>
+<small>Offset (mm) →</small>
+</div>
+<aside>
+<div class="row"><div class="metric"><small></small><strong></strong></div>
+<div class="metric"><small></small><strong></strong></div></div>
+<div class="block"><small>Outline primitives</small><div class="labels"></div></div>
+<div class="block"><small>Source call</small><div class="sources"></div></div>
+<div class="block driver"><small>Profile call</small><div></div></div>
+</aside>
+</div>
+<footer><button aria-label="Previous layer">←</button><input type="range" min="0" aria-label="Layer"><button aria-label="Next layer">→</button><output></output></footer>
+</div>
+<div class="note"></div>
+</section>
+<script>
+(() => {
+    const sweeps = [{"kind":"Profile","name":"root / bevelled_profile / hull","rotary":false,"layers":[{"rings":[[{"ids":["named:'face_0'"],"sources":[{"name":"face_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":81}],"start":"6,-3","command":"L44,-3","interval":[0.0,1.0]},{"ids":["named:'edge_0_5'"],"sources":[{"name":"edge_0_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":82}],"start":"44,-3","command":"A3,3 0 0 0 45.1480502971,-3.22836140247A3,3 0 0 0 46.1213203436,-3.87867965644A3,3 0 0 0 46.7716385975,-4.8519497029A3,3 0 0 0 47,-6","interval":[0.0,1.0]},{"ids":["named:'face_5'"],"sources":[{"name":"face_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":83}],"start":"47,-6","command":"L47,-24","interval":[0.0,1.0]},{"ids":["named:'edge_5_3'"],"sources":[{"name":"edge_5_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":84}],"start":"47,-24","command":"A3,3 0 0 0 46.7716385975,-25.1480502971A3,3 0 0 0 46.1213203436,-26.1213203436A3,3 0 0 0 45.1480502971,-26.7716385975A3,3 0 0 0 44,-27","interval":[0.0,1.0]},{"ids":["named:'face_3'"],"sources":[{"name":"face_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":85}],"start":"44,-27","command":"L6,-27","interval":[0.0,1.0]},{"ids":["named:'edge_3_2'"],"sources":[{"name":"edge_3_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":86}],"start":"6,-27","command":"A3,3 0 0 0 4.8519497029,-26.7716385975A3,3 0 0 0 3.87867965644,-26.1213203436A3,3 0 0 0 3.22836140247,-25.1480502971A3,3 0 0 0 3,-24","interval":[0.0,1.0]},{"ids":["named:'face_2'"],"sources":[{"name":"face_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":87}],"start":"3,-24","command":"L3,-6","interval":[0.0,1.0]},{"ids":["named:'edge_3_0'"],"sources":[{"name":"edge_3_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":88}],"start":"3,-6","command":"A3,3 0 0 0 3.22836140247,-4.8519497029A3,3 0 0 0 3.87867965644,-3.87867965644A3,3 0 0 0 4.8519497029,-3.22836140247A3,3 0 0 0 6,-3","interval":[0.0,1.0]}]],"offset":-3.0,"position":0.0,"driver":{"name":"base_bevel","file":"../../../../../../src/anchorscad_models/basic/bevelled_profile.py","line":43},"profilePoint":[-3.0,-0.0],"driverId":"named:'base_bevel'","pathId":"path0"},{"rings":[[{"ids":["named:'face_0'"],"sources":[{"name":"face_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":81}],"start":"6,-0","command":"L44,-0","interval":[0.0,1.0]},{"ids":["named:'edge_0_5'"],"sources":[{"name":"edge_0_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":82}],"start":"44,-0","command":"A6,6 0 0 0 46.2961005942,-0.456722804932A6,6 0 0 0 48.2426406871,-1.75735931288A6,6 0 0 0 49.5432771951,-3.70389940581A6,6 0 0 0 50,-6","interval":[0.0,1.0]},{"ids":["named:'face_5'"],"sources":[{"name":"face_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":83}],"start":"50,-6","command":"L50,-24","interval":[0.0,1.0]},{"ids":["named:'edge_5_3'"],"sources":[{"name":"edge_5_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":84}],"start":"50,-24","command":"A6,6 0 0 0 49.5432771951,-26.2961005942A6,6 0 0 0 48.2426406871,-28.2426406871A6,6 0 0 0 46.2961005942,-29.5432771951A6,6 0 0 0 44,-30","interval":[0.0,1.0]},{"ids":["named:'face_3'"],"sources":[{"name":"face_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":85}],"start":"44,-30","command":"L6,-30","interval":[0.0,1.0]},{"ids":["named:'edge_3_2'"],"sources":[{"name":"edge_3_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":86}],"start":"6,-30","command":"A6,6 0 0 0 3.70389940581,-29.5432771951A6,6 0 0 0 1.75735931288,-28.2426406871A6,6 0 0 0 0.456722804932,-26.2961005942A6,6 0 0 0 -7.9936057773e-15,-24","interval":[0.0,1.0]},{"ids":["named:'face_2'"],"sources":[{"name":"face_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":87}],"start":"0,-24","command":"L0,-6","interval":[0.0,1.0]},{"ids":["named:'edge_3_0'"],"sources":[{"name":"edge_3_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":88}],"start":"0,-6","command":"A6,6 0 0 0 0.456722804932,-3.70389940581A6,6 0 0 0 1.75735931288,-1.75735931288A6,6 0 0 0 3.70389940581,-0.456722804932A6,6 0 0 0 6,-0","interval":[0.0,1.0]}]],"offset":0.0,"position":3.0,"driver":{"name":"side","file":"../../../../../../src/anchorscad_models/basic/bevelled_profile.py","line":55},"profilePoint":[0.0,-3.0],"driverId":"named:'side'","pathId":"path0"},{"rings":[[{"ids":["named:'face_0'"],"sources":[{"name":"face_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":81}],"start":"6,-0","command":"L44,-0","interval":[0.0,1.0]},{"ids":["named:'edge_0_5'"],"sources":[{"name":"edge_0_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":82}],"start":"44,-0","command":"A6,6 0 0 0 46.2961005942,-0.456722804932A6,6 0 0 0 48.2426406871,-1.75735931288A6,6 0 0 0 49.5432771951,-3.70389940581A6,6 0 0 0 50,-6","interval":[0.0,1.0]},{"ids":["named:'face_5'"],"sources":[{"name":"face_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":83}],"start":"50,-6","command":"L50,-24","interval":[0.0,1.0]},{"ids":["named:'edge_5_3'"],"sources":[{"name":"edge_5_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":84}],"start":"50,-24","command":"A6,6 0 0 0 49.5432771951,-26.2961005942A6,6 0 0 0 48.2426406871,-28.2426406871A6,6 0 0 0 46.2961005942,-29.5432771951A6,6 0 0 0 44,-30","interval":[0.0,1.0]},{"ids":["named:'face_3'"],"sources":[{"name":"face_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":85}],"start":"44,-30","command":"L6,-30","interval":[0.0,1.0]},{"ids":["named:'edge_3_2'"],"sources":[{"name":"edge_3_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":86}],"start":"6,-30","command":"A6,6 0 0 0 3.70389940581,-29.5432771951A6,6 0 0 0 1.75735931288,-28.2426406871A6,6 0 0 0 0.456722804932,-26.2961005942A6,6 0 0 0 -7.9936057773e-15,-24","interval":[0.0,1.0]},{"ids":["named:'face_2'"],"sources":[{"name":"face_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":87}],"start":"0,-24","command":"L0,-6","interval":[0.0,1.0]},{"ids":["named:'edge_3_0'"],"sources":[{"name":"edge_3_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":88}],"start":"0,-6","command":"A6,6 0 0 0 0.456722804932,-3.70389940581A6,6 0 0 0 1.75735931288,-1.75735931288A6,6 0 0 0 3.70389940581,-0.456722804932A6,6 0 0 0 6,-0","interval":[0.0,1.0]}]],"offset":0.0,"position":16.0,"driver":{"name":"top_bevel","file":"../../../../../../src/anchorscad_models/basic/bevelled_profile.py","line":61},"profilePoint":[0.0,-16.0],"driverId":"named:'top_bevel'","pathId":"path0"},{"rings":[[{"ids":["named:'face_0'"],"sources":[{"name":"face_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":81}],"start":"6,-0.0492466376194","command":"L44,-0.0492466376194","interval":[0.0,1.0]},{"ids":["named:'edge_0_5'"],"sources":[{"name":"edge_0_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":82}],"start":"44,-0.0492466376194","command":"A5.95075336238,5.95075336238 0 0 0 46.2772547219,-0.502220765474A5.95075336238,5.95075336238 0 0 0 48.2078180557,-1.79218194429A5.95075336238,5.95075336238 0 0 0 49.4977792345,-3.72274527813A5.95075336238,5.95075336238 0 0 0 49.9507533624,-6","interval":[0.0,1.0]},{"ids":["named:'face_5'"],"sources":[{"name":"face_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":83}],"start":"49.9507533624,-6","command":"L49.9507533624,-24","interval":[0.0,1.0]},{"ids":["named:'edge_5_3'"],"sources":[{"name":"edge_5_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":84}],"start":"49.9507533624,-24","command":"A5.95075336238,5.95075336238 0 0 0 49.4977792345,-26.2772547219A5.95075336238,5.95075336238 0 0 0 48.2078180557,-28.2078180557A5.95075336238,5.95075336238 0 0 0 46.2772547219,-29.4977792345A5.95075336238,5.95075336238 0 0 0 44,-29.9507533624","interval":[0.0,1.0]},{"ids":["named:'face_3'"],"sources":[{"name":"face_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":85}],"start":"44,-29.9507533624","command":"L6,-29.9507533624","interval":[0.0,1.0]},{"ids":["named:'edge_3_2'"],"sources":[{"name":"edge_3_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":86}],"start":"6,-29.9507533624","command":"A5.95075336238,5.95075336238 0 0 0 3.72274527813,-29.4977792345A5.95075336238,5.95075336238 0 0 0 1.79218194429,-28.2078180557A5.95075336238,5.95075336238 0 0 0 0.502220765474,-26.2772547219A5.95075336238,5.95075336238 0 0 0 0.0492466376194,-24","interval":[0.0,1.0]},{"ids":["named:'face_2'"],"sources":[{"name":"face_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":87}],"start":"0.0492466376194,-24","command":"L0.0492466376194,-6","interval":[0.0,1.0]},{"ids":["named:'edge_3_0'"],"sources":[{"name":"edge_3_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":88}],"start":"0.0492466376194,-6","command":"A5.95075336238,5.95075336238 0 0 0 0.502220765474,-3.72274527813A5.95075336238,5.95075336238 0 0 0 1.79218194429,-1.79218194429A5.95075336238,5.95075336238 0 0 0 3.72274527813,-0.502220765474A5.95075336238,5.95075336238 0 0 0 6,-0.0492466376194","interval":[0.0,1.0]}]],"offset":-0.04924663761944909,"position":16.625737860160925,"driver":{"name":"top_bevel","file":"../../../../../../src/anchorscad_models/basic/bevelled_profile.py","line":61},"profilePoint":[-0.04924663761944909,-16.625737860160925],"driverId":"named:'top_bevel'","pathId":"path0"},{"rings":[[{"ids":["named:'face_0'"],"sources":[{"name":"face_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":81}],"start":"6,-0.195773934819","command":"L44,-0.195773934819","interval":[0.0,1.0]},{"ids":["named:'edge_0_5'"],"sources":[{"name":"edge_0_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":82}],"start":"44,-0.195773934819","command":"A5.80422606518,5.80422606518 0 0 0 46.2211811528,-0.637594336311A5.80422606518,5.80422606518 0 0 0 48.1042076102,-1.89579238977A5.80422606518,5.80422606518 0 0 0 49.3624056637,-3.77881884715A5.80422606518,5.80422606518 0 0 0 49.8042260652,-6","interval":[0.0,1.0]},{"ids":["named:'face_5'"],"sources":[{"name":"face_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":83}],"start":"49.8042260652,-6","command":"L49.8042260652,-24","interval":[0.0,1.0]},{"ids":["named:'edge_5_3'"],"sources":[{"name":"edge_5_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":84}],"start":"49.8042260652,-24","command":"A5.80422606518,5.80422606518 0 0 0 49.3624056637,-26.2211811528A5.80422606518,5.80422606518 0 0 0 48.1042076102,-28.1042076102A5.80422606518,5.80422606518 0 0 0 46.2211811528,-29.3624056637A5.80422606518,5.80422606518 0 0 0 44,-29.8042260652","interval":[0.0,1.0]},{"ids":["named:'face_3'"],"sources":[{"name":"face_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":85}],"start":"44,-29.8042260652","command":"L6,-29.8042260652","interval":[0.0,1.0]},{"ids":["named:'edge_3_2'"],"sources":[{"name":"edge_3_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":86}],"start":"6,-29.8042260652","command":"A5.80422606518,5.80422606518 0 0 0 3.77881884715,-29.3624056637A5.80422606518,5.80422606518 0 0 0 1.89579238977,-28.1042076102A5.80422606518,5.80422606518 0 0 0 0.637594336311,-26.2211811528A5.80422606518,5.80422606518 0 0 0 0.195773934819,-24","interval":[0.0,1.0]},{"ids":["named:'face_2'"],"sources":[{"name":"face_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":87}],"start":"0.195773934819,-24","command":"L0.195773934819,-6","interval":[0.0,1.0]},{"ids":["named:'edge_3_0'"],"sources":[{"name":"edge_3_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":88}],"start":"0.195773934819,-6","command":"A5.80422606518,5.80422606518 0 0 0 0.637594336311,-3.77881884715A5.80422606518,5.80422606518 0 0 0 1.89579238977,-1.89579238977A5.80422606518,5.80422606518 0 0 0 3.77881884715,-0.637594336311A5.80422606518,5.80422606518 0 0 0 6,-0.195773934819","interval":[0.0,1.0]}]],"offset":-0.1957739348193857,"position":17.23606797749979,"driver":{"name":"top_bevel","file":"../../../../../../src/anchorscad_models/basic/bevelled_profile.py","line":61},"profilePoint":[-0.1957739348193857,-17.23606797749979],"driverId":"named:'top_bevel'","pathId":"path0"},{"rings":[[{"ids":["named:'face_0'"],"sources":[{"name":"face_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":81}],"start":"6,-0.435973903247","command":"L44,-0.435973903247","interval":[0.0,1.0]},{"ids":["named:'edge_0_5'"],"sources":[{"name":"edge_0_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":82}],"start":"44,-0.435973903247","command":"A5.56402609675,5.56402609675 0 0 0 46.1292606045,-0.859510170851A5.56402609675,5.56402609675 0 0 0 47.9343605837,-2.06563941629A5.56402609675,5.56402609675 0 0 0 49.1404898291,-3.87073939553A5.56402609675,5.56402609675 0 0 0 49.5640260968,-6","interval":[0.0,1.0]},{"ids":["named:'face_5'"],"sources":[{"name":"face_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":83}],"start":"49.5640260968,-6","command":"L49.5640260968,-24","interval":[0.0,1.0]},{"ids":["named:'edge_5_3'"],"sources":[{"name":"edge_5_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":84}],"start":"49.5640260968,-24","command":"A5.56402609675,5.56402609675 0 0 0 49.1404898291,-26.1292606045A5.56402609675,5.56402609675 0 0 0 47.9343605837,-27.9343605837A5.56402609675,5.56402609675 0 0 0 46.1292606045,-29.1404898291A5.56402609675,5.56402609675 0 0 0 44,-29.5640260968","interval":[0.0,1.0]},{"ids":["named:'face_3'"],"sources":[{"name":"face_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":85}],"start":"44,-29.5640260968","command":"L6,-29.5640260968","interval":[0.0,1.0]},{"ids":["named:'edge_3_2'"],"sources":[{"name":"edge_3_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":86}],"start":"6,-29.5640260968","command":"A5.56402609675,5.56402609675 0 0 0 3.87073939553,-29.1404898291A5.56402609675,5.56402609675 0 0 0 2.06563941629,-27.9343605837A5.56402609675,5.56402609675 0 0 0 0.859510170851,-26.1292606045A5.56402609675,5.56402609675 0 0 0 0.435973903247,-24","interval":[0.0,1.0]},{"ids":["named:'face_2'"],"sources":[{"name":"face_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":87}],"start":"0.435973903247,-24","command":"L0.435973903247,-6","interval":[0.0,1.0]},{"ids":["named:'edge_3_0'"],"sources":[{"name":"edge_3_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":88}],"start":"0.435973903247,-6","command":"A5.56402609675,5.56402609675 0 0 0 0.859510170851,-3.87073939553A5.56402609675,5.56402609675 0 0 0 2.06563941629,-2.06563941629A5.56402609675,5.56402609675 0 0 0 3.87073939553,-0.859510170851A5.56402609675,5.56402609675 0 0 0 6,-0.435973903247","interval":[0.0,1.0]}]],"offset":-0.43597390324652857,"position":17.815961998958187,"driver":{"name":"top_bevel","file":"../../../../../../src/anchorscad_models/basic/bevelled_profile.py","line":61},"profilePoint":[-0.43597390324652857,-17.815961998958187],"driverId":"named:'top_bevel'","pathId":"path0"},{"rings":[[{"ids":["named:'face_0'"],"sources":[{"name":"face_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":81}],"start":"6,-0.7639320225","command":"L44,-0.7639320225","interval":[0.0,1.0]},{"ids":["named:'edge_0_5'"],"sources":[{"name":"edge_0_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":82}],"start":"44,-0.7639320225","command":"A5.2360679775,5.2360679775 0 0 0 46.0037564657,-1.16250396475A5.2360679775,5.2360679775 0 0 0 47.7024591736,-2.29754082636A5.2360679775,5.2360679775 0 0 0 48.8374960352,-3.99624353427A5.2360679775,5.2360679775 0 0 0 49.2360679775,-6","interval":[0.0,1.0]},{"ids":["named:'face_5'"],"sources":[{"name":"face_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":83}],"start":"49.2360679775,-6","command":"L49.2360679775,-24","interval":[0.0,1.0]},{"ids":["named:'edge_5_3'"],"sources":[{"name":"edge_5_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":84}],"start":"49.2360679775,-24","command":"A5.2360679775,5.2360679775 0 0 0 48.8374960352,-26.0037564657A5.2360679775,5.2360679775 0 0 0 47.7024591736,-27.7024591736A5.2360679775,5.2360679775 0 0 0 46.0037564657,-28.8374960352A5.2360679775,5.2360679775 0 0 0 44,-29.2360679775","interval":[0.0,1.0]},{"ids":["named:'face_3'"],"sources":[{"name":"face_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":85}],"start":"44,-29.2360679775","command":"L6,-29.2360679775","interval":[0.0,1.0]},{"ids":["named:'edge_3_2'"],"sources":[{"name":"edge_3_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":86}],"start":"6,-29.2360679775","command":"A5.2360679775,5.2360679775 0 0 0 3.99624353427,-28.8374960352A5.2360679775,5.2360679775 0 0 0 2.29754082636,-27.7024591736A5.2360679775,5.2360679775 0 0 0 1.16250396475,-26.0037564657A5.2360679775,5.2360679775 0 0 0 0.7639320225,-24","interval":[0.0,1.0]},{"ids":["named:'face_2'"],"sources":[{"name":"face_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":87}],"start":"0.7639320225,-24","command":"L0.7639320225,-6","interval":[0.0,1.0]},{"ids":["named:'edge_3_0'"],"sources":[{"name":"edge_3_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":88}],"start":"0.7639320225,-6","command":"A5.2360679775,5.2360679775 0 0 0 1.16250396475,-3.99624353427A5.2360679775,5.2360679775 0 0 0 2.29754082636,-2.29754082636A5.2360679775,5.2360679775 0 0 0 3.99624353427,-1.16250396475A5.2360679775,5.2360679775 0 0 0 6,-0.7639320225","interval":[0.0,1.0]}]],"offset":-0.7639320225002102,"position":18.351141009169893,"driver":{"name":"top_bevel","file":"../../../../../../src/anchorscad_models/basic/bevelled_profile.py","line":61},"profilePoint":[-0.7639320225002102,-18.351141009169893],"driverId":"named:'top_bevel'","pathId":"path0"},{"rings":[[{"ids":["named:'face_0'"],"sources":[{"name":"face_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":81}],"start":"6,-1.17157287525","command":"L44,-1.17157287525","interval":[0.0,1.0]},{"ids":["named:'edge_0_5'"],"sources":[{"name":"edge_0_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":82}],"start":"44,-1.17157287525","command":"A4.82842712475,4.82842712475 0 0 0 45.847759065,-1.53911500522A4.82842712475,4.82842712475 0 0 0 47.4142135624,-2.58578643763A4.82842712475,4.82842712475 0 0 0 48.4608849948,-4.15224093498A4.82842712475,4.82842712475 0 0 0 48.8284271247,-6","interval":[0.0,1.0]},{"ids":["named:'face_5'"],"sources":[{"name":"face_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":83}],"start":"48.8284271247,-6","command":"L48.8284271247,-24","interval":[0.0,1.0]},{"ids":["named:'edge_5_3'"],"sources":[{"name":"edge_5_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":84}],"start":"48.8284271247,-24","command":"A4.82842712475,4.82842712475 0 0 0 48.4608849948,-25.847759065A4.82842712475,4.82842712475 0 0 0 47.4142135624,-27.4142135624A4.82842712475,4.82842712475 0 0 0 45.847759065,-28.4608849948A4.82842712475,4.82842712475 0 0 0 44,-28.8284271247","interval":[0.0,1.0]},{"ids":["named:'face_3'"],"sources":[{"name":"face_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":85}],"start":"44,-28.8284271247","command":"L6,-28.8284271247","interval":[0.0,1.0]},{"ids":["named:'edge_3_2'"],"sources":[{"name":"edge_3_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":86}],"start":"6,-28.8284271247","command":"A4.82842712475,4.82842712475 0 0 0 4.15224093498,-28.4608849948A4.82842712475,4.82842712475 0 0 0 2.58578643763,-27.4142135624A4.82842712475,4.82842712475 0 0 0 1.53911500522,-25.847759065A4.82842712475,4.82842712475 0 0 0 1.17157287525,-24","interval":[0.0,1.0]},{"ids":["named:'face_2'"],"sources":[{"name":"face_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":87}],"start":"1.17157287525,-24","command":"L1.17157287525,-6","interval":[0.0,1.0]},{"ids":["named:'edge_3_0'"],"sources":[{"name":"edge_3_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":88}],"start":"1.17157287525,-6","command":"A4.82842712475,4.82842712475 0 0 0 1.53911500522,-4.15224093498A4.82842712475,4.82842712475 0 0 0 2.58578643763,-2.58578643763A4.82842712475,4.82842712475 0 0 0 4.15224093498,-1.53911500522A4.82842712475,4.82842712475 0 0 0 6,-1.17157287525","interval":[0.0,1.0]}]],"offset":-1.17157287525381,"position":18.82842712474619,"driver":{"name":"top_bevel","file":"../../../../../../src/anchorscad_models/basic/bevelled_profile.py","line":61},"profilePoint":[-1.17157287525381,-18.82842712474619],"driverId":"named:'top_bevel'","pathId":"path0"},{"rings":[[{"ids":["named:'face_0'"],"sources":[{"name":"face_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":81}],"start":"6,-1.64885899083","command":"L44,-1.64885899083","interval":[0.0,1.0]},{"ids":["named:'edge_0_5'"],"sources":[{"name":"edge_0_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":82}],"start":"44,-1.64885899083","command":"A4.35114100917,4.35114100917 0 0 0 45.6651095761,-1.98006987856A4.35114100917,4.35114100917 0 0 0 47.0767213135,-2.92327868652A4.35114100917,4.35114100917 0 0 0 48.0199301214,-4.33489042391A4.35114100917,4.35114100917 0 0 0 48.3511410092,-6","interval":[0.0,1.0]},{"ids":["named:'face_5'"],"sources":[{"name":"face_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":83}],"start":"48.3511410092,-6","command":"L48.3511410092,-24","interval":[0.0,1.0]},{"ids":["named:'edge_5_3'"],"sources":[{"name":"edge_5_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":84}],"start":"48.3511410092,-24","command":"A4.35114100917,4.35114100917 0 0 0 48.0199301214,-25.6651095761A4.35114100917,4.35114100917 0 0 0 47.0767213135,-27.0767213135A4.35114100917,4.35114100917 0 0 0 45.6651095761,-28.0199301214A4.35114100917,4.35114100917 0 0 0 44,-28.3511410092","interval":[0.0,1.0]},{"ids":["named:'face_3'"],"sources":[{"name":"face_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":85}],"start":"44,-28.3511410092","command":"L6,-28.3511410092","interval":[0.0,1.0]},{"ids":["named:'edge_3_2'"],"sources":[{"name":"edge_3_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":86}],"start":"6,-28.3511410092","command":"A4.35114100917,4.35114100917 0 0 0 4.33489042391,-28.0199301214A4.35114100917,4.35114100917 0 0 0 2.92327868652,-27.0767213135A4.35114100917,4.35114100917 0 0 0 1.98006987856,-25.6651095761A4.35114100917,4.35114100917 0 0 0 1.64885899083,-24","interval":[0.0,1.0]},{"ids":["named:'face_2'"],"sources":[{"name":"face_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":87}],"start":"1.64885899083,-24","command":"L1.64885899083,-6","interval":[0.0,1.0]},{"ids":["named:'edge_3_0'"],"sources":[{"name":"edge_3_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":88}],"start":"1.64885899083,-6","command":"A4.35114100917,4.35114100917 0 0 0 1.98006987856,-4.33489042391A4.35114100917,4.35114100917 0 0 0 2.92327868652,-2.92327868652A4.35114100917,4.35114100917 0 0 0 4.33489042391,-1.98006987856A4.35114100917,4.35114100917 0 0 0 6,-1.64885899083","interval":[0.0,1.0]}]],"offset":-1.6488589908301077,"position":19.23606797749979,"driver":{"name":"top_bevel","file":"../../../../../../src/anchorscad_models/basic/bevelled_profile.py","line":61},"profilePoint":[-1.6488589908301077,-19.23606797749979],"driverId":"named:'top_bevel'","pathId":"path0"},{"rings":[[{"ids":["named:'face_0'"],"sources":[{"name":"face_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":81}],"start":"6,-2.18403800104","command":"L44,-2.18403800104","interval":[0.0,1.0]},{"ids":["named:'edge_0_5'"],"sources":[{"name":"edge_0_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":82}],"start":"44,-2.18403800104","command":"A3.81596199896,3.81596199896 0 0 0 45.4603054355,-2.47451081232A3.81596199896,3.81596199896 0 0 0 46.6982926062,-3.30170739379A3.81596199896,3.81596199896 0 0 0 47.5254891877,-4.53969456446A3.81596199896,3.81596199896 0 0 0 47.815961999,-6","interval":[0.0,1.0]},{"ids":["named:'face_5'"],"sources":[{"name":"face_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":83}],"start":"47.815961999,-6","command":"L47.815961999,-24","interval":[0.0,1.0]},{"ids":["named:'edge_5_3'"],"sources":[{"name":"edge_5_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":84}],"start":"47.815961999,-24","command":"A3.81596199896,3.81596199896 0 0 0 47.5254891877,-25.4603054355A3.81596199896,3.81596199896 0 0 0 46.6982926062,-26.6982926062A3.81596199896,3.81596199896 0 0 0 45.4603054355,-27.5254891877A3.81596199896,3.81596199896 0 0 0 44,-27.815961999","interval":[0.0,1.0]},{"ids":["named:'face_3'"],"sources":[{"name":"face_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":85}],"start":"44,-27.815961999","command":"L6,-27.815961999","interval":[0.0,1.0]},{"ids":["named:'edge_3_2'"],"sources":[{"name":"edge_3_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":86}],"start":"6,-27.815961999","command":"A3.81596199896,3.81596199896 0 0 0 4.53969456446,-27.5254891877A3.81596199896,3.81596199896 0 0 0 3.30170739379,-26.6982926062A3.81596199896,3.81596199896 0 0 0 2.47451081232,-25.4603054355A3.81596199896,3.81596199896 0 0 0 2.18403800104,-24","interval":[0.0,1.0]},{"ids":["named:'face_2'"],"sources":[{"name":"face_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":87}],"start":"2.18403800104,-24","command":"L2.18403800104,-6","interval":[0.0,1.0]},{"ids":["named:'edge_3_0'"],"sources":[{"name":"edge_3_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":88}],"start":"2.18403800104,-6","command":"A3.81596199896,3.81596199896 0 0 0 2.47451081232,-4.53969456446A3.81596199896,3.81596199896 0 0 0 3.30170739379,-3.30170739379A3.81596199896,3.81596199896 0 0 0 4.53969456446,-2.47451081232A3.81596199896,3.81596199896 0 0 0 6,-2.18403800104","interval":[0.0,1.0]}]],"offset":-2.184038001041812,"position":19.564026096753473,"driver":{"name":"top_bevel","file":"../../../../../../src/anchorscad_models/basic/bevelled_profile.py","line":61},"profilePoint":[-2.184038001041812,-19.564026096753473],"driverId":"named:'top_bevel'","pathId":"path0"},{"rings":[[{"ids":["named:'face_0'"],"sources":[{"name":"face_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":81}],"start":"6,-2.7639320225","command":"L44,-2.7639320225","interval":[0.0,1.0]},{"ids":["named:'edge_0_5'"],"sources":[{"name":"edge_0_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":82}],"start":"44,-2.7639320225","command":"A3.2360679775,3.2360679775 0 0 0 45.238389601,-3.01026302977A3.2360679775,3.2360679775 0 0 0 46.2882456113,-3.71175438873A3.2360679775,3.2360679775 0 0 0 46.9897369702,-4.761610399A3.2360679775,3.2360679775 0 0 0 47.2360679775,-6","interval":[0.0,1.0]},{"ids":["named:'face_5'"],"sources":[{"name":"face_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":83}],"start":"47.2360679775,-6","command":"L47.2360679775,-24","interval":[0.0,1.0]},{"ids":["named:'edge_5_3'"],"sources":[{"name":"edge_5_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":84}],"start":"47.2360679775,-24","command":"A3.2360679775,3.2360679775 0 0 0 46.9897369702,-25.238389601A3.2360679775,3.2360679775 0 0 0 46.2882456113,-26.2882456113A3.2360679775,3.2360679775 0 0 0 45.238389601,-26.9897369702A3.2360679775,3.2360679775 0 0 0 44,-27.2360679775","interval":[0.0,1.0]},{"ids":["named:'face_3'"],"sources":[{"name":"face_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":85}],"start":"44,-27.2360679775","command":"L6,-27.2360679775","interval":[0.0,1.0]},{"ids":["named:'edge_3_2'"],"sources":[{"name":"edge_3_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":86}],"start":"6,-27.2360679775","command":"A3.2360679775,3.2360679775 0 0 0 4.761610399,-26.9897369702A3.2360679775,3.2360679775 0 0 0 3.71175438873,-26.2882456113A3.2360679775,3.2360679775 0 0 0 3.01026302977,-25.238389601A3.2360679775,3.2360679775 0 0 0 2.7639320225,-24","interval":[0.0,1.0]},{"ids":["named:'face_2'"],"sources":[{"name":"face_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":87}],"start":"2.7639320225,-24","command":"L2.7639320225,-6","interval":[0.0,1.0]},{"ids":["named:'edge_3_0'"],"sources":[{"name":"edge_3_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":88}],"start":"2.7639320225,-6","command":"A3.2360679775,3.2360679775 0 0 0 3.01026302977,-4.761610399A3.2360679775,3.2360679775 0 0 0 3.71175438873,-3.71175438873A3.2360679775,3.2360679775 0 0 0 4.761610399,-3.01026302977A3.2360679775,3.2360679775 0 0 0 6,-2.7639320225","interval":[0.0,1.0]}]],"offset":-2.76393202250021,"position":19.804226065180615,"driver":{"name":"top_bevel","file":"../../../../../../src/anchorscad_models/basic/bevelled_profile.py","line":61},"profilePoint":[-2.76393202250021,-19.804226065180615],"driverId":"named:'top_bevel'","pathId":"path0"},{"rings":[[{"ids":["named:'face_0'"],"sources":[{"name":"face_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":81}],"start":"6,-3.37426213984","command":"L44,-3.37426213984","interval":[0.0,1.0]},{"ids":["named:'edge_0_5'"],"sources":[{"name":"edge_0_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":82}],"start":"44,-3.37426213984","command":"A2.62573786016,2.62573786016 0 0 0 45.0048263768,-3.57413453326A2.62573786016,2.62573786016 0 0 0 45.8566770465,-4.14332295346A2.62573786016,2.62573786016 0 0 0 46.4258654667,-4.99517362318A2.62573786016,2.62573786016 0 0 0 46.6257378602,-6","interval":[0.0,1.0]},{"ids":["named:'face_5'"],"sources":[{"name":"face_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":83}],"start":"46.6257378602,-6","command":"L46.6257378602,-24","interval":[0.0,1.0]},{"ids":["named:'edge_5_3'"],"sources":[{"name":"edge_5_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":84}],"start":"46.6257378602,-24","command":"A2.62573786016,2.62573786016 0 0 0 46.4258654667,-25.0048263768A2.62573786016,2.62573786016 0 0 0 45.8566770465,-25.8566770465A2.62573786016,2.62573786016 0 0 0 45.0048263768,-26.4258654667A2.62573786016,2.62573786016 0 0 0 44,-26.6257378602","interval":[0.0,1.0]},{"ids":["named:'face_3'"],"sources":[{"name":"face_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":85}],"start":"44,-26.6257378602","command":"L6,-26.6257378602","interval":[0.0,1.0]},{"ids":["named:'edge_3_2'"],"sources":[{"name":"edge_3_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":86}],"start":"6,-26.6257378602","command":"A2.62573786016,2.62573786016 0 0 0 4.99517362318,-26.4258654667A2.62573786016,2.62573786016 0 0 0 4.14332295346,-25.8566770465A2.62573786016,2.62573786016 0 0 0 3.57413453326,-25.0048263768A2.62573786016,2.62573786016 0 0 0 3.37426213984,-24","interval":[0.0,1.0]},{"ids":["named:'face_2'"],"sources":[{"name":"face_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":87}],"start":"3.37426213984,-24","command":"L3.37426213984,-6","interval":[0.0,1.0]},{"ids":["named:'edge_3_0'"],"sources":[{"name":"edge_3_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":88}],"start":"3.37426213984,-6","command":"A2.62573786016,2.62573786016 0 0 0 3.57413453326,-4.99517362318A2.62573786016,2.62573786016 0 0 0 4.14332295346,-4.14332295346A2.62573786016,2.62573786016 0 0 0 4.99517362318,-3.57413453326A2.62573786016,2.62573786016 0 0 0 6,-3.37426213984","interval":[0.0,1.0]}]],"offset":-3.3742621398390766,"position":19.950753362380553,"driver":{"name":"top_bevel","file":"../../../../../../src/anchorscad_models/basic/bevelled_profile.py","line":61},"profilePoint":[-3.3742621398390766,-19.950753362380553],"driverId":"named:'top_bevel'","pathId":"path0"},{"rings":[[{"ids":["named:'face_0'"],"sources":[{"name":"face_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":81}],"start":"6,-4","command":"L44,-4","interval":[0.0,1.0]},{"ids":["named:'edge_0_5'"],"sources":[{"name":"edge_0_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":82}],"start":"44,-4","command":"A2,2 0 0 0 44.7653668647,-4.15224093498A2,2 0 0 0 45.4142135624,-4.58578643763A2,2 0 0 0 45.847759065,-5.23463313527A2,2 0 0 0 46,-6","interval":[0.0,1.0]},{"ids":["named:'face_5'"],"sources":[{"name":"face_5","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":83}],"start":"46,-6","command":"L46,-24","interval":[0.0,1.0]},{"ids":["named:'edge_5_3'"],"sources":[{"name":"edge_5_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":84}],"start":"46,-24","command":"A2,2 0 0 0 45.847759065,-24.7653668647A2,2 0 0 0 45.4142135624,-25.4142135624A2,2 0 0 0 44.7653668647,-25.847759065A2,2 0 0 0 44,-26","interval":[0.0,1.0]},{"ids":["named:'face_3'"],"sources":[{"name":"face_3","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":85}],"start":"44,-26","command":"L6,-26","interval":[0.0,1.0]},{"ids":["named:'edge_3_2'"],"sources":[{"name":"edge_3_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":86}],"start":"6,-26","command":"A2,2 0 0 0 5.23463313527,-25.847759065A2,2 0 0 0 4.58578643763,-25.4142135624A2,2 0 0 0 4.15224093498,-24.7653668647A2,2 0 0 0 4,-24","interval":[0.0,1.0]},{"ids":["named:'face_2'"],"sources":[{"name":"face_2","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":87}],"start":"4,-24","command":"L4,-6","interval":[0.0,1.0]},{"ids":["named:'edge_3_0'"],"sources":[{"name":"edge_3_0","file":"../../../../../../src/anchorscad_models/basic/box_side_bevels.py","line":88}],"start":"4,-6","command":"A2,2 0 0 0 4.15224093498,-5.23463313527A2,2 0 0 0 4.58578643763,-4.58578643763A2,2 0 0 0 5.23463313527,-4.15224093498A2,2 0 0 0 6,-4","interval":[0.0,1.0]}]],"offset":-3.9999999999999996,"position":20.0,"driver":{"name":"top_bevel","file":"../../../../../../src/anchorscad_models/basic/bevelled_profile.py","line":61},"profilePoint":[-3.9999999999999996,-20.0],"driverId":"named:'top_bevel'","pathId":"path0"}],"view":[-6.000000000000009,-36.0,62.00000000000001,42.0],"tolerance":0.001,"profile":[{"key":"named:'base_bevel'","d":"M-3,-0L0,-3"},{"key":"named:'side'","d":"M0,-3L0,-16"},{"key":"named:'top_bevel'","d":"M0,-16A4,4 0 0 0 -0.304481869955,-17.5307337295A4,4 0 0 0 -1.17157287525,-18.8284271247A4,4 0 0 0 -2.46926627054,-19.69551813A4,4 0 0 0 -4,-20"}],"profilePathId":"path1"}];
+    const root = document.getElementById("sweep");
+    const find = s => root.querySelector(s);
+    const picker = find("select"), slider = find("footer input"), svg = find("svg");
+    const [prev,next] = root.querySelectorAll("footer button");
+    const [outline,ghost,edges] = svg.children;
+    const labels = find(".labels"), reference = find(".legend input");
+    const fmt = n => Number(n.toFixed(5)).toString();
+    let group, selected;
+    function path(layer) {
+        return layer.rings.map(r => "M"+r[0].start+r.map(p => p.command).join("")+"Z").join("");
+    }
+    function source(box, items) {
+        box.replaceChildren();
+        for (const item of items) {
+            const name = document.createElement("b"), link = document.createElement("a");
+            name.textContent = item.name;
+            link.textContent = item.file.split(/[\\/]/).pop()+":"+item.line;
+            link.title = item.file+":"+item.line;
+            const relative = item.file.split("/").map(encodeURIComponent).join("/");
+            if (location.protocol === "file:") {
+                link.href = "vscode://file"+new URL(relative,location.href).pathname+":"+item.line;
+            } else {
+                link.textContent = link.title;
+            }
+            box.append(name,link);
+        }
+    }
+    function choose(piece) {
+        selected = JSON.stringify(piece.ids);
+        for (const line of edges.children) {
+            line.classList.toggle("active",line.dataset.key === selected);
+        }
+        for (const button of labels.children) {
+            button.setAttribute("aria-pressed",String(button.dataset.key === selected));
+        }
+        const box = find(".sources");
+        source(box,piece.sources);
+        if (!piece.sources.length) {
+            box.textContent = piece.ids.length ? "Automatic closure" : "Sampled outline · source unavailable";
+        }
+    }
+    const track = find(".track svg"), curve = find(".curve"), dots = find(".stations");
+    function profile() {
+        find(".track").hidden = !group.profile.length;
+        find(".layout").classList.toggle("profile", Boolean(group.profile.length));
+        if (!group.profile.length) { return; }
+        curve.replaceChildren();
+        dots.replaceChildren();
+        for (const part of group.profile) {
+            const segment = document.createElementNS(svg.namespaceURI,"path");
+            segment.dataset.key = part.key;
+            segment.setAttribute("d",part.d);
+            curve.append(segment);
+        }
+        const {x,y,width,height} = curve.getBBox();
+        const sx = width ? 110/width : 1, sy = 268/height;
+        const tx = (width ? 40 : 95)-sx*x, ty = 25-sy*y;
+        curve.setAttribute("transform", "matrix("+[sx,0,0,sy,tx,ty].join(" ")+")");
+        const unit = group.rotary ? "°" : "";
+        const ticks = [fmt(-y)+unit,fmt(-y-height)+unit,fmt(x),width ? fmt(x+width) : ""];
+        track.querySelectorAll("text").forEach((label,i) => { label.textContent = ticks[i]; });
+        const locations = group.layers.map(layer => {
+            const [d,h] = layer.profilePoint;
+            const point = new DOMPoint(tx+sx*d, ty+sy*h);
+            const dot = document.createElementNS(svg.namespaceURI,"circle");
+            dot.setAttribute("cx",point.x);
+            dot.setAttribute("cy",point.y);
+            dot.setAttribute("r",3);
+            dot.setAttribute("fill","#126663");
+            dots.append(dot);
+            return point;
+        });
+        track.onclick = event => {
+            const click = new DOMPoint(event.clientX,event.clientY).matrixTransform(track.getScreenCTM().inverse());
+            const distance = p => Math.hypot(p.x-click.x,p.y-click.y);
+            slider.value = locations.reduce((best,p,j) => distance(p)<distance(locations[best]) ? j : best,0);
+            draw();
+        };
+    }
+    function draw() {
+        const i = slider.valueAsNumber, layer = group.layers[i];
+        prev.disabled = i === 0;
+        next.disabled = i === group.layers.length-1;
+        find("output").textContent = "Layer "+(i+1)+" / "+group.layers.length;
+        const [first,second] = root.querySelectorAll(".metric");
+        first.hidden = group.kind === "Offset";
+        first.firstElementChild.textContent = group.rotary ? "Angle" : "Height";
+        first.lastElementChild.textContent = fmt(layer.position)+(group.rotary ? "°" : " mm");
+        const factory = group.kind === "Factory";
+        second.firstElementChild.textContent = factory ? "Parameter" : "Offset";
+        second.lastElementChild.textContent = factory ? fmt(layer.parameter) : fmt(layer.offset)+" mm";
+        find(".driver").hidden = !layer.driver;
+        if (layer.driver) {
+            source(find(".driver div"),[layer.driver]);
+            const point = dots.children[i];
+            find(".marker").setAttribute("cx",point.getAttribute("cx"));
+            find(".marker").setAttribute("cy",point.getAttribute("cy"));
+            for (const key of ["y1","y2"]) {
+                find(".guide").setAttribute(key,point.getAttribute("cy"));
+            }
+            for (const segment of curve.children) {
+                segment.classList.toggle("current",segment.dataset.key === layer.driverId);
+            }
+        }
+        outline.setAttribute("d",path(layer));
+        ghost.setAttribute("d",reference.checked && i ? path(group.layers[0]) : "");
+        edges.replaceChildren();
+        labels.replaceChildren();
+        const pieces = new Map();
+        for (const piece of layer.rings.flat()) {
+            const key = JSON.stringify(piece.ids);
+            const edge = document.createElementNS(svg.namespaceURI,"path");
+            edge.setAttribute("d","M"+piece.start+piece.command);
+            edge.setAttribute("vector-effect","non-scaling-stroke");
+            edge.dataset.key = key;
+            edge.onclick = () => choose(piece);
+            edges.append(edge);
+            if (pieces.has(key)) { continue; }
+            pieces.set(key,piece);
+            const button = document.createElement("button");
+            button.dataset.key = key;
+            button.textContent = piece.ids.length === 2 ? "Join "+[...pieces.values()].filter(p => p.ids.length === 2).length
+                : piece.sources[0]?.name || (piece.ids.length ? "Closure" : "Mesh");
+            button.onclick = () => choose(piece);
+            labels.append(button);
+        }
+        choose(pieces.get(selected) || [...pieces.values()].find(p => p.command.startsWith("C")) || pieces.values().next().value);
+    }
+    function switchGroup() {
+        group = sweeps[picker.selectedIndex];
+        selected = null;
+        profile();
+        svg.setAttribute("viewBox",group.view.join(" "));
+        slider.max = group.layers.length-1;
+        slider.value = Math.floor(Number(slider.max)/2);
+        slider.disabled = group.layers.length === 1;
+        reference.disabled = slider.disabled;
+        find(".note").textContent = "Select a curve to inspect its source. Sections precede twist, scale and placement. Spline fit target "+group.tolerance+" mm.";
+        draw();
+    }
+    for (const entry of sweeps) {
+        picker.add(new Option(entry.kind+" · "+entry.name));
+    }
+    picker.onchange = switchGroup;
+    slider.oninput = reference.onchange = draw;
+    prev.onclick = () => { slider.stepDown(); draw(); };
+    next.onclick = () => { slider.stepUp(); draw(); };
+    find("#save-section").onclick = () => {
+        const copy = svg.cloneNode(false);
+        copy.append(outline.cloneNode(false));
+        const url = URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(copy)],{type:"image/svg+xml"}));
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = "section-"+(slider.valueAsNumber+1)+".svg";
+        link.click();
+        setTimeout(() => URL.revokeObjectURL(url),1000);
+    };
+    switchGroup();
+})();
+</script>
+<details id="original-paths"><summary>Original paths and construction geometry</summary>
+  <!-- Text area to display segment information -->
+  <textarea 
+        id="infoArea" 
+        class="print-flow screen-flow"
+        placeholder="Hover over a path segment to display information. Click to select."></textarea>
+  <div class="main-container">
+      <div class="svg-path" id="div0">
+      <div class="svg-container">
+        <svg width="600.0" height="600.0" id="path0" class="svg_path" xmlns="http://www.w3.org/2000/svg">
+        <style>
+        #path0 > g > .shape {
+                    stroke: black;
+                    stroke-width: 0.159574;
+                    fill: #bfbf10;
+                }
+        #path0 > g > .construction_shape {
+                    stroke: black;
+                    stroke-width: 0.159574;
+                    fill: None;
+                }
+        #path0 > g > .path {
+                    stroke: black;
+                    stroke-width: 0.159574;
+                    fill: none;
+                    pointer-events: stroke;
+                }
+        #path0 > g > .construction {
+                    stroke: deepskyblue;
+                    stroke-width: 0.159574;
+                    fill: none;
+                    pointer-events: stroke;
+                }
+        #path0 > g > .path.selected,
+        #path0 > g > .path.selected:hover {
+                    stroke: green;
+                    stroke-width: 0.691489;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path0 > g > .path:hover {
+                    stroke: red;
+                    stroke-width: 0.478723;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path0 > g > .construction.selected,
+        #path0 > g > .construction.selected:hover {
+                    stroke: purple;
+                    stroke-width: 0.478723;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path0 > g > .construction:hover {
+                    stroke: orange;
+                    stroke-width: 0.37234;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path0 > g > .dot {
+                    fill: darkgreen;
+                    r: 0.691489;
+                    pointer-events: none;
+                }
+        #path0 > g > .cursor-dot {
+                    fill: yellow;
+                    r: 0.37234;
+                    pointer-events: none;
+                }
+        #path0 > g > .control-line {
+                    stroke: blue;
+                    stroke-width: 0.37234;
+                    stroke-dasharray: 1.06383;
+                }
+        #path0 > g > .graduation_small {
+                    stroke: #0000af;
+                    stroke-width: 0.10638297872340427;
+                    fill: none;
+                }
+        #path0 > g > .graduation_medium {
+                    stroke: #0000af;
+                    stroke-width: 0.15957446808510642;
+                    fill: none;
+                }
+        #path0 > g > .graduation_large {
+                    stroke: #0000af;
+                    stroke-width: 0.18085106382978725;
+                    fill: none;
+                }
+        #path0 > g > .grid_fives {
+                    stroke: #7010500f;
+                    stroke-width: 0.10638297872340427;
+                    }
+        #path0 > g > .grid_tens {
+                    stroke: #0070102f;
+                    stroke-width: 0.15957446808510642;
+                    }
+        #path0 > g > .grid_axes {
+                    stroke: #0000ffff;
+                    stroke-width: 0.18085106382978725;
+                    }
+        #path0 > g > text {
+                    fill: #101010;
+                    font-size: 0.10638297872340427em;
+                    }
+        #path0 > g > .frame {
+                    stroke: #00003f;
+                    stroke-width: 0.21276595744680854;
+                    fill: #f7f7f7;
+                }
+        </style>
+        <g transform="matrix(9.4,0,0,-9.4,65,441)">
+        <path d="M -1.59574 41.5957 L 51.5957 41.5957 L 51.5957 -11.5957 L -1.59574 -11.5957 Z" class="frame"/>
+        <path d="M 0 40.5319 L 0 -10.5319" class="grid_axes"/>
+        <path d="M -0.531915 0 L 50.5319 0" class="grid_axes"/>
+        <path d="M 6 0 L 44 0 A 6 6 0 0 1 50 6 L 50 24 A 6 6 0 0 1 44 30 L 6 30 A 6 6 0 0 1 0 24 L 0 6 A 6 6 0 0 1 6 0 Z" class="shape"/>
+        <path d="M 0 41.5957 L 0 40.5319" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.531915 42.1277) rotate(270) scale(1, -1)">0</text>
+        <path d="M 0 -11.5957 L 0 -10.5319" class="graduation_large"/>
+        <path d="M 0 40.5319 L 0 -10.5319" class="grid_tens"/>
+        <path d="M 2.5 41.5957 L 2.5 41.2766" class="graduation_small"/>
+        <path d="M 2.5 -11.5957 L 2.5 -11.2766" class="graduation_small"/>
+        <path d="M 5 41.5957 L 5 41.0638" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(4.46809 42.1277) rotate(270) scale(1, -1)">5</text>
+        <path d="M 5 -11.5957 L 5 -11.0638" class="graduation_medium"/>
+        <path d="M 5 41.0638 L 5 -11.0638" class="grid_fives"/>
+        <path d="M 7.5 41.5957 L 7.5 41.2766" class="graduation_small"/>
+        <path d="M 7.5 -11.5957 L 7.5 -11.2766" class="graduation_small"/>
+        <path d="M 10 41.5957 L 10 40.5319" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(9.46809 42.1277) rotate(270) scale(1, -1)">10</text>
+        <path d="M 10 -11.5957 L 10 -10.5319" class="graduation_large"/>
+        <path d="M 10 40.5319 L 10 -10.5319" class="grid_tens"/>
+        <path d="M 12.5 41.5957 L 12.5 41.2766" class="graduation_small"/>
+        <path d="M 12.5 -11.5957 L 12.5 -11.2766" class="graduation_small"/>
+        <path d="M 15 41.5957 L 15 41.0638" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(14.4681 42.1277) rotate(270) scale(1, -1)">15</text>
+        <path d="M 15 -11.5957 L 15 -11.0638" class="graduation_medium"/>
+        <path d="M 15 41.0638 L 15 -11.0638" class="grid_fives"/>
+        <path d="M 17.5 41.5957 L 17.5 41.2766" class="graduation_small"/>
+        <path d="M 17.5 -11.5957 L 17.5 -11.2766" class="graduation_small"/>
+        <path d="M 20 41.5957 L 20 40.5319" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(19.4681 42.1277) rotate(270) scale(1, -1)">20</text>
+        <path d="M 20 -11.5957 L 20 -10.5319" class="graduation_large"/>
+        <path d="M 20 40.5319 L 20 -10.5319" class="grid_tens"/>
+        <path d="M 22.5 41.5957 L 22.5 41.2766" class="graduation_small"/>
+        <path d="M 22.5 -11.5957 L 22.5 -11.2766" class="graduation_small"/>
+        <path d="M 25 41.5957 L 25 41.0638" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(24.4681 42.1277) rotate(270) scale(1, -1)">25</text>
+        <path d="M 25 -11.5957 L 25 -11.0638" class="graduation_medium"/>
+        <path d="M 25 41.0638 L 25 -11.0638" class="grid_fives"/>
+        <path d="M 27.5 41.5957 L 27.5 41.2766" class="graduation_small"/>
+        <path d="M 27.5 -11.5957 L 27.5 -11.2766" class="graduation_small"/>
+        <path d="M 30 41.5957 L 30 40.5319" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(29.4681 42.1277) rotate(270) scale(1, -1)">30</text>
+        <path d="M 30 -11.5957 L 30 -10.5319" class="graduation_large"/>
+        <path d="M 30 40.5319 L 30 -10.5319" class="grid_tens"/>
+        <path d="M 32.5 41.5957 L 32.5 41.2766" class="graduation_small"/>
+        <path d="M 32.5 -11.5957 L 32.5 -11.2766" class="graduation_small"/>
+        <path d="M 35 41.5957 L 35 41.0638" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(34.4681 42.1277) rotate(270) scale(1, -1)">35</text>
+        <path d="M 35 -11.5957 L 35 -11.0638" class="graduation_medium"/>
+        <path d="M 35 41.0638 L 35 -11.0638" class="grid_fives"/>
+        <path d="M 37.5 41.5957 L 37.5 41.2766" class="graduation_small"/>
+        <path d="M 37.5 -11.5957 L 37.5 -11.2766" class="graduation_small"/>
+        <path d="M 40 41.5957 L 40 40.5319" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(39.4681 42.1277) rotate(270) scale(1, -1)">40</text>
+        <path d="M 40 -11.5957 L 40 -10.5319" class="graduation_large"/>
+        <path d="M 40 40.5319 L 40 -10.5319" class="grid_tens"/>
+        <path d="M 42.5 41.5957 L 42.5 41.2766" class="graduation_small"/>
+        <path d="M 42.5 -11.5957 L 42.5 -11.2766" class="graduation_small"/>
+        <path d="M 45 41.5957 L 45 41.0638" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(44.4681 42.1277) rotate(270) scale(1, -1)">45</text>
+        <path d="M 45 -11.5957 L 45 -11.0638" class="graduation_medium"/>
+        <path d="M 45 41.0638 L 45 -11.0638" class="grid_fives"/>
+        <path d="M 47.5 41.5957 L 47.5 41.2766" class="graduation_small"/>
+        <path d="M 47.5 -11.5957 L 47.5 -11.2766" class="graduation_small"/>
+        <path d="M 50 41.5957 L 50 40.5319" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(49.4681 42.1277) rotate(270) scale(1, -1)">50</text>
+        <path d="M 50 -11.5957 L 50 -10.5319" class="graduation_large"/>
+        <path d="M 50 40.5319 L 50 -10.5319" class="grid_tens"/>
+        <path d="M -1.59574 -10 L -0.531915 -10" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-2.12766 -10.5319) rotate(0) scale(1, -1)">-10</text>
+        <path d="M 51.5957 -10 L 50.5319 -10" class="graduation_large"/>
+        <path d="M -0.531915 -10 L 50.5319 -10" class="grid_tens"/>
+        <path d="M -1.59574 -7.5 L -1.2766 -7.5" class="graduation_small"/>
+        <path d="M 51.5957 -7.5 L 51.2766 -7.5" class="graduation_small"/>
+        <path d="M -1.59574 -5 L -1.06383 -5" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(-2.12766 -5.53191) rotate(0) scale(1, -1)">-5</text>
+        <path d="M 51.5957 -5 L 51.0638 -5" class="graduation_medium"/>
+        <path d="M -1.06383 -5 L 51.0638 -5" class="grid_fives"/>
+        <path d="M -1.59574 -2.5 L -1.2766 -2.5" class="graduation_small"/>
+        <path d="M 51.5957 -2.5 L 51.2766 -2.5" class="graduation_small"/>
+        <path d="M -1.59574 0 L -0.531915 0" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-2.12766 -0.531915) rotate(0) scale(1, -1)">0</text>
+        <path d="M 51.5957 0 L 50.5319 0" class="graduation_large"/>
+        <path d="M -0.531915 0 L 50.5319 0" class="grid_tens"/>
+        <path d="M -1.59574 2.5 L -1.2766 2.5" class="graduation_small"/>
+        <path d="M 51.5957 2.5 L 51.2766 2.5" class="graduation_small"/>
+        <path d="M -1.59574 5 L -1.06383 5" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(-2.12766 4.46809) rotate(0) scale(1, -1)">5</text>
+        <path d="M 51.5957 5 L 51.0638 5" class="graduation_medium"/>
+        <path d="M -1.06383 5 L 51.0638 5" class="grid_fives"/>
+        <path d="M -1.59574 7.5 L -1.2766 7.5" class="graduation_small"/>
+        <path d="M 51.5957 7.5 L 51.2766 7.5" class="graduation_small"/>
+        <path d="M -1.59574 10 L -0.531915 10" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-2.12766 9.46809) rotate(0) scale(1, -1)">10</text>
+        <path d="M 51.5957 10 L 50.5319 10" class="graduation_large"/>
+        <path d="M -0.531915 10 L 50.5319 10" class="grid_tens"/>
+        <path d="M -1.59574 12.5 L -1.2766 12.5" class="graduation_small"/>
+        <path d="M 51.5957 12.5 L 51.2766 12.5" class="graduation_small"/>
+        <path d="M -1.59574 15 L -1.06383 15" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(-2.12766 14.4681) rotate(0) scale(1, -1)">15</text>
+        <path d="M 51.5957 15 L 51.0638 15" class="graduation_medium"/>
+        <path d="M -1.06383 15 L 51.0638 15" class="grid_fives"/>
+        <path d="M -1.59574 17.5 L -1.2766 17.5" class="graduation_small"/>
+        <path d="M 51.5957 17.5 L 51.2766 17.5" class="graduation_small"/>
+        <path d="M -1.59574 20 L -0.531915 20" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-2.12766 19.4681) rotate(0) scale(1, -1)">20</text>
+        <path d="M 51.5957 20 L 50.5319 20" class="graduation_large"/>
+        <path d="M -0.531915 20 L 50.5319 20" class="grid_tens"/>
+        <path d="M -1.59574 22.5 L -1.2766 22.5" class="graduation_small"/>
+        <path d="M 51.5957 22.5 L 51.2766 22.5" class="graduation_small"/>
+        <path d="M -1.59574 25 L -1.06383 25" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(-2.12766 24.4681) rotate(0) scale(1, -1)">25</text>
+        <path d="M 51.5957 25 L 51.0638 25" class="graduation_medium"/>
+        <path d="M -1.06383 25 L 51.0638 25" class="grid_fives"/>
+        <path d="M -1.59574 27.5 L -1.2766 27.5" class="graduation_small"/>
+        <path d="M 51.5957 27.5 L 51.2766 27.5" class="graduation_small"/>
+        <path d="M -1.59574 30 L -0.531915 30" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-2.12766 29.4681) rotate(0) scale(1, -1)">30</text>
+        <path d="M 51.5957 30 L 50.5319 30" class="graduation_large"/>
+        <path d="M -0.531915 30 L 50.5319 30" class="grid_tens"/>
+        <path d="M -1.59574 32.5 L -1.2766 32.5" class="graduation_small"/>
+        <path d="M 51.5957 32.5 L 51.2766 32.5" class="graduation_small"/>
+        <path d="M -1.59574 35 L -1.06383 35" class="graduation_medium"/>
+        <text text-anchor="end" transform="translate(-2.12766 34.4681) rotate(0) scale(1, -1)">35</text>
+        <path d="M 51.5957 35 L 51.0638 35" class="graduation_medium"/>
+        <path d="M -1.06383 35 L 51.0638 35" class="grid_fives"/>
+        <path d="M -1.59574 37.5 L -1.2766 37.5" class="graduation_small"/>
+        <path d="M 51.5957 37.5 L 51.2766 37.5" class="graduation_small"/>
+        <path d="M -1.59574 40 L -0.531915 40" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-2.12766 39.4681) rotate(0) scale(1, -1)">40</text>
+        <path d="M 51.5957 40 L 50.5319 40" class="graduation_large"/>
+        <path d="M -0.531915 40 L 50.5319 40" class="grid_tens"/>
+        <path d="M 6 0" id="seg_id82" class="segment path"/>
+        <path d="M 6 0 L 44 0" id="seg_id83" class="segment path"/>
+        <path d="M 44 0 A 6 6 0 0 1 50 6" id="seg_id84" class="segment path"/>
+        <path d="M 50 6 L 50 24" id="seg_id85" class="segment path"/>
+        <path d="M 50 24 A 6 6 0 0 1 44 30" id="seg_id86" class="segment path"/>
+        <path d="M 44 30 L 6 30" id="seg_id87" class="segment path"/>
+        <path d="M 6 30 A 6 6 0 0 1 0 24" id="seg_id88" class="segment path"/>
+        <path d="M 0 24 L 0 6" id="seg_id89" class="segment path"/>
+        <path d="M 0 6 A 6 6 0 0 1 6 0" id="seg_id90" class="segment path"/>
+        </g>
+        </svg>
+
+      </div>
+      <div class="buttons-container no-print">
+        <button class="download-button" onclick="downloadSVG('path0', 'anchorscad_path.svg')">Download SVG</button>
+        <button class="download-button" onclick="downloadPNG('path0', 'anchorscad_path.png')">Download PNG</button>
+      </div>
+    </div>
+    <div class="svg-path" id="div1">
+      <div class="svg-container">
+        <svg width="600.0" height="600.0" id="path1" class="svg_path" xmlns="http://www.w3.org/2000/svg">
+        <style>
+        #path1 > g > .shape {
+                    stroke: black;
+                    stroke-width: 0.0638298;
+                    fill: none;
+                }
+        #path1 > g > .construction_shape {
+                    stroke: black;
+                    stroke-width: 0.0638298;
+                    fill: None;
+                }
+        #path1 > g > .path {
+                    stroke: black;
+                    stroke-width: 0.0638298;
+                    fill: none;
+                    pointer-events: stroke;
+                }
+        #path1 > g > .construction {
+                    stroke: deepskyblue;
+                    stroke-width: 0.0638298;
+                    fill: none;
+                    pointer-events: stroke;
+                }
+        #path1 > g > .path.selected,
+        #path1 > g > .path.selected:hover {
+                    stroke: green;
+                    stroke-width: 0.276596;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path1 > g > .path:hover {
+                    stroke: red;
+                    stroke-width: 0.191489;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path1 > g > .construction.selected,
+        #path1 > g > .construction.selected:hover {
+                    stroke: purple;
+                    stroke-width: 0.191489;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path1 > g > .construction:hover {
+                    stroke: orange;
+                    stroke-width: 0.148936;
+                    fill: #0000;
+                    pointer-events: stroke;
+                }
+        #path1 > g > .dot {
+                    fill: darkgreen;
+                    r: 0.276596;
+                    pointer-events: none;
+                }
+        #path1 > g > .cursor-dot {
+                    fill: yellow;
+                    r: 0.148936;
+                    pointer-events: none;
+                }
+        #path1 > g > .control-line {
+                    stroke: blue;
+                    stroke-width: 0.148936;
+                    stroke-dasharray: 0.425532;
+                }
+        #path1 > g > .graduation_small {
+                    stroke: #0000af;
+                    stroke-width: 0.0425531914893617;
+                    fill: none;
+                }
+        #path1 > g > .graduation_medium {
+                    stroke: #0000af;
+                    stroke-width: 0.06382978723404255;
+                    fill: none;
+                }
+        #path1 > g > .graduation_large {
+                    stroke: #0000af;
+                    stroke-width: 0.07234042553191489;
+                    fill: none;
+                }
+        #path1 > g > .grid_fives {
+                    stroke: #7010500f;
+                    stroke-width: 0.0425531914893617;
+                    }
+        #path1 > g > .grid_tens {
+                    stroke: #0070102f;
+                    stroke-width: 0.06382978723404255;
+                    }
+        #path1 > g > .grid_axes {
+                    stroke: #0000ffff;
+                    stroke-width: 0.07234042553191489;
+                    }
+        #path1 > g > text {
+                    fill: #101010;
+                    font-size: 0.0425531914893617em;
+                    }
+        #path1 > g > .frame {
+                    stroke: #00003f;
+                    stroke-width: 0.0851063829787234;
+                    fill: #f7f7f7;
+                }
+        </style>
+        <g transform="matrix(23.5,0,0,-23.5,347,535)">
+        <path d="M -12.6383 20.6383 L 8.6383 20.6383 L 8.6383 -0.638298 L -12.6383 -0.638298 Z" class="frame"/>
+        <path d="M 0 20.2128 L 0 -0.212766" class="grid_axes"/>
+        <path d="M -12.2128 0 L 8.21277 0" class="grid_axes"/>
+        <path d="M -3 0 L 0 3 L 0 16 A 4 4 0 0 1 -4 20" class="shape"/>
+        <path d="M -12.5 20.6383 L -12.5 20.4255" class="graduation_medium"/>
+        <path d="M -12.5 -0.638298 L -12.5 -0.425532" class="graduation_medium"/>
+        <path d="M -12.5 20.4255 L -12.5 -0.425532" class="grid_fives"/>
+        <path d="M -12 20.6383 L -12 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.2128 20.8511) rotate(270) scale(1, -1)">-12</text>
+        <path d="M -12 -0.638298 L -12 -0.212766" class="graduation_large"/>
+        <path d="M -12 20.2128 L -12 -0.212766" class="grid_tens"/>
+        <path d="M -11.5 20.6383 L -11.5 20.4255" class="graduation_medium"/>
+        <path d="M -11.5 -0.638298 L -11.5 -0.425532" class="graduation_medium"/>
+        <path d="M -11.5 20.4255 L -11.5 -0.425532" class="grid_fives"/>
+        <path d="M -11 20.6383 L -11 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-11.2128 20.8511) rotate(270) scale(1, -1)">-11</text>
+        <path d="M -11 -0.638298 L -11 -0.212766" class="graduation_large"/>
+        <path d="M -11 20.2128 L -11 -0.212766" class="grid_tens"/>
+        <path d="M -10.5 20.6383 L -10.5 20.4255" class="graduation_medium"/>
+        <path d="M -10.5 -0.638298 L -10.5 -0.425532" class="graduation_medium"/>
+        <path d="M -10.5 20.4255 L -10.5 -0.425532" class="grid_fives"/>
+        <path d="M -10 20.6383 L -10 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-10.2128 20.8511) rotate(270) scale(1, -1)">-10</text>
+        <path d="M -10 -0.638298 L -10 -0.212766" class="graduation_large"/>
+        <path d="M -10 20.2128 L -10 -0.212766" class="grid_tens"/>
+        <path d="M -9.5 20.6383 L -9.5 20.4255" class="graduation_medium"/>
+        <path d="M -9.5 -0.638298 L -9.5 -0.425532" class="graduation_medium"/>
+        <path d="M -9.5 20.4255 L -9.5 -0.425532" class="grid_fives"/>
+        <path d="M -9 20.6383 L -9 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-9.21277 20.8511) rotate(270) scale(1, -1)">-9</text>
+        <path d="M -9 -0.638298 L -9 -0.212766" class="graduation_large"/>
+        <path d="M -9 20.2128 L -9 -0.212766" class="grid_tens"/>
+        <path d="M -8.5 20.6383 L -8.5 20.4255" class="graduation_medium"/>
+        <path d="M -8.5 -0.638298 L -8.5 -0.425532" class="graduation_medium"/>
+        <path d="M -8.5 20.4255 L -8.5 -0.425532" class="grid_fives"/>
+        <path d="M -8 20.6383 L -8 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-8.21277 20.8511) rotate(270) scale(1, -1)">-8</text>
+        <path d="M -8 -0.638298 L -8 -0.212766" class="graduation_large"/>
+        <path d="M -8 20.2128 L -8 -0.212766" class="grid_tens"/>
+        <path d="M -7.5 20.6383 L -7.5 20.4255" class="graduation_medium"/>
+        <path d="M -7.5 -0.638298 L -7.5 -0.425532" class="graduation_medium"/>
+        <path d="M -7.5 20.4255 L -7.5 -0.425532" class="grid_fives"/>
+        <path d="M -7 20.6383 L -7 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-7.21277 20.8511) rotate(270) scale(1, -1)">-7</text>
+        <path d="M -7 -0.638298 L -7 -0.212766" class="graduation_large"/>
+        <path d="M -7 20.2128 L -7 -0.212766" class="grid_tens"/>
+        <path d="M -6.5 20.6383 L -6.5 20.4255" class="graduation_medium"/>
+        <path d="M -6.5 -0.638298 L -6.5 -0.425532" class="graduation_medium"/>
+        <path d="M -6.5 20.4255 L -6.5 -0.425532" class="grid_fives"/>
+        <path d="M -6 20.6383 L -6 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-6.21277 20.8511) rotate(270) scale(1, -1)">-6</text>
+        <path d="M -6 -0.638298 L -6 -0.212766" class="graduation_large"/>
+        <path d="M -6 20.2128 L -6 -0.212766" class="grid_tens"/>
+        <path d="M -5.5 20.6383 L -5.5 20.4255" class="graduation_medium"/>
+        <path d="M -5.5 -0.638298 L -5.5 -0.425532" class="graduation_medium"/>
+        <path d="M -5.5 20.4255 L -5.5 -0.425532" class="grid_fives"/>
+        <path d="M -5 20.6383 L -5 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-5.21277 20.8511) rotate(270) scale(1, -1)">-5</text>
+        <path d="M -5 -0.638298 L -5 -0.212766" class="graduation_large"/>
+        <path d="M -5 20.2128 L -5 -0.212766" class="grid_tens"/>
+        <path d="M -4.5 20.6383 L -4.5 20.4255" class="graduation_medium"/>
+        <path d="M -4.5 -0.638298 L -4.5 -0.425532" class="graduation_medium"/>
+        <path d="M -4.5 20.4255 L -4.5 -0.425532" class="grid_fives"/>
+        <path d="M -4 20.6383 L -4 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-4.21277 20.8511) rotate(270) scale(1, -1)">-4</text>
+        <path d="M -4 -0.638298 L -4 -0.212766" class="graduation_large"/>
+        <path d="M -4 20.2128 L -4 -0.212766" class="grid_tens"/>
+        <path d="M -3.5 20.6383 L -3.5 20.4255" class="graduation_medium"/>
+        <path d="M -3.5 -0.638298 L -3.5 -0.425532" class="graduation_medium"/>
+        <path d="M -3.5 20.4255 L -3.5 -0.425532" class="grid_fives"/>
+        <path d="M -3 20.6383 L -3 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-3.21277 20.8511) rotate(270) scale(1, -1)">-3</text>
+        <path d="M -3 -0.638298 L -3 -0.212766" class="graduation_large"/>
+        <path d="M -3 20.2128 L -3 -0.212766" class="grid_tens"/>
+        <path d="M -2.5 20.6383 L -2.5 20.4255" class="graduation_medium"/>
+        <path d="M -2.5 -0.638298 L -2.5 -0.425532" class="graduation_medium"/>
+        <path d="M -2.5 20.4255 L -2.5 -0.425532" class="grid_fives"/>
+        <path d="M -2 20.6383 L -2 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-2.21277 20.8511) rotate(270) scale(1, -1)">-2</text>
+        <path d="M -2 -0.638298 L -2 -0.212766" class="graduation_large"/>
+        <path d="M -2 20.2128 L -2 -0.212766" class="grid_tens"/>
+        <path d="M -1.5 20.6383 L -1.5 20.4255" class="graduation_medium"/>
+        <path d="M -1.5 -0.638298 L -1.5 -0.425532" class="graduation_medium"/>
+        <path d="M -1.5 20.4255 L -1.5 -0.425532" class="grid_fives"/>
+        <path d="M -1 20.6383 L -1 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-1.21277 20.8511) rotate(270) scale(1, -1)">-1</text>
+        <path d="M -1 -0.638298 L -1 -0.212766" class="graduation_large"/>
+        <path d="M -1 20.2128 L -1 -0.212766" class="grid_tens"/>
+        <path d="M -0.5 20.6383 L -0.5 20.4255" class="graduation_medium"/>
+        <path d="M -0.5 -0.638298 L -0.5 -0.425532" class="graduation_medium"/>
+        <path d="M -0.5 20.4255 L -0.5 -0.425532" class="grid_fives"/>
+        <path d="M 0 20.6383 L 0 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-0.212766 20.8511) rotate(270) scale(1, -1)">0</text>
+        <path d="M 0 -0.638298 L 0 -0.212766" class="graduation_large"/>
+        <path d="M 0 20.2128 L 0 -0.212766" class="grid_tens"/>
+        <path d="M 0.5 20.6383 L 0.5 20.4255" class="graduation_medium"/>
+        <path d="M 0.5 -0.638298 L 0.5 -0.425532" class="graduation_medium"/>
+        <path d="M 0.5 20.4255 L 0.5 -0.425532" class="grid_fives"/>
+        <path d="M 1 20.6383 L 1 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(0.787234 20.8511) rotate(270) scale(1, -1)">1</text>
+        <path d="M 1 -0.638298 L 1 -0.212766" class="graduation_large"/>
+        <path d="M 1 20.2128 L 1 -0.212766" class="grid_tens"/>
+        <path d="M 1.5 20.6383 L 1.5 20.4255" class="graduation_medium"/>
+        <path d="M 1.5 -0.638298 L 1.5 -0.425532" class="graduation_medium"/>
+        <path d="M 1.5 20.4255 L 1.5 -0.425532" class="grid_fives"/>
+        <path d="M 2 20.6383 L 2 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(1.78723 20.8511) rotate(270) scale(1, -1)">2</text>
+        <path d="M 2 -0.638298 L 2 -0.212766" class="graduation_large"/>
+        <path d="M 2 20.2128 L 2 -0.212766" class="grid_tens"/>
+        <path d="M 2.5 20.6383 L 2.5 20.4255" class="graduation_medium"/>
+        <path d="M 2.5 -0.638298 L 2.5 -0.425532" class="graduation_medium"/>
+        <path d="M 2.5 20.4255 L 2.5 -0.425532" class="grid_fives"/>
+        <path d="M 3 20.6383 L 3 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(2.78723 20.8511) rotate(270) scale(1, -1)">3</text>
+        <path d="M 3 -0.638298 L 3 -0.212766" class="graduation_large"/>
+        <path d="M 3 20.2128 L 3 -0.212766" class="grid_tens"/>
+        <path d="M 3.5 20.6383 L 3.5 20.4255" class="graduation_medium"/>
+        <path d="M 3.5 -0.638298 L 3.5 -0.425532" class="graduation_medium"/>
+        <path d="M 3.5 20.4255 L 3.5 -0.425532" class="grid_fives"/>
+        <path d="M 4 20.6383 L 4 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(3.78723 20.8511) rotate(270) scale(1, -1)">4</text>
+        <path d="M 4 -0.638298 L 4 -0.212766" class="graduation_large"/>
+        <path d="M 4 20.2128 L 4 -0.212766" class="grid_tens"/>
+        <path d="M 4.5 20.6383 L 4.5 20.4255" class="graduation_medium"/>
+        <path d="M 4.5 -0.638298 L 4.5 -0.425532" class="graduation_medium"/>
+        <path d="M 4.5 20.4255 L 4.5 -0.425532" class="grid_fives"/>
+        <path d="M 5 20.6383 L 5 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(4.78723 20.8511) rotate(270) scale(1, -1)">5</text>
+        <path d="M 5 -0.638298 L 5 -0.212766" class="graduation_large"/>
+        <path d="M 5 20.2128 L 5 -0.212766" class="grid_tens"/>
+        <path d="M 5.5 20.6383 L 5.5 20.4255" class="graduation_medium"/>
+        <path d="M 5.5 -0.638298 L 5.5 -0.425532" class="graduation_medium"/>
+        <path d="M 5.5 20.4255 L 5.5 -0.425532" class="grid_fives"/>
+        <path d="M 6 20.6383 L 6 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(5.78723 20.8511) rotate(270) scale(1, -1)">6</text>
+        <path d="M 6 -0.638298 L 6 -0.212766" class="graduation_large"/>
+        <path d="M 6 20.2128 L 6 -0.212766" class="grid_tens"/>
+        <path d="M 6.5 20.6383 L 6.5 20.4255" class="graduation_medium"/>
+        <path d="M 6.5 -0.638298 L 6.5 -0.425532" class="graduation_medium"/>
+        <path d="M 6.5 20.4255 L 6.5 -0.425532" class="grid_fives"/>
+        <path d="M 7 20.6383 L 7 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(6.78723 20.8511) rotate(270) scale(1, -1)">7</text>
+        <path d="M 7 -0.638298 L 7 -0.212766" class="graduation_large"/>
+        <path d="M 7 20.2128 L 7 -0.212766" class="grid_tens"/>
+        <path d="M 7.5 20.6383 L 7.5 20.4255" class="graduation_medium"/>
+        <path d="M 7.5 -0.638298 L 7.5 -0.425532" class="graduation_medium"/>
+        <path d="M 7.5 20.4255 L 7.5 -0.425532" class="grid_fives"/>
+        <path d="M 8 20.6383 L 8 20.2128" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(7.78723 20.8511) rotate(270) scale(1, -1)">8</text>
+        <path d="M 8 -0.638298 L 8 -0.212766" class="graduation_large"/>
+        <path d="M 8 20.2128 L 8 -0.212766" class="grid_tens"/>
+        <path d="M 8.5 20.6383 L 8.5 20.4255" class="graduation_medium"/>
+        <path d="M 8.5 -0.638298 L 8.5 -0.425532" class="graduation_medium"/>
+        <path d="M 8.5 20.4255 L 8.5 -0.425532" class="grid_fives"/>
+        <path d="M -12.6383 -0.5 L -12.4255 -0.5" class="graduation_medium"/>
+        <path d="M 8.6383 -0.5 L 8.42553 -0.5" class="graduation_medium"/>
+        <path d="M -12.4255 -0.5 L 8.42553 -0.5" class="grid_fives"/>
+        <path d="M -12.6383 0 L -12.2128 0" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 -0.212766) rotate(0) scale(1, -1)">0</text>
+        <path d="M 8.6383 0 L 8.21277 0" class="graduation_large"/>
+        <path d="M -12.2128 0 L 8.21277 0" class="grid_tens"/>
+        <path d="M -12.6383 0.5 L -12.4255 0.5" class="graduation_medium"/>
+        <path d="M 8.6383 0.5 L 8.42553 0.5" class="graduation_medium"/>
+        <path d="M -12.4255 0.5 L 8.42553 0.5" class="grid_fives"/>
+        <path d="M -12.6383 1 L -12.2128 1" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 0.787234) rotate(0) scale(1, -1)">1</text>
+        <path d="M 8.6383 1 L 8.21277 1" class="graduation_large"/>
+        <path d="M -12.2128 1 L 8.21277 1" class="grid_tens"/>
+        <path d="M -12.6383 1.5 L -12.4255 1.5" class="graduation_medium"/>
+        <path d="M 8.6383 1.5 L 8.42553 1.5" class="graduation_medium"/>
+        <path d="M -12.4255 1.5 L 8.42553 1.5" class="grid_fives"/>
+        <path d="M -12.6383 2 L -12.2128 2" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 1.78723) rotate(0) scale(1, -1)">2</text>
+        <path d="M 8.6383 2 L 8.21277 2" class="graduation_large"/>
+        <path d="M -12.2128 2 L 8.21277 2" class="grid_tens"/>
+        <path d="M -12.6383 2.5 L -12.4255 2.5" class="graduation_medium"/>
+        <path d="M 8.6383 2.5 L 8.42553 2.5" class="graduation_medium"/>
+        <path d="M -12.4255 2.5 L 8.42553 2.5" class="grid_fives"/>
+        <path d="M -12.6383 3 L -12.2128 3" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 2.78723) rotate(0) scale(1, -1)">3</text>
+        <path d="M 8.6383 3 L 8.21277 3" class="graduation_large"/>
+        <path d="M -12.2128 3 L 8.21277 3" class="grid_tens"/>
+        <path d="M -12.6383 3.5 L -12.4255 3.5" class="graduation_medium"/>
+        <path d="M 8.6383 3.5 L 8.42553 3.5" class="graduation_medium"/>
+        <path d="M -12.4255 3.5 L 8.42553 3.5" class="grid_fives"/>
+        <path d="M -12.6383 4 L -12.2128 4" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 3.78723) rotate(0) scale(1, -1)">4</text>
+        <path d="M 8.6383 4 L 8.21277 4" class="graduation_large"/>
+        <path d="M -12.2128 4 L 8.21277 4" class="grid_tens"/>
+        <path d="M -12.6383 4.5 L -12.4255 4.5" class="graduation_medium"/>
+        <path d="M 8.6383 4.5 L 8.42553 4.5" class="graduation_medium"/>
+        <path d="M -12.4255 4.5 L 8.42553 4.5" class="grid_fives"/>
+        <path d="M -12.6383 5 L -12.2128 5" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 4.78723) rotate(0) scale(1, -1)">5</text>
+        <path d="M 8.6383 5 L 8.21277 5" class="graduation_large"/>
+        <path d="M -12.2128 5 L 8.21277 5" class="grid_tens"/>
+        <path d="M -12.6383 5.5 L -12.4255 5.5" class="graduation_medium"/>
+        <path d="M 8.6383 5.5 L 8.42553 5.5" class="graduation_medium"/>
+        <path d="M -12.4255 5.5 L 8.42553 5.5" class="grid_fives"/>
+        <path d="M -12.6383 6 L -12.2128 6" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 5.78723) rotate(0) scale(1, -1)">6</text>
+        <path d="M 8.6383 6 L 8.21277 6" class="graduation_large"/>
+        <path d="M -12.2128 6 L 8.21277 6" class="grid_tens"/>
+        <path d="M -12.6383 6.5 L -12.4255 6.5" class="graduation_medium"/>
+        <path d="M 8.6383 6.5 L 8.42553 6.5" class="graduation_medium"/>
+        <path d="M -12.4255 6.5 L 8.42553 6.5" class="grid_fives"/>
+        <path d="M -12.6383 7 L -12.2128 7" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 6.78723) rotate(0) scale(1, -1)">7</text>
+        <path d="M 8.6383 7 L 8.21277 7" class="graduation_large"/>
+        <path d="M -12.2128 7 L 8.21277 7" class="grid_tens"/>
+        <path d="M -12.6383 7.5 L -12.4255 7.5" class="graduation_medium"/>
+        <path d="M 8.6383 7.5 L 8.42553 7.5" class="graduation_medium"/>
+        <path d="M -12.4255 7.5 L 8.42553 7.5" class="grid_fives"/>
+        <path d="M -12.6383 8 L -12.2128 8" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 7.78723) rotate(0) scale(1, -1)">8</text>
+        <path d="M 8.6383 8 L 8.21277 8" class="graduation_large"/>
+        <path d="M -12.2128 8 L 8.21277 8" class="grid_tens"/>
+        <path d="M -12.6383 8.5 L -12.4255 8.5" class="graduation_medium"/>
+        <path d="M 8.6383 8.5 L 8.42553 8.5" class="graduation_medium"/>
+        <path d="M -12.4255 8.5 L 8.42553 8.5" class="grid_fives"/>
+        <path d="M -12.6383 9 L -12.2128 9" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 8.78723) rotate(0) scale(1, -1)">9</text>
+        <path d="M 8.6383 9 L 8.21277 9" class="graduation_large"/>
+        <path d="M -12.2128 9 L 8.21277 9" class="grid_tens"/>
+        <path d="M -12.6383 9.5 L -12.4255 9.5" class="graduation_medium"/>
+        <path d="M 8.6383 9.5 L 8.42553 9.5" class="graduation_medium"/>
+        <path d="M -12.4255 9.5 L 8.42553 9.5" class="grid_fives"/>
+        <path d="M -12.6383 10 L -12.2128 10" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 9.78723) rotate(0) scale(1, -1)">10</text>
+        <path d="M 8.6383 10 L 8.21277 10" class="graduation_large"/>
+        <path d="M -12.2128 10 L 8.21277 10" class="grid_tens"/>
+        <path d="M -12.6383 10.5 L -12.4255 10.5" class="graduation_medium"/>
+        <path d="M 8.6383 10.5 L 8.42553 10.5" class="graduation_medium"/>
+        <path d="M -12.4255 10.5 L 8.42553 10.5" class="grid_fives"/>
+        <path d="M -12.6383 11 L -12.2128 11" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 10.7872) rotate(0) scale(1, -1)">11</text>
+        <path d="M 8.6383 11 L 8.21277 11" class="graduation_large"/>
+        <path d="M -12.2128 11 L 8.21277 11" class="grid_tens"/>
+        <path d="M -12.6383 11.5 L -12.4255 11.5" class="graduation_medium"/>
+        <path d="M 8.6383 11.5 L 8.42553 11.5" class="graduation_medium"/>
+        <path d="M -12.4255 11.5 L 8.42553 11.5" class="grid_fives"/>
+        <path d="M -12.6383 12 L -12.2128 12" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 11.7872) rotate(0) scale(1, -1)">12</text>
+        <path d="M 8.6383 12 L 8.21277 12" class="graduation_large"/>
+        <path d="M -12.2128 12 L 8.21277 12" class="grid_tens"/>
+        <path d="M -12.6383 12.5 L -12.4255 12.5" class="graduation_medium"/>
+        <path d="M 8.6383 12.5 L 8.42553 12.5" class="graduation_medium"/>
+        <path d="M -12.4255 12.5 L 8.42553 12.5" class="grid_fives"/>
+        <path d="M -12.6383 13 L -12.2128 13" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 12.7872) rotate(0) scale(1, -1)">13</text>
+        <path d="M 8.6383 13 L 8.21277 13" class="graduation_large"/>
+        <path d="M -12.2128 13 L 8.21277 13" class="grid_tens"/>
+        <path d="M -12.6383 13.5 L -12.4255 13.5" class="graduation_medium"/>
+        <path d="M 8.6383 13.5 L 8.42553 13.5" class="graduation_medium"/>
+        <path d="M -12.4255 13.5 L 8.42553 13.5" class="grid_fives"/>
+        <path d="M -12.6383 14 L -12.2128 14" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 13.7872) rotate(0) scale(1, -1)">14</text>
+        <path d="M 8.6383 14 L 8.21277 14" class="graduation_large"/>
+        <path d="M -12.2128 14 L 8.21277 14" class="grid_tens"/>
+        <path d="M -12.6383 14.5 L -12.4255 14.5" class="graduation_medium"/>
+        <path d="M 8.6383 14.5 L 8.42553 14.5" class="graduation_medium"/>
+        <path d="M -12.4255 14.5 L 8.42553 14.5" class="grid_fives"/>
+        <path d="M -12.6383 15 L -12.2128 15" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 14.7872) rotate(0) scale(1, -1)">15</text>
+        <path d="M 8.6383 15 L 8.21277 15" class="graduation_large"/>
+        <path d="M -12.2128 15 L 8.21277 15" class="grid_tens"/>
+        <path d="M -12.6383 15.5 L -12.4255 15.5" class="graduation_medium"/>
+        <path d="M 8.6383 15.5 L 8.42553 15.5" class="graduation_medium"/>
+        <path d="M -12.4255 15.5 L 8.42553 15.5" class="grid_fives"/>
+        <path d="M -12.6383 16 L -12.2128 16" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 15.7872) rotate(0) scale(1, -1)">16</text>
+        <path d="M 8.6383 16 L 8.21277 16" class="graduation_large"/>
+        <path d="M -12.2128 16 L 8.21277 16" class="grid_tens"/>
+        <path d="M -12.6383 16.5 L -12.4255 16.5" class="graduation_medium"/>
+        <path d="M 8.6383 16.5 L 8.42553 16.5" class="graduation_medium"/>
+        <path d="M -12.4255 16.5 L 8.42553 16.5" class="grid_fives"/>
+        <path d="M -12.6383 17 L -12.2128 17" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 16.7872) rotate(0) scale(1, -1)">17</text>
+        <path d="M 8.6383 17 L 8.21277 17" class="graduation_large"/>
+        <path d="M -12.2128 17 L 8.21277 17" class="grid_tens"/>
+        <path d="M -12.6383 17.5 L -12.4255 17.5" class="graduation_medium"/>
+        <path d="M 8.6383 17.5 L 8.42553 17.5" class="graduation_medium"/>
+        <path d="M -12.4255 17.5 L 8.42553 17.5" class="grid_fives"/>
+        <path d="M -12.6383 18 L -12.2128 18" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 17.7872) rotate(0) scale(1, -1)">18</text>
+        <path d="M 8.6383 18 L 8.21277 18" class="graduation_large"/>
+        <path d="M -12.2128 18 L 8.21277 18" class="grid_tens"/>
+        <path d="M -12.6383 18.5 L -12.4255 18.5" class="graduation_medium"/>
+        <path d="M 8.6383 18.5 L 8.42553 18.5" class="graduation_medium"/>
+        <path d="M -12.4255 18.5 L 8.42553 18.5" class="grid_fives"/>
+        <path d="M -12.6383 19 L -12.2128 19" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 18.7872) rotate(0) scale(1, -1)">19</text>
+        <path d="M 8.6383 19 L 8.21277 19" class="graduation_large"/>
+        <path d="M -12.2128 19 L 8.21277 19" class="grid_tens"/>
+        <path d="M -12.6383 19.5 L -12.4255 19.5" class="graduation_medium"/>
+        <path d="M 8.6383 19.5 L 8.42553 19.5" class="graduation_medium"/>
+        <path d="M -12.4255 19.5 L 8.42553 19.5" class="grid_fives"/>
+        <path d="M -12.6383 20 L -12.2128 20" class="graduation_large"/>
+        <text text-anchor="end" transform="translate(-12.8511 19.7872) rotate(0) scale(1, -1)">20</text>
+        <path d="M 8.6383 20 L 8.21277 20" class="graduation_large"/>
+        <path d="M -12.2128 20 L 8.21277 20" class="grid_tens"/>
+        <path d="M -12.6383 20.5 L -12.4255 20.5" class="graduation_medium"/>
+        <path d="M 8.6383 20.5 L 8.42553 20.5" class="graduation_medium"/>
+        <path d="M -12.4255 20.5 L 8.42553 20.5" class="grid_fives"/>
+        <path d="M -3 0" id="seg_id91" class="segment path"/>
+        <path d="M -3 0 L 0 3" id="seg_id92" class="segment path"/>
+        <path d="M 0 3 L 0 16" id="seg_id93" class="segment path"/>
+        <path d="M 0 16 A 4 4 0 0 1 -4 20" id="seg_id94" class="segment path"/>
+        </g>
+        </svg>
+
+      </div>
+      <div class="buttons-container no-print">
+        <button class="download-button" onclick="downloadSVG('path1', 'anchorscad_path.svg')">Download SVG</button>
+        <button class="download-button" onclick="downloadPNG('path1', 'anchorscad_path.png')">Download PNG</button>
+      </div>
+    </div>
+  </div>
+</details></body></html>

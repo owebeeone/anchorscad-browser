@@ -1,0 +1,29 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    knife_block_3 [label="knife_block"];
+    slanted_block_4 [label="slanted_block"];
+    main_block_5 [label="main_block"];
+    slot_6 [label="\('slot',\ 0,\ 0\)"];
+    slot_7 [label="\('slot',\ 0,\ 1\)"];
+    slot_8 [label="\('slot',\ 0,\ 2\)"];
+    slot_9 [label="\('slot',\ 1,\ 0\)"];
+    slot_10 [label="\('slot',\ 1,\ 1\)"];
+    slot_11 [label="\('slot',\ 1,\ 2\)"];
+    slot_12 [label="\('slot',\ 2,\ 0\)"];
+    slot_13 [label="\('slot',\ 2,\ 1\)"];
+    base_cut_14 [label="base_cut"];
+    root_1 -> default_2;
+    default_2 -> knife_block_3;
+    knife_block_3 -> slanted_block_4;
+    slanted_block_4 -> main_block_5;
+    slanted_block_4 -> slot_6;
+    slanted_block_4 -> slot_7;
+    slanted_block_4 -> slot_8;
+    slanted_block_4 -> slot_9;
+    slanted_block_4 -> slot_10;
+    slanted_block_4 -> slot_11;
+    slanted_block_4 -> slot_12;
+    slanted_block_4 -> slot_13;
+    knife_block_3 -> base_cut_14;
+}

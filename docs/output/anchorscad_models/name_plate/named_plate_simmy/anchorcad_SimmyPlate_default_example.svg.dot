@@ -1,0 +1,18 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nSimmyPlate&quot;; console.log(s); alert(s);" tooltip=SimmyPlate]
+	plate_3 [label=plate href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;plate&#x27;\)\nRoundedSquarePlateWithText&quot;; console.log(s); alert(s);" tooltip=RoundedSquarePlateWithText]
+	cage_4 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;plate&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	plate_5 [label=plate href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;plate&#x27;,\ &#x27;plate&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_6 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;plate&#x27;,\ &#x27;plate&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_7 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;plate&#x27;,\ &#x27;plate&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	label_8 [label=label href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;plate&#x27;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_1 -> default_2
+	default_2 -> plate_3
+	plate_3 -> cage_4
+	plate_3 -> plate_5
+	plate_5 -> shell_6
+	plate_5 -> hull_7
+	plate_3 -> label_8
+}

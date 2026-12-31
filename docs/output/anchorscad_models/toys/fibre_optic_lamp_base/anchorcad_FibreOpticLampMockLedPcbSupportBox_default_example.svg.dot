@@ -1,0 +1,122 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1480 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_1481 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nFibreOpticLampMockLedPcbSupportBox&quot;; console.log(s); alert(s);" tooltip=FibreOpticLampMockLedPcbSupportBox]
+	support_box_1482 [label=support_box href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;support_box&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	mock_board_1483 [label=mock_board href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mock_board&#x27;\)\nFibreOpticLampMockLedAssembly&quot;; console.log(s); alert(s);" tooltip=FibreOpticLampMockLedAssembly]
+	board_1484 [label=board href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mock_board&#x27;,\ &#x27;board&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	led_1485 [label="\('led',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mock_board&#x27;,\ \(&#x27;led&#x27;,\ 0\)\)\nCylindricalLedBody&quot;; console.log(s); alert(s);" tooltip=CylindricalLedBody]
+	led_body_1486 [label=led_body href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mock_board&#x27;,\ \(&#x27;led&#x27;,\ 0\),\ &#x27;led_body&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	cutout_1487 [label=cutout href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mock_board&#x27;,\ \(&#x27;led&#x27;,\ 0\),\ &#x27;cutout&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	led_1488 [label="\('led',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mock_board&#x27;,\ \(&#x27;led&#x27;,\ 1\)\)\nCylindricalLedBody&quot;; console.log(s); alert(s);" tooltip=CylindricalLedBody]
+	led_body_1489 [label=led_body href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mock_board&#x27;,\ \(&#x27;led&#x27;,\ 1\),\ &#x27;led_body&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	cutout_1490 [label=cutout href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mock_board&#x27;,\ \(&#x27;led&#x27;,\ 1\),\ &#x27;cutout&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	led_1491 [label="\('led',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mock_board&#x27;,\ \(&#x27;led&#x27;,\ 2\)\)\nCylindricalLedBody&quot;; console.log(s); alert(s);" tooltip=CylindricalLedBody]
+	led_body_1492 [label=led_body href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mock_board&#x27;,\ \(&#x27;led&#x27;,\ 2\),\ &#x27;led_body&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	cutout_1493 [label=cutout href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mock_board&#x27;,\ \(&#x27;led&#x27;,\ 2\),\ &#x27;cutout&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pcb_hole_1494 [label="\('pcb_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mock_board&#x27;,\ \(&#x27;pcb_hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pcb_hole_1495 [label="\('pcb_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mock_board&#x27;,\ \(&#x27;pcb_hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pcb_screw_hole_1496 [label="\('pcb_screw_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_screw_hole&#x27;,\ 0\)\)\nFlatHeadScrew&quot;; console.log(s); alert(s);" tooltip=FlatHeadScrew]
+	screw_cage_1497 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_1498 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_1499 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_1500 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_1501 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	pcb_screw_hole_1502 [label="\('pcb_screw_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_screw_hole&#x27;,\ 1\)\)\nFlatHeadScrew&quot;; console.log(s); alert(s);" tooltip=FlatHeadScrew]
+	screw_cage_1503 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_screw_hole&#x27;,\ 1\),\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_1504 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_screw_hole&#x27;,\ 1\),\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_1505 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_screw_hole&#x27;,\ 1\),\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_1506 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_screw_hole&#x27;,\ 1\),\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_1507 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	1508 [label="'face_centre',\ 'base',\ " href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_1509 [label=coords href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_1510 [label=origin href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_1511 [label=x_arrow href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_1512 [label=stem href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_1513 [label=head href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_1514 [label=y_arrow href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_1515 [label=stem href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_1516 [label=head href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_1517 [label=z_arrow href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_1518 [label=stem href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_1519 [label=head href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_1520 [label=x href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_1521 [label=y href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_1522 [label=z href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_1523 [label=label href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;base&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	1524 [label="\('pcb_screw_hole',\ 0\),\ 'top',\ " href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_1525 [label=coords href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_1526 [label=origin href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_1527 [label=x_arrow href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_1528 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_1529 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_1530 [label=y_arrow href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_1531 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_1532 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_1533 [label=z_arrow href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_1534 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_1535 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_1536 [label=x href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_1537 [label=y href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_1538 [label=z href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_1539 [label=label href="javascript:s=&quot;\(&quot;\(&#x27;pcb_screw_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_1480 -> default_1481
+	default_1481 -> support_box_1482
+	default_1481 -> mock_board_1483
+	mock_board_1483 -> board_1484
+	mock_board_1483 -> led_1485
+	led_1485 -> led_body_1486
+	led_1485 -> cutout_1487
+	mock_board_1483 -> led_1488
+	led_1488 -> led_body_1489
+	led_1488 -> cutout_1490
+	mock_board_1483 -> led_1491
+	led_1491 -> led_body_1492
+	led_1491 -> cutout_1493
+	mock_board_1483 -> pcb_hole_1494
+	mock_board_1483 -> pcb_hole_1495
+	default_1481 -> pcb_screw_hole_1496
+	pcb_screw_hole_1496 -> screw_cage_1497
+	pcb_screw_hole_1496 -> tap_shaft_1498
+	pcb_screw_hole_1496 -> thru_shaft_1499
+	pcb_screw_hole_1496 -> access_hole_1500
+	pcb_screw_hole_1496 -> screw_hole_1501
+	default_1481 -> pcb_screw_hole_1502
+	pcb_screw_hole_1502 -> screw_cage_1503
+	pcb_screw_hole_1502 -> tap_shaft_1504
+	pcb_screw_hole_1502 -> thru_shaft_1505
+	pcb_screw_hole_1502 -> access_hole_1506
+	pcb_screw_hole_1502 -> screw_hole_1507
+	root_1480 -> 1508
+	1508 -> coords_1509
+	coords_1509 -> origin_1510
+	coords_1509 -> x_arrow_1511
+	x_arrow_1511 -> stem_1512
+	x_arrow_1511 -> head_1513
+	coords_1509 -> y_arrow_1514
+	y_arrow_1514 -> stem_1515
+	y_arrow_1514 -> head_1516
+	coords_1509 -> z_arrow_1517
+	z_arrow_1517 -> stem_1518
+	z_arrow_1517 -> head_1519
+	1508 -> x_1520
+	1508 -> y_1521
+	1508 -> z_1522
+	1508 -> label_1523
+	root_1480 -> 1524
+	1524 -> coords_1525
+	coords_1525 -> origin_1526
+	coords_1525 -> x_arrow_1527
+	x_arrow_1527 -> stem_1528
+	x_arrow_1527 -> head_1529
+	coords_1525 -> y_arrow_1530
+	y_arrow_1530 -> stem_1531
+	y_arrow_1530 -> head_1532
+	coords_1525 -> z_arrow_1533
+	z_arrow_1533 -> stem_1534
+	z_arrow_1533 -> head_1535
+	1524 -> x_1536
+	1524 -> y_1537
+	1524 -> z_1538
+	1524 -> label_1539
+}

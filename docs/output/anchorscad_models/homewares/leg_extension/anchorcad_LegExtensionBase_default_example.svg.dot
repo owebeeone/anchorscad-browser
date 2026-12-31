@@ -1,0 +1,8 @@
+digraph default {
+	graph [rankdir=LR]
+	root_29 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_30 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nLegExtensionBase&quot;; console.log(s); alert(s);" tooltip=LegExtensionBase]
+	leg_extension_31 [label=leg_extension href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;leg_extension&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	root_29 -> default_30
+	default_30 -> leg_extension_31
+}

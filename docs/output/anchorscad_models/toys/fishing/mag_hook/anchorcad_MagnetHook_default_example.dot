@@ -1,0 +1,27 @@
+digraph default {
+    root_6 [label="root"];
+    default_7 [label="default"];
+    hook_8 [label="hook"];
+    prism_9 [label="prism"];
+    10 [label="hook\-top"];
+    prism_11 [label="prism"];
+    cavity_12 [label="cavity"];
+    magnet_13 [label="magnet"];
+    string_14 [label="string"];
+    hole_15 [label="hole"];
+    cutter_16 [label="cutter"];
+    dovetail_cage_17 [label="dovetail_cage"];
+    front_18 [label="front"];
+    root_6 -> default_7;
+    default_7 -> hook_8;
+    hook_8 -> prism_9;
+    default_7 -> 10;
+    10 -> prism_11;
+    default_7 -> cavity_12;
+    cavity_12 -> magnet_13;
+    cavity_12 -> string_14;
+    cavity_12 -> hole_15;
+    default_7 -> cutter_16;
+    cutter_16 -> dovetail_cage_17;
+    cutter_16 -> front_18;
+}

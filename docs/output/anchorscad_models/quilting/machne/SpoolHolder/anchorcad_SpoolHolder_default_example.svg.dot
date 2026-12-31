@@ -1,0 +1,20 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nSpoolHolder&quot;; console.log(s); alert(s);" tooltip=SpoolHolder]
+	cage_3 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	shaft_hole_4 [label=shaft_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;shaft_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	holder_5 [label=holder href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;holder&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	holder_cutter_6 [label=holder_cutter href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;holder_cutter&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	rod_support_7 [label=rod_support href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;rod_support&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	rod_hole_8 [label=rod_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;rod_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	cut_box_9 [label=cut_box href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_box&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	root_1 -> default_2
+	default_2 -> cage_3
+	default_2 -> shaft_hole_4
+	default_2 -> holder_5
+	default_2 -> holder_cutter_6
+	default_2 -> rod_support_7
+	default_2 -> rod_hole_8
+	default_2 -> cut_box_9
+}

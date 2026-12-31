@@ -1,0 +1,17 @@
+digraph default {
+    root_664 [label="root"];
+    default_665 [label="default"];
+    pcb_screw_hole_666 [label="pcb_screw_hole"];
+    screw_cage_667 [label="screw_cage"];
+    tap_shaft_668 [label="tap_shaft"];
+    thru_shaft_669 [label="thru_shaft"];
+    access_hole_670 [label="access_hole"];
+    screw_hole_671 [label="screw_hole"];
+    root_664 -> default_665;
+    default_665 -> pcb_screw_hole_666;
+    pcb_screw_hole_666 -> screw_cage_667;
+    pcb_screw_hole_666 -> tap_shaft_668;
+    pcb_screw_hole_666 -> thru_shaft_669;
+    pcb_screw_hole_666 -> access_hole_670;
+    pcb_screw_hole_666 -> screw_hole_671;
+}

@@ -1,0 +1,165 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for DoorHolderRingScaffold</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for DoorHolderRingScaffold</h1>
+            <p>    Basic door holder ring. Simple ring with a base plate.<br/>    <br/>Args:<br/>    ring_r_upper: Inner upper ring radius.<br/>    ring_r_lower: Inner lower ring radius.<br/>    ring_r_outer: Outer ring radius.<br/>    ring_thickness: Ring thickness.<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    ring_angle: The sweep angle to extrude.<br/>    ring_convexity: Openscad convexity parameter.<br/>    ring_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    ring_profile: Open path of (signed offset, angle in degrees).<br/>    ring_profile_fn: Sampling resolution for the profile.<br/>Other args:<br/>    hide_cage, ring_path_fn</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>base_plate_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Box'>'>Box</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hide_cage</td>
+                    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x109556ca0>'>cageof</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_angle</td>
+                    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_convexity</td>
+                    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_path</td>
+                    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_r_lower</td>
+                    <td>ring_r_lower</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingPath'>'>DoorHolderRingPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_r_outer</td>
+                    <td>ring_r_outer</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingPath'>'>DoorHolderRingPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_r_outer</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_r_upper</td>
+                    <td>ring_r_upper</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingPath'>'>DoorHolderRingPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_thickness</td>
+                    <td>ring_thickness</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingPath'>'>DoorHolderRingPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_thickness</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

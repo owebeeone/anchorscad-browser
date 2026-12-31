@@ -1,0 +1,60 @@
+digraph large {
+	graph [rankdir=LR]
+	root_120 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	large_121 [label=large href="javascript:s=&quot;\(&#x27;large&#x27;,\)\nV2PipeCrossBracket&quot;; console.log(s); alert(s);" tooltip=V2PipeCrossBracket]
+	scaled_122 [label=scaled href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	bracket_123 [label=bracket href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;bracket&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	side1_124 [label=side1 href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;side1&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	side2_125 [label=side2 href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;side2&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	pad_126 [label=pad href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;pad&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	pipe1_127 [label=pipe1 href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;pipe1&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	pipe2_128 [label=pipe2 href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;pipe2&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tie_hole_129 [label="\('tie_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ \(&#x27;tie_hole&#x27;,\ 0\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	tie_hole_130 [label="\('tie_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ \(&#x27;tie_hole&#x27;,\ 1\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	tie_hole_131 [label="\('tie_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ \(&#x27;tie_hole&#x27;,\ 2\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	tie_hole_132 [label="\('tie_hole',\ 3\)" href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ \(&#x27;tie_hole&#x27;,\ 3\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	face_cutter_133 [label=face_cutter href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;face_cutter&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	cutter_cage_134 [label=cutter_cage href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;face_cutter&#x27;,\ &#x27;cutter_cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	cutter_135 [label=cutter href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;face_cutter&#x27;,\ &#x27;cutter&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	cutter_bigger_136 [label=cutter_bigger href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;face_cutter&#x27;,\ &#x27;cutter_bigger&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	screw1_137 [label=screw1 href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw1&#x27;\)\nFlatSunkScrew&quot;; console.log(s); alert(s);" tooltip=FlatSunkScrew]
+	screw_cage_138 [label=screw_cage href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw1&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_139 [label=tap_shaft href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw1&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_140 [label=thru_shaft href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw1&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_141 [label=access_hole href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw1&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_142 [label=screw_hole href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw1&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	screw2_143 [label=screw2 href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw2&#x27;\)\nFlatSunkScrew&quot;; console.log(s); alert(s);" tooltip=FlatSunkScrew]
+	screw_cage_144 [label=screw_cage href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw2&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_145 [label=tap_shaft href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw2&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_146 [label=thru_shaft href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw2&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_147 [label=access_hole href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw2&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_148 [label=screw_hole href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw2&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	root_120 -> large_121
+	large_121 -> scaled_122
+	scaled_122 -> bracket_123
+	scaled_122 -> side1_124
+	scaled_122 -> side2_125
+	scaled_122 -> pad_126
+	scaled_122 -> pipe1_127
+	scaled_122 -> pipe2_128
+	scaled_122 -> tie_hole_129
+	scaled_122 -> tie_hole_130
+	scaled_122 -> tie_hole_131
+	scaled_122 -> tie_hole_132
+	scaled_122 -> face_cutter_133
+	face_cutter_133 -> cutter_cage_134
+	face_cutter_133 -> cutter_135
+	face_cutter_133 -> cutter_bigger_136
+	scaled_122 -> screw1_137
+	screw1_137 -> screw_cage_138
+	screw1_137 -> tap_shaft_139
+	screw1_137 -> thru_shaft_140
+	screw1_137 -> access_hole_141
+	screw1_137 -> screw_hole_142
+	scaled_122 -> screw2_143
+	screw2_143 -> screw_cage_144
+	screw2_143 -> tap_shaft_145
+	screw2_143 -> thru_shaft_146
+	screw2_143 -> access_hole_147
+	screw2_143 -> screw_hole_148
+}

@@ -1,0 +1,14 @@
+digraph default {
+	graph [rankdir=LR]
+	root_228 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_229 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nTaperedFlange&quot;; console.log(s); alert(s);" tooltip=TaperedFlange]
+	tapered_flange_230 [label=tapered_flange href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tapered_flange&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	extrusion_231 [label=extrusion href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tapered_flange&#x27;,\ &#x27;extrusion&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	intersector_232 [label=intersector href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tapered_flange&#x27;,\ &#x27;intersector&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stopper_233 [label=stopper href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stopper&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	root_228 -> default_229
+	default_229 -> tapered_flange_230
+	tapered_flange_230 -> extrusion_231
+	tapered_flange_230 -> intersector_232
+	default_229 -> stopper_233
+}

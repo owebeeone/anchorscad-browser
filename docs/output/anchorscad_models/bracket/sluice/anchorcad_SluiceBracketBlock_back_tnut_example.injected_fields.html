@@ -1,0 +1,733 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for SluiceBracketBlock</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for SluiceBracketBlock</h1>
+            <p>    &lt;description&gt;<br/>    <br/>Args:<br/>    w: Width of block<br/>    d: depth of block<br/>    r: Radius of bevels<br/>    h: Height of the block<br/>    twist: The twist of the extrusion in degrees.<br/>    slices: The number of slices to use for the extrusion if twist is applied.<br/>    scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    path_fn: The number of facets to use for the extrusion.<br/>    use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    profile: Open path of (signed offset, height).<br/>    profile_fn: Sampling resolution for the profile.<br/>    brace_h: Height of the brace<br/>    brace_d: Depth of the brace<br/>    brace_w: Width of the brace<br/>    brace_t: Thickness of the brace<br/>    brace_ibr: Inner bevel radius of the brace<br/>    brace_obr: Outer bevel radius of the brace<br/>    brace_ocbr: Outer corner bevel radius of the brace<br/>    brace_icbr: Inner corner bevel radius of the brace<br/>    brace_twist: The twist of the extrusion in degrees.<br/>    brace_slices: The number of slices to use for the extrusion if twist is applied.<br/>    brace_scale: The scale of the extrusion in X and Y.<br/>    brace_path_fn: The number of facets to use for the extrusion.<br/>    brace_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    brace_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    brace_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    brace_profile: Open path of (signed offset, height).<br/>    brace_profile_fn: Sampling resolution for the profile.<br/>    brace_angle: Angle of the brace<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    screw_shaft_overall_length: Overall length of the screw shaft<br/>    screw_shaft_thru_length: Thru length of the screw shaft<br/>    screw_size_name: Size name of the screw<br/>    screw_include_thru_shaft: Include thru shaft<br/>    screw_shaft_hide_cage: Hide cage of the screw shaft<br/>    screw_as_solid: As solid<br/>    screw_hide_cage: Hide cage<br/>    provide_front_tnut: Provide front tnut<br/>    provide_back_tnut: Provide back tnut<br/>Other args:<br/>    tnut_r_t, tnut_h_t, tnut_r_shaft, tnut_h_shaft, tnut_bevel_shaft, tnut_wing_size, tnut_wing_angle, tnut_left_handed, screw_tap_shaft_dia_delta, screw_access_hole_depth, screw_shaft_taper_length, screw_shaft_dims, screw_head_dims, screw_head_depth_factor, screw_head_sink_factor</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>brace_cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_d</td>
+                    <td>d</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>d</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusionPathBuilder'>'>AngleExtrusionPathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_ibr</td>
+                    <td>ibr</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ibr</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusionPathBuilder'>'>AngleExtrusionPathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_icbr</td>
+                    <td>icbr</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>icbr</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusionPathBuilder'>'>AngleExtrusionPathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_obr</td>
+                    <td>obr</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>obr</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusionPathBuilder'>'>AngleExtrusionPathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_ocbr</td>
+                    <td>ocbr</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ocbr</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusionPathBuilder'>'>AngleExtrusionPathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_scale</td>
+                    <td>scale</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_slices</td>
+                    <td>slices</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_t</td>
+                    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusionPathBuilder'>'>AngleExtrusionPathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_twist</td>
+                    <td>twist</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>brace_w</td>
+                    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusionPathBuilder'>'>AngleExtrusionPathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cage_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Box'>'>Box</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>d</td>
+                    <td>d</td>
+                    <td><a href='<class 'anchorscad_models.bracket.sluice.BlockPathBuilder'>'>BlockPathBuilder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.screws.tnut.Tnut'>'>Tnut</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusion'>'>AngleExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.screws.tnut.Tnut'>'>Tnut</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.screws.tnut.Tnut'>'>Tnut</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path</td>
+                    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.bracket.sluice.BlockPathBuilder'>'>BlockPathBuilder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>scale</td>
+                    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_access_hole_depth</td>
+                    <td>access_hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_as_solid</td>
+                    <td>as_solid</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_head_depth_factor</td>
+                    <td>head_depth_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_head_dims</td>
+                    <td>head_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_head_sink_factor</td>
+                    <td>head_sink_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_hide_cage</td>
+                    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b832ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_include_thru_shaft</td>
+                    <td>include_thru_shaft</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_dims</td>
+                    <td>shaft_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_hide_cage</td>
+                    <td>shaft_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b832ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_shaft_overall_length</td>
+                    <td>shaft_overall_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_taper_length</td>
+                    <td>shaft_taper_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_thru_length</td>
+                    <td>shaft_thru_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_size_name</td>
+                    <td>size_name</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_tap_shaft_dia_delta</td>
+                    <td>tap_shaft_dia_delta</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>slices</td>
+                    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>tnut_bevel_shaft</td>
+                    <td>bevel_shaft</td>
+                    <td><a href='<class 'anchorscad_models.screws.tnut.Tnut'>'>Tnut</a></td>
+                </tr>
+                
+                <tr>
+                    <td>tnut_h_shaft</td>
+                    <td>h_shaft</td>
+                    <td><a href='<class 'anchorscad_models.screws.tnut.Tnut'>'>Tnut</a></td>
+                </tr>
+                
+                <tr>
+                    <td>tnut_h_shaft_extension</td>
+                    <td>h_shaft_extension</td>
+                    <td><a href='<class 'anchorscad_models.screws.tnut.Tnut'>'>Tnut</a></td>
+                </tr>
+                
+                <tr>
+                    <td>tnut_h_t</td>
+                    <td>h_t</td>
+                    <td><a href='<class 'anchorscad_models.screws.tnut.Tnut'>'>Tnut</a></td>
+                </tr>
+                
+                <tr>
+                    <td>tnut_left_handed</td>
+                    <td>left_handed</td>
+                    <td><a href='<class 'anchorscad_models.screws.tnut.Tnut'>'>Tnut</a></td>
+                </tr>
+                
+                <tr>
+                    <td>tnut_r_shaft</td>
+                    <td>r_shaft</td>
+                    <td><a href='<class 'anchorscad_models.screws.tnut.Tnut'>'>Tnut</a></td>
+                </tr>
+                
+                <tr>
+                    <td>tnut_r_t</td>
+                    <td>r_t</td>
+                    <td><a href='<class 'anchorscad_models.screws.tnut.Tnut'>'>Tnut</a></td>
+                </tr>
+                
+                <tr>
+                    <td>tnut_wing_angle</td>
+                    <td>wing_angle</td>
+                    <td><a href='<class 'anchorscad_models.screws.tnut.Tnut'>'>Tnut</a></td>
+                </tr>
+                
+                <tr>
+                    <td>tnut_wing_size</td>
+                    <td>wing_size</td>
+                    <td><a href='<class 'anchorscad_models.screws.tnut.Tnut'>'>Tnut</a></td>
+                </tr>
+                
+                <tr>
+                    <td>twist</td>
+                    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>w</td>
+                    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.sluice.BlockPathBuilder'>'>BlockPathBuilder</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

@@ -1,0 +1,23 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    outer_3 [label="outer"];
+    inner_4 [label="inner"];
+    glue_5 [label="\('glue',\ 1\)"];
+    glue_6 [label="\('glue',\ 2\)"];
+    glue_7 [label="\('glue',\ 3\)"];
+    glue_8 [label="\('glue',\ 4\)"];
+    glue_9 [label="\('glue',\ 5\)"];
+    glue_10 [label="\('glue',\ 6\)"];
+    glue_11 [label="\('glue',\ 0\)"];
+    root_1 -> default_2;
+    default_2 -> outer_3;
+    default_2 -> inner_4;
+    default_2 -> glue_5;
+    default_2 -> glue_6;
+    default_2 -> glue_7;
+    default_2 -> glue_8;
+    default_2 -> glue_9;
+    default_2 -> glue_10;
+    default_2 -> glue_11;
+}

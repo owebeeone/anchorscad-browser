@@ -1,0 +1,27 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    knife_block_3 [label="knife_block"];
+    transformed_4 [label="transformed"];
+    main_5 [label="main"];
+    slot_0_0_6 [label="slot_0_0"];
+    slot_0_1_7 [label="slot_0_1"];
+    slot_0_2_8 [label="slot_0_2"];
+    slot_1_0_9 [label="slot_1_0"];
+    slot_1_1_10 [label="slot_1_1"];
+    slot_1_2_11 [label="slot_1_2"];
+    slot_1_3_12 [label="slot_1_3"];
+    base_cut_13 [label="base_cut"];
+    root_1 -> default_2;
+    default_2 -> knife_block_3;
+    knife_block_3 -> transformed_4;
+    transformed_4 -> main_5;
+    transformed_4 -> slot_0_0_6;
+    transformed_4 -> slot_0_1_7;
+    transformed_4 -> slot_0_2_8;
+    transformed_4 -> slot_1_0_9;
+    transformed_4 -> slot_1_1_10;
+    transformed_4 -> slot_1_2_11;
+    transformed_4 -> slot_1_3_12;
+    knife_block_3 -> base_cut_13;
+}

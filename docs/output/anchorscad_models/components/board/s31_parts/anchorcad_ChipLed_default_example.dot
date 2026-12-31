@@ -1,0 +1,13 @@
+digraph default {
+    root_16 [label="root"];
+    default_17 [label="default"];
+    base_18 [label="base"];
+    lens_19 [label="lens"];
+    end_20 [label="\('end',\ 1\)"];
+    end_21 [label="\('end',\ 2\)"];
+    root_16 -> default_17;
+    default_17 -> base_18;
+    default_17 -> lens_19;
+    default_17 -> end_20;
+    default_17 -> end_21;
+}

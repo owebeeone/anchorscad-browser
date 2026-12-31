@@ -1,0 +1,9 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    inner_cavity_3 [label="inner_cavity"];
+    flange_cavity_4 [label="flange_cavity"];
+    root_1 -> default_2;
+    default_2 -> inner_cavity_3;
+    default_2 -> flange_cavity_4;
+}

@@ -1,0 +1,135 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for LidExtrusion</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for LidExtrusion</h1>
+            <p>LidExtrusion(big_lid_r: float = 80, small_lid_h: float = 24.7, big_lid_w: float = 65.0, small_lid_w: float = 51.85, h: float = 12, twist: float = 0.0, slices: int = 4, scale: float = (1.0, 1.0), path_fn: int = None, use_polyhedrons: bool = None, cut_planes: tuple = (), cut_planes_debug: bool = False, profile: anchorscad.extrude.Path = None, profile_fn: int = None, lid_fn: int = None)<br/>Args:<br/>    big_lid_r: Radius of big lid<br/>    small_lid_h: Depth of small lid<br/>    big_lid_w: Half the width of big lid flat<br/>    small_lid_w: Half the width of small lid flat<br/>    h: Thickness of the lid<br/>    twist: The twist of the extrusion in degrees.<br/>    slices: The number of slices to use for the extrusion if twist is applied.<br/>    scale: The scale of the extrusion in X and Y.<br/>    path_fn: The number of facets to use for the extrusion.<br/>    use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    profile: Open path of (signed offset, height).<br/>    profile_fn: Sampling resolution for the profile.<br/>    lid_fn: The number of facets to use for the extrusion.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>big_lid_r</td>
+                    <td>big_lid_r</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidPath'>'>LidPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>big_lid_w</td>
+                    <td>big_lid_w</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidPath'>'>LidPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>lid_fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path</td>
+                    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>scale</td>
+                    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>slices</td>
+                    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>small_lid_h</td>
+                    <td>small_lid_h</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidPath'>'>LidPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>small_lid_w</td>
+                    <td>small_lid_w</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidPath'>'>LidPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>twist</td>
+                    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

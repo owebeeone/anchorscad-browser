@@ -21,7 +21,7 @@
         </head>
         <body>
             <h1>Datatree Injected Fields for CE156F18Punchdown</h1>
-            <p>A punchdown tool for a CE156F18 connector.<br/><br/>Args:<br/>    lex_h: The height of the extrusion.<br/>    lex_twist: The twist of the extrusion in degrees.<br/>    lex_slices: The number of slices to use for the extrusion if twist is applied.<br/>    fn: The number of facets to use for the extrusion.<br/>    lex_path_fn: The number of facets to use for the extrusion.<br/>    lex_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>Other args:<br/>    w, d, h, lex_scale, slit_w, slit_h, slit_pos</p>
+            <p>    A punchdown tool for a CE156F18 connector.<br/>    <br/>Args:<br/>    lex_h: The height of the extrusion.<br/>    lex_twist: The twist of the extrusion in degrees.<br/>    lex_slices: The number of slices to use for the extrusion if twist is applied.<br/>    fn: The number of facets to use for the extrusion.<br/>    lex_path_fn: The number of facets to use for the extrusion.<br/>    lex_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    lex_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    lex_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    lex_profile: Open path of (signed offset, height).<br/>    lex_profile_fn: Sampling resolution for the profile.<br/>Other args:<br/>    w, d, h, lex_scale, slit_w, slit_h, slit_pos</p>
             <table>
                 <thead>
                     <tr>
@@ -45,6 +45,18 @@
                 </tr>
                 
                 <tr>
+                    <td>lex_cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>lex_cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
                     <td>lex_h</td>
                     <td>h</td>
                     <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
@@ -59,6 +71,18 @@
                 <tr>
                     <td>lex_path_fn</td>
                     <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>lex_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>lex_profile_fn</td>
+                    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
                 </tr>
                 

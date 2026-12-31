@@ -1,0 +1,2243 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for LedStripHolder</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for LedStripHolder</h1>
+            <p>    Holder for LED strip.<br/>    <br/>Args:<br/>    lens_outline_twist: The twist of the extrusion in degrees.<br/>    lens_outline_slices: The number of slices to use for the extrusion if twist is applied.<br/>    lens_outline_scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    lens_outline_path_fn: The number of facets to use for the extrusion.<br/>    lens_outline_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    lens_outline_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    lens_outline_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    lens_outline_profile: Open path of (signed offset, height).<br/>    lens_outline_profile_fn: Sampling resolution for the profile.<br/>    lens_strip_twist: The twist of the extrusion in degrees.<br/>    lens_strip_slices: The number of slices to use for the extrusion if twist is applied.<br/>    lens_strip_scale: The scale of the extrusion in X and Y.<br/>    lens_strip_path_fn: The number of facets to use for the extrusion.<br/>    lens_strip_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    lens_strip_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    lens_strip_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    lens_strip_profile: Open path of (signed offset, height).<br/>    lens_strip_profile_fn: Sampling resolution for the profile.<br/>    h: Height of the shape<br/>    outline_twist: The twist of the extrusion in degrees.<br/>    outline_slices: The number of slices to use for the extrusion if twist is applied.<br/>    outline_scale: The scale of the extrusion in X and Y.<br/>    outline_path_fn: The number of facets to use for the extrusion.<br/>    outline_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    outline_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    outline_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    outline_profile: Open path of (signed offset, height).<br/>    outline_profile_fn: Sampling resolution for the profile.<br/>    screw_hole_shaft_overall_length: Overall screw length<br/>    screw_hole_shaft_thru_length: None<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>Other args:<br/>    lens_outline_strip_w, lens_outline_strip_d, lens_outline_lens_delta_w, lens_outline_lens_delta_d, lens_outline_cavity_w, lens_outline_cavity_d, lens_strip_strip_w, lens_strip_strip_d, lens_strip_strip_lip_d, lens_strip_strip_lip_w, with_wire_cavity, with_lower_wire_cavity, with_lens_cavity, outline_wall_w, outline_foot_w, outline_base_d, outline_lens_top_ext, outline_wall_d_factor_cp1, outline_wall_d_factor, outline_wire_wall_w, outline_wire_hole_h, outline_wire_hole_w, outline_angle, screw_hole_size_name, screw_hole_include_thru_shaft, screw_hole_tap_shaft_dia_delta, screw_hole_access_hole_depth, screw_hole_shaft_taper_length, screw_hole_shaft_dims, screw_hole_head_dims, screw_hole_head_depth_factor, screw_hole_head_sink_factor, screw_hole_as_solid, screw_hole_hide_cage, screw_hole_shaft_hide_cage, start_r, sequence</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_cavity_d</td>
+                    <td>lens_outline_cavity_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_cavity_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cavity_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cavity_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensProfilePathBuilder'>'>LensProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_cavity_w</td>
+                    <td>lens_outline_cavity_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_cavity_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cavity_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cavity_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensProfilePathBuilder'>'>LensProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_cut_planes</td>
+                    <td>lens_outline_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_cut_planes_debug</td>
+                    <td>lens_outline_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_lens_delta_d</td>
+                    <td>lens_outline_lens_delta_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_lens_delta_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lens_delta_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lens_delta_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensProfilePathBuilder'>'>LensProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_lens_delta_w</td>
+                    <td>lens_outline_lens_delta_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_lens_delta_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lens_delta_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lens_delta_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensProfilePathBuilder'>'>LensProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_path_fn</td>
+                    <td>lens_outline_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_profile</td>
+                    <td>lens_outline_profile</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_profile</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_profile_fn</td>
+                    <td>lens_outline_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_scale</td>
+                    <td>lens_outline_scale</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_scale</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_slices</td>
+                    <td>lens_outline_slices</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_slices</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_strip_d</td>
+                    <td>lens_outline_strip_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_strip_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensProfilePathBuilder'>'>LensProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_strip_w</td>
+                    <td>lens_outline_strip_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_strip_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensProfilePathBuilder'>'>LensProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_twist</td>
+                    <td>lens_outline_twist</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_twist</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_outline_use_polyhedrons</td>
+                    <td>lens_outline_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outline_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_strip_cut_planes</td>
+                    <td>lens_strip_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_strip_cut_planes_debug</td>
+                    <td>lens_strip_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_strip_path_fn</td>
+                    <td>lens_strip_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_strip_profile</td>
+                    <td>lens_strip_profile</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_profile</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_strip_profile_fn</td>
+                    <td>lens_strip_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_strip_scale</td>
+                    <td>lens_strip_scale</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_scale</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_strip_slices</td>
+                    <td>lens_strip_slices</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_slices</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_strip_strip_d</td>
+                    <td>lens_strip_strip_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_strip_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripProfilePathBuilder'>'>StripProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_strip_strip_lip_d</td>
+                    <td>lens_strip_strip_lip_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_strip_lip_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_lip_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_lip_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripProfilePathBuilder'>'>StripProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_strip_strip_lip_w</td>
+                    <td>lens_strip_strip_lip_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_strip_lip_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_lip_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_lip_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripProfilePathBuilder'>'>StripProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_strip_strip_w</td>
+                    <td>lens_strip_strip_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_strip_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripProfilePathBuilder'>'>StripProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_strip_twist</td>
+                    <td>lens_strip_twist</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_twist</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lens_strip_use_polyhedrons</td>
+                    <td>lens_strip_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>strip_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.StripOutline'>'>StripOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_angle</td>
+                    <td>outline_angle</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderProfilePathBuilder'>'>HolderProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_base_d</td>
+                    <td>outline_base_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_d</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderProfilePathBuilder'>'>HolderProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_cut_planes</td>
+                    <td>outline_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_cut_planes_debug</td>
+                    <td>outline_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_foot_w</td>
+                    <td>outline_foot_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>foot_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>foot_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderProfilePathBuilder'>'>HolderProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_lens_top_ext</td>
+                    <td>outline_lens_top_ext</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lens_top_ext</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lens_top_ext</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderProfilePathBuilder'>'>HolderProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_path_fn</td>
+                    <td>outline_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_profile</td>
+                    <td>outline_profile</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_profile_fn</td>
+                    <td>outline_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_scale</td>
+                    <td>outline_scale</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_slices</td>
+                    <td>outline_slices</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_twist</td>
+                    <td>outline_twist</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_use_polyhedrons</td>
+                    <td>outline_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_wall_d_factor</td>
+                    <td>outline_wall_d_factor</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>wall_d_factor</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>wall_d_factor</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderProfilePathBuilder'>'>HolderProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_wall_d_factor_cp1</td>
+                    <td>outline_wall_d_factor_cp1</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>wall_d_factor_cp1</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>wall_d_factor_cp1</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderProfilePathBuilder'>'>HolderProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_wall_w</td>
+                    <td>outline_wall_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>wall_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>wall_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderProfilePathBuilder'>'>HolderProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_wire_hole_h</td>
+                    <td>outline_wire_hole_h</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>wire_hole_h</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>wire_hole_h</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderProfilePathBuilder'>'>HolderProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_wire_hole_w</td>
+                    <td>outline_wire_hole_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>wire_hole_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>wire_hole_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderProfilePathBuilder'>'>HolderProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_wire_wall_w</td>
+                    <td>outline_wire_wall_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>wire_wall_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>wire_wall_w</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderProfilePathBuilder'>'>HolderProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hole_access_hole_depth</td>
+                    <td>screw_hole_access_hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>access_hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hole_as_solid</td>
+                    <td>screw_hole_as_solid</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>as_solid</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hole_head_depth_factor</td>
+                    <td>screw_hole_head_depth_factor</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>head_depth_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hole_head_dims</td>
+                    <td>screw_hole_head_dims</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>head_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hole_head_sink_factor</td>
+                    <td>screw_hole_head_sink_factor</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>head_sink_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hole_hide_cage</td>
+                    <td>screw_hole_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b82eca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hole_include_thru_shaft</td>
+                    <td>screw_hole_include_thru_shaft</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>include_thru_shaft</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hole_shaft_dims</td>
+                    <td>screw_hole_shaft_dims</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hole_shaft_hide_cage</td>
+                    <td>screw_hole_shaft_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b82eca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hole_shaft_overall_length</td>
+                    <td>screw_hole_shaft_overall_length</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_overall_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hole_shaft_taper_length</td>
+                    <td>screw_hole_shaft_taper_length</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_taper_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hole_shaft_thru_length</td>
+                    <td>screw_hole_shaft_thru_length</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_thru_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hole_size_name</td>
+                    <td>screw_hole_size_name</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>size_name</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hole_tap_shaft_dia_delta</td>
+                    <td>screw_hole_tap_shaft_dia_delta</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LedStripMountScrewHole'>'>LedStripMountScrewHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>tap_shaft_dia_delta</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>side_wire_cavity_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Box'>'>Box</a></td>
+                </tr>
+                
+                <tr>
+                    <td>with_lens_cavity</td>
+                    <td>with_lens_cavity</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                <tr>
+                    <td>with_lower_wire_cavity</td>
+                    <td>with_lower_wire_cavity</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>with_lower_wire_cavity</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderOutline'>'>HolderOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>with_lower_wire_cavity</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderProfilePathBuilder'>'>HolderProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>with_wire_cavity</td>
+                    <td>with_wire_cavity</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.HolderSupported'>'>HolderSupported</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>with_wire_cavity</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.Lens'>'>Lens</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>with_wire_cavity</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensOutline'>'>LensOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>with_wire_cavity</td>
+                    <td><a href='<class 'anchorscad_models.led_strip.led_strip_shell.LensProfilePathBuilder'>'>LensProfilePathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

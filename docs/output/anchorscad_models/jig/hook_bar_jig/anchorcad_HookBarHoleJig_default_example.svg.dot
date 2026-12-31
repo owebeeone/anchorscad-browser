@@ -1,0 +1,46 @@
+digraph default {
+	graph [rankdir=LR]
+	root_48 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_49 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nHookBarHoleJig&quot;; console.log(s); alert(s);" tooltip=HookBarHoleJig]
+	jig_50 [label=jig href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jig&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stock_centres_51 [label=stock_centres href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_centres&#x27;\)\nHookBarStockWithHoles&quot;; console.log(s); alert(s);" tooltip=HookBarStockWithHoles]
+	stock_52 [label=stock href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_centres&#x27;,\ &#x27;stock&#x27;\)\nHookBarStock&quot;; console.log(s); alert(s);" tooltip=HookBarStock]
+	cage_53 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_centres&#x27;,\ &#x27;stock&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stock_54 [label=stock href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_centres&#x27;,\ &#x27;stock&#x27;,\ &#x27;stock&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	hole_55 [label="\('hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_centres&#x27;,\ \(&#x27;hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hole_56 [label="\('hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_centres&#x27;,\ \(&#x27;hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	stock_holes_57 [label=stock_holes href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_holes&#x27;\)\nHookBarStockWithHoles&quot;; console.log(s); alert(s);" tooltip=HookBarStockWithHoles]
+	stock_58 [label=stock href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_holes&#x27;,\ &#x27;stock&#x27;\)\nHookBarStock&quot;; console.log(s); alert(s);" tooltip=HookBarStock]
+	cage_59 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_holes&#x27;,\ &#x27;stock&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stock_60 [label=stock href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_holes&#x27;,\ &#x27;stock&#x27;,\ &#x27;stock&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	hole_61 [label="\('hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_holes&#x27;,\ \(&#x27;hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hole_62 [label="\('hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_holes&#x27;,\ \(&#x27;hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	cutout_63 [label=cutout href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cutout&#x27;\)\nHookBarCutoutShape&quot;; console.log(s); alert(s);" tooltip=HookBarCutoutShape]
+	cage_64 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cutout&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	cutout_65 [label=cutout href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cutout&#x27;,\ &#x27;cutout&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	jig_hole_66 [label="\('jig_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;jig_hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	lube_hole_67 [label="\('lube_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;lube_hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	jig_hole_68 [label="\('jig_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;jig_hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	lube_hole_69 [label="\('lube_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;lube_hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_48 -> default_49
+	default_49 -> jig_50
+	default_49 -> stock_centres_51
+	stock_centres_51 -> stock_52
+	stock_52 -> cage_53
+	stock_52 -> stock_54
+	stock_centres_51 -> hole_55
+	stock_centres_51 -> hole_56
+	default_49 -> stock_holes_57
+	stock_holes_57 -> stock_58
+	stock_58 -> cage_59
+	stock_58 -> stock_60
+	stock_holes_57 -> hole_61
+	stock_holes_57 -> hole_62
+	default_49 -> cutout_63
+	cutout_63 -> cage_64
+	cutout_63 -> cutout_65
+	default_49 -> jig_hole_66
+	default_49 -> lube_hole_67
+	default_49 -> jig_hole_68
+	default_49 -> lube_hole_69
+}

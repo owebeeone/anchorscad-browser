@@ -1,0 +1,287 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for HookSpacer</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for HookSpacer</h1>
+            <p>HookSpacer(w: float = 33.3, d: float = 77.5, h: float = 30, twist: float = 0.0, slices: int = 4, scale: float = (1.0, 1.0), fn: int = None, path_fn: int = None, use_polyhedrons: bool = None, cut_planes: tuple = (), cut_planes_debug: bool = False, profile: anchorscad.extrude.Path = None, profile_fn: int = None, mount_hole_sep: float = 48.31, t: float = 3, base_t: float = 6, cavity_bevel_radius: float = 6, cavity_cage_shape: anchorscad.core.Shape = None, cavity_cage_hide_cage: bool = True, cavity_cage_cage_name: object = None, cavity_cage_properties: anchorscad.core.CageOfProperties = CageOfProperties(name=&#x27;cage&#x27;, colour=(0.0, 1.0, 0.35, 0.4)), fa: float = None, fs: float = None, cavity_profile: pathlib.Path = None, base_mount_hole_r: float = 2.15, mount_hole_r: float = 2.05, mount_hole_h: float = 25, epsilon: float = 0.01)<br/>Args:<br/>    w: Width of the spacer.<br/>    d: Height of the spacer.<br/>    h: Height of the spacer.<br/>    twist: The twist of the extrusion in degrees.<br/>    slices: The number of slices to use for the extrusion if twist is applied.<br/>    scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    path_fn: The number of facets to use for the extrusion.<br/>    use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    profile: Open path of (signed offset, height).<br/>    profile_fn: Sampling resolution for the profile.<br/>    mount_hole_sep: Separation of the mount holes.<br/>    t: Thickness of the cavity wallS<br/>    base_t: Thickness of the base.<br/>    cavity_bevel_radius: Radius of the bevels on the cavity.<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    base_mount_hole_r: Radius of the mount hole in the base.<br/>    mount_hole_r: Radius of the mount hole in the top.<br/>    mount_hole_h: Height of the mount hole in the top.<br/>    epsilon: Epsilon value for the bracket.<br/>Other args:<br/>    cavity_cage_shape, cavity_cage_hide_cage, cavity_cage_cage_name, cavity_cage_properties, cavity_profile</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>base_mount_hole_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_mount_hole_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cavity_bevel_radius</td>
+                    <td>bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cavity_cage_cage_name</td>
+                    <td>cage_cage_name</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cage_name</td>
+                    <td><a href='<function cageof at 0x10cc56de0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cavity_cage_hide_cage</td>
+                    <td>cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10cc56de0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cavity_cage_properties</td>
+                    <td>cage_properties</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>properties</td>
+                    <td><a href='<function cageof at 0x10cc56de0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cavity_cage_shape</td>
+                    <td>cage_shape</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shape</td>
+                    <td><a href='<function cageof at 0x10cc56de0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cavity_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cavity_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>d</td>
+                    <td>d</td>
+                    <td><a href='<class 'anchorscad_models.homewares.banister_bracket.HookSpacerPathBuilder'>'>HookSpacerPathBuilder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>mount_hole_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>mount_hole_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path</td>
+                    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>scale</td>
+                    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>slices</td>
+                    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>twist</td>
+                    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>w</td>
+                    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.homewares.banister_bracket.HookSpacerPathBuilder'>'>HookSpacerPathBuilder</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

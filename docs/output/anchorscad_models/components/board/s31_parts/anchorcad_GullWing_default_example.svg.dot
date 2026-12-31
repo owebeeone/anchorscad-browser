@@ -1,0 +1,26 @@
+digraph default {
+	graph [rankdir=LR]
+	root_28 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_29 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nGullWing&quot;; console.log(s); alert(s);" tooltip=GullWing]
+	body_30 [label=body href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;body&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	left_31 [label="\('left',\ 1,\ 'foot'\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;left&#x27;,\ 1,\ &#x27;foot&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	left_32 [label="\('left',\ 1,\ 'rise'\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;left&#x27;,\ 1,\ &#x27;rise&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	left_33 [label="\('left',\ 1,\ 'arm'\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;left&#x27;,\ 1,\ &#x27;arm&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	left_34 [label="\('left',\ 2,\ 'foot'\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;left&#x27;,\ 2,\ &#x27;foot&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	left_35 [label="\('left',\ 2,\ 'rise'\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;left&#x27;,\ 2,\ &#x27;rise&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	left_36 [label="\('left',\ 2,\ 'arm'\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;left&#x27;,\ 2,\ &#x27;arm&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	right_37 [label="\('right',\ 1,\ 'foot'\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;right&#x27;,\ 1,\ &#x27;foot&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	right_38 [label="\('right',\ 1,\ 'rise'\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;right&#x27;,\ 1,\ &#x27;rise&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	right_39 [label="\('right',\ 1,\ 'arm'\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;right&#x27;,\ 1,\ &#x27;arm&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	root_28 -> default_29
+	default_29 -> body_30
+	default_29 -> left_31
+	default_29 -> left_32
+	default_29 -> left_33
+	default_29 -> left_34
+	default_29 -> left_35
+	default_29 -> left_36
+	default_29 -> right_37
+	default_29 -> right_38
+	default_29 -> right_39
+}

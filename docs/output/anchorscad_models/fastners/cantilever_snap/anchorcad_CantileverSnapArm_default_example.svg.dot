@@ -1,0 +1,44 @@
+digraph default {
+	graph [rankdir=LR]
+	root_23 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_24 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nCantileverSnapArm&quot;; console.log(s); alert(s);" tooltip=CantileverSnapArm]
+	seam_cage_25 [label=seam_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;seam_cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	arm_26 [label=arm href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;arm&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	relief_27 [label=relief href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;relief&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	28 [label="'seam',\ " href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_29 [label=coords href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_30 [label=origin href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_31 [label=x_arrow href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_32 [label=stem href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_33 [label=head href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_34 [label=y_arrow href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_35 [label=stem href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_36 [label=head href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_37 [label=z_arrow href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_38 [label=stem href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_39 [label=head href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_40 [label=x href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_41 [label=y href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_42 [label=z href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_43 [label=label href="javascript:s=&quot;\(&quot;&#x27;seam&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_23 -> default_24
+	default_24 -> seam_cage_25
+	default_24 -> arm_26
+	default_24 -> relief_27
+	root_23 -> 28
+	28 -> coords_29
+	coords_29 -> origin_30
+	coords_29 -> x_arrow_31
+	x_arrow_31 -> stem_32
+	x_arrow_31 -> head_33
+	coords_29 -> y_arrow_34
+	y_arrow_34 -> stem_35
+	y_arrow_34 -> head_36
+	coords_29 -> z_arrow_37
+	z_arrow_37 -> stem_38
+	z_arrow_37 -> head_39
+	28 -> x_40
+	28 -> y_41
+	28 -> z_42
+	28 -> label_43
+}

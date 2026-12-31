@@ -1,0 +1,180 @@
+digraph recessed_rib {
+	graph [rankdir=LR]
+	root_115 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	recessed_rib_116 [label=recessed_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\)\nLensCap&quot;; console.log(s); alert(s);" tooltip=LensCap]
+	assembly_117 [label=assembly href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;\)\nShellAssembly&quot;; console.log(s); alert(s);" tooltip=ShellAssembly]
+	outline_118 [label=outline href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;outline&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	stock_119 [label=stock href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;outline&#x27;,\ &#x27;stock&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	cavity_120 [label=cavity href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;outline&#x27;,\ &#x27;cavity&#x27;\)\nBasicCavityOutline&quot;; console.log(s); alert(s);" tooltip=BasicCavityOutline]
+	inner_cavity_121 [label=inner_cavity href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;outline&#x27;,\ &#x27;cavity&#x27;,\ &#x27;inner_cavity&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	flange_cavity_122 [label=flange_cavity href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;outline&#x27;,\ &#x27;cavity&#x27;,\ &#x27;flange_cavity&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	flanges_123 [label=flanges href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;\)\nFlangeOutline&quot;; console.log(s); alert(s);" tooltip=FlangeOutline]
+	cage_124 [label=cage href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	flange_125 [label="\('flange',\ 0\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 0\)\)\nTaperedFlange&quot;; console.log(s); alert(s);" tooltip=TaperedFlange]
+	tapered_flange_126 [label=tapered_flange href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 0\),\ &#x27;tapered_flange&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	extrusion_127 [label=extrusion href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 0\),\ &#x27;tapered_flange&#x27;,\ &#x27;extrusion&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	intersector_128 [label=intersector href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 0\),\ &#x27;tapered_flange&#x27;,\ &#x27;intersector&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stopper_129 [label=stopper href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 0\),\ &#x27;stopper&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	flange_130 [label="\('flange',\ 1\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 1\)\)\nTaperedFlange&quot;; console.log(s); alert(s);" tooltip=TaperedFlange]
+	tapered_flange_131 [label=tapered_flange href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 1\),\ &#x27;tapered_flange&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	extrusion_132 [label=extrusion href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 1\),\ &#x27;tapered_flange&#x27;,\ &#x27;extrusion&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	intersector_133 [label=intersector href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 1\),\ &#x27;tapered_flange&#x27;,\ &#x27;intersector&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stopper_134 [label=stopper href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 1\),\ &#x27;stopper&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	flange_135 [label="\('flange',\ 2\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 2\)\)\nTaperedFlange&quot;; console.log(s); alert(s);" tooltip=TaperedFlange]
+	tapered_flange_136 [label=tapered_flange href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 2\),\ &#x27;tapered_flange&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	extrusion_137 [label=extrusion href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 2\),\ &#x27;tapered_flange&#x27;,\ &#x27;extrusion&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	intersector_138 [label=intersector href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 2\),\ &#x27;tapered_flange&#x27;,\ &#x27;intersector&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stopper_139 [label=stopper href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ &#x27;assembly&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 2\),\ &#x27;stopper&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	grip_rib_140 [label="\('grip_rib',\ 0\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 0\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_141 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 0\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_142 [label="\('grip_rib',\ 1\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 1\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_143 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 1\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_144 [label="\('grip_rib',\ 2\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 2\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_145 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 2\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_146 [label="\('grip_rib',\ 3\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 3\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_147 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 3\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_148 [label="\('grip_rib',\ 4\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 4\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_149 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 4\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_150 [label="\('grip_rib',\ 5\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 5\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_151 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 5\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_152 [label="\('grip_rib',\ 6\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 6\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_153 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 6\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_154 [label="\('grip_rib',\ 7\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 7\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_155 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 7\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_156 [label="\('grip_rib',\ 8\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 8\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_157 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 8\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_158 [label="\('grip_rib',\ 9\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 9\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_159 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 9\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_160 [label="\('grip_rib',\ 10\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 10\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_161 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 10\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_162 [label="\('grip_rib',\ 11\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 11\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_163 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 11\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_164 [label="\('grip_rib',\ 12\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 12\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_165 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 12\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_166 [label="\('grip_rib',\ 13\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 13\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_167 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 13\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_168 [label="\('grip_rib',\ 14\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 14\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_169 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 14\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_170 [label="\('grip_rib',\ 15\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 15\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_171 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 15\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_172 [label="\('grip_rib',\ 16\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 16\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_173 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 16\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_174 [label="\('grip_rib',\ 17\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 17\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_175 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 17\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_176 [label="\('grip_rib',\ 18\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 18\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_177 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 18\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_178 [label="\('grip_rib',\ 19\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 19\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_179 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 19\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_180 [label="\('grip_rib',\ 20\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 20\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_181 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 20\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_182 [label="\('grip_rib',\ 21\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 21\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_183 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 21\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_184 [label="\('grip_rib',\ 22\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 22\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_185 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 22\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_186 [label="\('grip_rib',\ 23\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 23\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_187 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 23\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_188 [label="\('grip_rib',\ 24\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 24\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_189 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 24\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_190 [label="\('grip_rib',\ 25\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 25\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_191 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 25\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_192 [label="\('grip_rib',\ 26\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 26\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_193 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 26\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_194 [label="\('grip_rib',\ 27\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 27\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_195 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 27\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_196 [label="\('grip_rib',\ 28\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 28\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_197 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 28\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_198 [label="\('grip_rib',\ 29\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 29\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_199 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 29\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_200 [label="\('grip_rib',\ 30\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 30\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_201 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 30\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	grip_rib_202 [label="\('grip_rib',\ 31\)" href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 31\)\)\nGripRib&quot;; console.log(s); alert(s);" tooltip=GripRib]
+	grip_rib_203 [label=grip_rib href="javascript:s=&quot;\(&#x27;recessed_rib&#x27;,\ \(&#x27;grip_rib&#x27;,\ 31\),\ &#x27;grip_rib&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_115 -> recessed_rib_116
+	recessed_rib_116 -> assembly_117
+	assembly_117 -> outline_118
+	outline_118 -> stock_119
+	outline_118 -> cavity_120
+	cavity_120 -> inner_cavity_121
+	cavity_120 -> flange_cavity_122
+	assembly_117 -> flanges_123
+	flanges_123 -> cage_124
+	flanges_123 -> flange_125
+	flange_125 -> tapered_flange_126
+	tapered_flange_126 -> extrusion_127
+	tapered_flange_126 -> intersector_128
+	flange_125 -> stopper_129
+	flanges_123 -> flange_130
+	flange_130 -> tapered_flange_131
+	tapered_flange_131 -> extrusion_132
+	tapered_flange_131 -> intersector_133
+	flange_130 -> stopper_134
+	flanges_123 -> flange_135
+	flange_135 -> tapered_flange_136
+	tapered_flange_136 -> extrusion_137
+	tapered_flange_136 -> intersector_138
+	flange_135 -> stopper_139
+	recessed_rib_116 -> grip_rib_140
+	grip_rib_140 -> grip_rib_141
+	recessed_rib_116 -> grip_rib_142
+	grip_rib_142 -> grip_rib_143
+	recessed_rib_116 -> grip_rib_144
+	grip_rib_144 -> grip_rib_145
+	recessed_rib_116 -> grip_rib_146
+	grip_rib_146 -> grip_rib_147
+	recessed_rib_116 -> grip_rib_148
+	grip_rib_148 -> grip_rib_149
+	recessed_rib_116 -> grip_rib_150
+	grip_rib_150 -> grip_rib_151
+	recessed_rib_116 -> grip_rib_152
+	grip_rib_152 -> grip_rib_153
+	recessed_rib_116 -> grip_rib_154
+	grip_rib_154 -> grip_rib_155
+	recessed_rib_116 -> grip_rib_156
+	grip_rib_156 -> grip_rib_157
+	recessed_rib_116 -> grip_rib_158
+	grip_rib_158 -> grip_rib_159
+	recessed_rib_116 -> grip_rib_160
+	grip_rib_160 -> grip_rib_161
+	recessed_rib_116 -> grip_rib_162
+	grip_rib_162 -> grip_rib_163
+	recessed_rib_116 -> grip_rib_164
+	grip_rib_164 -> grip_rib_165
+	recessed_rib_116 -> grip_rib_166
+	grip_rib_166 -> grip_rib_167
+	recessed_rib_116 -> grip_rib_168
+	grip_rib_168 -> grip_rib_169
+	recessed_rib_116 -> grip_rib_170
+	grip_rib_170 -> grip_rib_171
+	recessed_rib_116 -> grip_rib_172
+	grip_rib_172 -> grip_rib_173
+	recessed_rib_116 -> grip_rib_174
+	grip_rib_174 -> grip_rib_175
+	recessed_rib_116 -> grip_rib_176
+	grip_rib_176 -> grip_rib_177
+	recessed_rib_116 -> grip_rib_178
+	grip_rib_178 -> grip_rib_179
+	recessed_rib_116 -> grip_rib_180
+	grip_rib_180 -> grip_rib_181
+	recessed_rib_116 -> grip_rib_182
+	grip_rib_182 -> grip_rib_183
+	recessed_rib_116 -> grip_rib_184
+	grip_rib_184 -> grip_rib_185
+	recessed_rib_116 -> grip_rib_186
+	grip_rib_186 -> grip_rib_187
+	recessed_rib_116 -> grip_rib_188
+	grip_rib_188 -> grip_rib_189
+	recessed_rib_116 -> grip_rib_190
+	grip_rib_190 -> grip_rib_191
+	recessed_rib_116 -> grip_rib_192
+	grip_rib_192 -> grip_rib_193
+	recessed_rib_116 -> grip_rib_194
+	grip_rib_194 -> grip_rib_195
+	recessed_rib_116 -> grip_rib_196
+	grip_rib_196 -> grip_rib_197
+	recessed_rib_116 -> grip_rib_198
+	grip_rib_198 -> grip_rib_199
+	recessed_rib_116 -> grip_rib_200
+	grip_rib_200 -> grip_rib_201
+	recessed_rib_116 -> grip_rib_202
+	grip_rib_202 -> grip_rib_203
+}

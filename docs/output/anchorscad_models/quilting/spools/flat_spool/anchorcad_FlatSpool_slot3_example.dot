@@ -1,0 +1,25 @@
+digraph slot3 {
+    root_11 [label="root"];
+    slot3_12 [label="slot3"];
+    left_13 [label="left"];
+    extrusion_14 [label="extrusion"];
+    right_15 [label="right"];
+    extrusion_16 [label="extrusion"];
+    slit_left_17 [label="\('slit_left',\ 0\)"];
+    slit_right_18 [label="\('slit_right',\ 0\)"];
+    slit_left_19 [label="\('slit_left',\ 1\)"];
+    slit_right_20 [label="\('slit_right',\ 1\)"];
+    slit_left_21 [label="\('slit_left',\ 2\)"];
+    slit_right_22 [label="\('slit_right',\ 2\)"];
+    root_11 -> slot3_12;
+    slot3_12 -> left_13;
+    left_13 -> extrusion_14;
+    slot3_12 -> right_15;
+    right_15 -> extrusion_16;
+    slot3_12 -> slit_left_17;
+    slot3_12 -> slit_right_18;
+    slot3_12 -> slit_left_19;
+    slot3_12 -> slit_right_20;
+    slot3_12 -> slit_left_21;
+    slot3_12 -> slit_right_22;
+}

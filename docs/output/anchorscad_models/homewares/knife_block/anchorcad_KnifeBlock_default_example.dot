@@ -1,0 +1,27 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    final_block_solid_3 [label="final_block_solid"];
+    base_block_solid_4 [label="base_block_solid"];
+    slot_5 [label="\('slot',\ 0,\ 0\)"];
+    slot_6 [label="\('slot',\ 0,\ 1\)"];
+    slot_7 [label="\('slot',\ 0,\ 2\)"];
+    slot_8 [label="\('slot',\ 1,\ 0\)"];
+    slot_9 [label="\('slot',\ 1,\ 1\)"];
+    slot_10 [label="\('slot',\ 1,\ 2\)"];
+    slot_11 [label="\('slot',\ 1,\ 3\)"];
+    slot_12 [label="\('slot',\ 2,\ 0\)"];
+    slot_13 [label="\('slot',\ 2,\ 1\)"];
+    root_1 -> default_2;
+    default_2 -> final_block_solid_3;
+    final_block_solid_3 -> base_block_solid_4;
+    final_block_solid_3 -> slot_5;
+    final_block_solid_3 -> slot_6;
+    final_block_solid_3 -> slot_7;
+    final_block_solid_3 -> slot_8;
+    final_block_solid_3 -> slot_9;
+    final_block_solid_3 -> slot_10;
+    final_block_solid_3 -> slot_11;
+    final_block_solid_3 -> slot_12;
+    final_block_solid_3 -> slot_13;
+}

@@ -1,0 +1,16 @@
+digraph label {
+	graph [rankdir=LR]
+	root_31 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	label_32 [label=label href="javascript:s=&quot;\(&#x27;label&#x27;,\)\nRoundedSquarePlateWithText&quot;; console.log(s); alert(s);" tooltip=RoundedSquarePlateWithText]
+	cage_33 [label=cage href="javascript:s=&quot;\(&#x27;label&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	plate_34 [label=plate href="javascript:s=&quot;\(&#x27;label&#x27;,\ &#x27;plate&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_35 [label=shell href="javascript:s=&quot;\(&#x27;label&#x27;,\ &#x27;plate&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_36 [label=hull href="javascript:s=&quot;\(&#x27;label&#x27;,\ &#x27;plate&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	label_37 [label=label href="javascript:s=&quot;\(&#x27;label&#x27;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_31 -> label_32
+	label_32 -> cage_33
+	label_32 -> plate_34
+	plate_34 -> shell_35
+	plate_34 -> hull_36
+	label_32 -> label_37
+}

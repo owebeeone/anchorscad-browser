@@ -1,0 +1,10 @@
+digraph small_I {
+	graph [rankdir=LR]
+	root_29 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	small_I_30 [label=small_I href="javascript:s=&quot;\(&#x27;small_I&#x27;,\)\nTextTray&quot;; console.log(s); alert(s);" tooltip=TextTray]
+	base_31 [label=base href="javascript:s=&quot;\(&#x27;small_I&#x27;,\ &#x27;base&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	inner_32 [label=inner href="javascript:s=&quot;\(&#x27;small_I&#x27;,\ &#x27;inner&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_29 -> small_I_30
+	small_I_30 -> base_31
+	small_I_30 -> inner_32
+}

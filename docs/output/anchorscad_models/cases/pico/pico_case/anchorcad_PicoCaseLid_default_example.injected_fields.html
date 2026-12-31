@@ -1,0 +1,208 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for PicoCaseLid</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for PicoCaseLid</h1>
+            <p>The upper half of the case. Its height comes from headroom.<br/>Args:<br/>    outline_board_size: The board size in mm<br/>    outline_bevel_radius: Radius of the board corners<br/>    headroom: Clear height above the board. Increase it for a taller lid (mm)<br/>    underside: Clear height below the board (mm)<br/>    wall: Thickness of the walls (mm)<br/>    floor: Thickness of the floor and the roof (mm)<br/>    end_gap: Gap at each end of the board (mm)<br/>    side_gap: Gap at each side of the board, room for the snaps (mm)<br/>    corner_radius: Radius of the vertical edges (mm)<br/>    edge_chamfer: Width of the chamfer on the outer rims (mm)<br/>    edge_angle: Slope of the chamfer from vertical, low enough to print without support (degrees)<br/>    epsilon: Overlap between joined shapes (mm)<br/>    snap_positions: Where the lid snaps are along each side, from the middle (mm)<br/>    bootsel_r: Radius of the hole above BOOTSEL, 0 for none (mm)<br/>    tongue_length: Length of the locating tongues (mm)<br/>    tongue_thickness: Thickness of the locating tongues (mm)<br/>    tongue_depth: How far the tongues go into the base (mm)<br/>    tongue_fit: Gap around the tongues (mm)<br/>    snap_width: Width of the arm (mm)<br/>    snap_thickness: Thickness of the arm (mm)<br/>    snap_engagement: How far the hook reaches into the wall (mm)<br/>    snap_fit: Gap between the arm and the wall (mm)<br/>    snap_catch_depth: Seam to where the catching face of the hook crosses the wall (mm)<br/>    snap_catch_angle: Hook catch slope from vertical (degrees)<br/>    snap_hook_height: Height of the hook including lead-in (mm)<br/>    snap_max_length: Limit on the length of arm that bends (mm)<br/>    snap_relief: Depth cut from the lid wall behind the arm (mm)<br/>    snap_relief_margin: Extra relief at each side of the arm (mm)<br/>    snap_root_radius: Fillet where the arm meets the roof (mm)<br/>    snap_epsilon: Overlap between joined shapes (mm)<br/>Other args:<br/>    fn, fa, fs</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_bevel_radius</td>
+                    <td>bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_board_size</td>
+                    <td>board_size</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>size</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_catch_angle</td>
+                    <td>catch_angle</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_catch_depth</td>
+                    <td>catch_depth</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_engagement</td>
+                    <td>engagement</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_epsilon</td>
+                    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_fit</td>
+                    <td>fit</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_hook_height</td>
+                    <td>hook_height</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_max_length</td>
+                    <td>max_length</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_relief</td>
+                    <td>relief</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_relief_margin</td>
+                    <td>relief_margin</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_roof_height</td>
+                    <td>roof_height</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_root_radius</td>
+                    <td>root_radius</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_thickness</td>
+                    <td>thickness</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_width</td>
+                    <td>width</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

@@ -1,0 +1,10 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nBasicCavityOutline&quot;; console.log(s); alert(s);" tooltip=BasicCavityOutline]
+	inner_cavity_3 [label=inner_cavity href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;inner_cavity&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	flange_cavity_4 [label=flange_cavity href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flange_cavity&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_1 -> default_2
+	default_2 -> inner_cavity_3
+	default_2 -> flange_cavity_4
+}

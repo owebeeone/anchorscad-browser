@@ -21,7 +21,7 @@
         </head>
         <body>
             <h1>Datatree Injected Fields for HingeHole</h1>
-            <p>The shape of the hole separating the sides of a hinge.<br/>This provides a lateral interference but rotates freely.<br/><br/>Args:<br/>    sep: Separation between hinge sides<br/>    nib_r: Radius of inner hinge nib<br/>    nib_ang_len: Angle length of inner hinge nib<br/>    nib_angle: Angle degrees of hinge nib<br/>    edge_len: Length between nib and edge og hinge<br/>    rx_angle: The sweep angle to extrude.<br/>    rx_convexity: Openscad convexity parameter.<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    rx_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>Other args:<br/>    nib_metadata, rx_path_fn, hide_cage</p>
+            <p>    The shape of the hole separating the sides of a hinge.<br/>    This provides a lateral interference but rotates freely.<br/>    <br/>Args:<br/>    sep: Separation between hinge sides<br/>    nib_r: Radius of inner hinge nib<br/>    nib_ang_len: Angle length of inner hinge nib<br/>    nib_angle: Angle degrees of hinge nib<br/>    edge_len: Length between nib and edge og hinge<br/>    rx_angle: The sweep angle to extrude.<br/>    rx_convexity: Openscad convexity parameter.<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    rx_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    rx_profile: Open path of (signed offset, angle in degrees).<br/>    rx_profile_fn: Sampling resolution for the profile.<br/>Other args:<br/>    nib_metadata, rx_path_fn, hide_cage</p>
             <table>
                 <thead>
                     <tr>
@@ -89,7 +89,7 @@
                 <tr>
                     <td>hide_cage</td>
                     <td>hide_cage</td>
-                    <td><a href='<function cageof at 0x0000021BFB607740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10b476ca0>'>cageof</a></td>
                 </tr>
                 
                 <tr>
@@ -137,6 +137,18 @@
                 <tr>
                     <td>rx_path_fn</td>
                     <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>rx_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>rx_profile_fn</td>
+                    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
                 </tr>
                 

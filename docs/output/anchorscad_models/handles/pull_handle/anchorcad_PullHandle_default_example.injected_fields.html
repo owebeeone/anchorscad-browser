@@ -1,0 +1,1402 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for PullHandle</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for PullHandle</h1>
+            <p>    A basic pull handle.<br/>    <br/>Args:<br/>    w: The width of the handle.<br/>    l_hole: The length of the handle hole.<br/>    h_hole: The height of the handle hole.<br/>    d: The depth of the handle.<br/>    scaffold_r: The radius of the bevels.<br/>    scaffold_d: The depth of the scaffold.<br/>    scaffold_scaffold_r: Radius of the stadium<br/>    scaffold_scaffold_inner_r: Offset of the stadium path<br/>    scaffold_scaffold_w: Width of the stadium<br/>    scaffold_scaffold_t: Top width of the stadium<br/>    scaffold_scaffold_offset: Offset of the stadium path<br/>    scaffold_scaffold_square_left: Square the left side of the stadium<br/>    scaffold_scaffold_square_right: Square the right side of the stadium<br/>    scaffold_scaffold_h: The height of the extrusion.<br/>    scaffold_scaffold_lin_extrude_twist: The twist of the extrusion in degrees.<br/>    scaffold_scaffold_lin_extrude_slices: The number of slices to use for the extrusion if twist is applied.<br/>    scaffold_scaffold_lin_extrude_scale: The scale of the extrusion in X and Y.<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    scaffold_scaffold_lin_extrude_path_fn: The number of facets to use for the extrusion.<br/>    scaffold_scaffold_lin_extrude_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    scaffold_scaffold_lin_extrude_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    scaffold_scaffold_lin_extrude_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    scaffold_scaffold_lin_extrude_profile: Open path of (signed offset, height).<br/>    scaffold_scaffold_lin_extrude_profile_fn: Sampling resolution for the profile.<br/>    scaffold_scaffold_rot_extrude_convexity: Openscad convexity parameter.<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    scaffold_scaffold_rot_extrude_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    scaffold_scaffold_rot_extrude_profile: Open path of (signed offset, angle in degrees).<br/>    scaffold_scaffold_rot_extrude_profile_fn: Sampling resolution for the profile.<br/>    screw_size_name: The size of the screw.<br/>Other args:<br/>    scaffold_base_w, scaffold_depth, scaffold_depth_outer, scaffold_overlap, scaffold_riser_l, scaffold_scaffold_bend_angle, scaffold_scaffold_hide_cage, scaffold_scaffold_sweep_angle, scaffold_scaffold_rot_extrude_path_fn, screw_include_thru_shaft, screw_tap_shaft_dia_delta, screw_access_hole_depth, screw_shaft_taper_length, screw_shaft_dims, screw_head_dims, screw_head_depth_factor, screw_head_sink_factor, screw_as_solid, screw_hide_cage, screw_shaft_hide_cage</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_base_w</td>
+                    <td>base_w</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                <tr>
+                    <td>scaffold_d</td>
+                    <td>d</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                <tr>
+                    <td>scaffold_depth</td>
+                    <td>depth</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                <tr>
+                    <td>scaffold_depth_outer</td>
+                    <td>depth_outer</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                <tr>
+                    <td>scaffold_overlap</td>
+                    <td>overlap</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                <tr>
+                    <td>scaffold_riser_l</td>
+                    <td>riser_l</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                <tr>
+                    <td>scaffold_scaffold_bend_angle</td>
+                    <td>scaffold_bend_angle</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                <tr>
+                    <td>scaffold_scaffold_h</td>
+                    <td>scaffold_h</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_hide_cage</td>
+                    <td>scaffold_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b756ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_inner_r</td>
+                    <td>scaffold_inner_r</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>inner_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>inner_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>offset</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_lin_extrude_cut_planes</td>
+                    <td>scaffold_lin_extrude_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_lin_extrude_cut_planes_debug</td>
+                    <td>scaffold_lin_extrude_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_lin_extrude_path_fn</td>
+                    <td>scaffold_lin_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_lin_extrude_profile</td>
+                    <td>scaffold_lin_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_lin_extrude_profile_fn</td>
+                    <td>scaffold_lin_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_lin_extrude_scale</td>
+                    <td>scaffold_lin_extrude_scale</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_scale</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_scale</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_lin_extrude_slices</td>
+                    <td>scaffold_lin_extrude_slices</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_slices</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_slices</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_lin_extrude_twist</td>
+                    <td>scaffold_lin_extrude_twist</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_twist</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_twist</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_lin_extrude_use_polyhedrons</td>
+                    <td>scaffold_lin_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_offset</td>
+                    <td>scaffold_offset</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>offset</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>offset</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>offset</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_r</td>
+                    <td>scaffold_r</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_rot_extrude_convexity</td>
+                    <td>scaffold_rot_extrude_convexity</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_convexity</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_convexity</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_rot_extrude_path_fn</td>
+                    <td>scaffold_rot_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_rot_extrude_profile</td>
+                    <td>scaffold_rot_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_rot_extrude_profile_fn</td>
+                    <td>scaffold_rot_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_rot_extrude_use_polyhedrons</td>
+                    <td>scaffold_rot_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_square_left</td>
+                    <td>scaffold_square_left</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_square_right</td>
+                    <td>scaffold_square_right</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_sweep_angle</td>
+                    <td>scaffold_sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_t</td>
+                    <td>scaffold_t</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_scaffold_w</td>
+                    <td>scaffold_w</td>
+                    <td><a href='<class 'anchorscad_models.handles.pull_handle.PullHandleScaffold'>'>PullHandleScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_access_hole_depth</td>
+                    <td>access_hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_as_solid</td>
+                    <td>as_solid</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_head_depth_factor</td>
+                    <td>head_depth_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_head_dims</td>
+                    <td>head_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_head_sink_factor</td>
+                    <td>head_sink_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_hide_cage</td>
+                    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b756ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_include_thru_shaft</td>
+                    <td>include_thru_shaft</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_dims</td>
+                    <td>shaft_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_hide_cage</td>
+                    <td>shaft_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b756ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_shaft_overall_length</td>
+                    <td>shaft_overall_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_taper_length</td>
+                    <td>shaft_taper_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_thru_length</td>
+                    <td>shaft_thru_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_size_name</td>
+                    <td>size_name</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_tap_shaft_dia_delta</td>
+                    <td>tap_shaft_dia_delta</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

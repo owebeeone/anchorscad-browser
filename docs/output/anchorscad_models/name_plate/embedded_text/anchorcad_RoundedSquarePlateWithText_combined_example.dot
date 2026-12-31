@@ -1,0 +1,15 @@
+digraph combined {
+    root_24 [label="root"];
+    combined_25 [label="combined"];
+    cage_26 [label="cage"];
+    plate_27 [label="plate"];
+    shell_28 [label="shell"];
+    hull_29 [label="hull"];
+    label_30 [label="label"];
+    root_24 -> combined_25;
+    combined_25 -> cage_26;
+    combined_25 -> plate_27;
+    plate_27 -> shell_28;
+    plate_27 -> hull_29;
+    combined_25 -> label_30;
+}

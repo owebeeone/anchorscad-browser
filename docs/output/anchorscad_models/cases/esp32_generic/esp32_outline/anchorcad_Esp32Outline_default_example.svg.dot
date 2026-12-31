@@ -1,0 +1,218 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nEsp32Outline&quot;; console.log(s); alert(s);" tooltip=Esp32Outline]
+	board_3 [label=board href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;board&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_4 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;board&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_5 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;board&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	mount_hole_6 [label="\('mount_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;mount_hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_7 [label="\('mount_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;mount_hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_8 [label="\('mount_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;mount_hole&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_9 [label="\('mount_hole',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;mount_hole&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	usbC_10 [label=usbC href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;usbC&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	usbC_11 [label="\('usbC',\ 'outer'\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;usbC&#x27;,\ &#x27;outer&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	cpu_12 [label=cpu href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cpu&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	13 [label="\('mount_hole',\ 0\),\ 'top',\ " href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_14 [label=coords href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_15 [label=origin href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_16 [label=x_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_17 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_18 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_19 [label=y_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_20 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_21 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_22 [label=z_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_23 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_24 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_25 [label=x href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_26 [label=y href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_27 [label=z href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_28 [label=label href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 0\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	29 [label="\('mount_hole',\ 1\),\ 'top',\ " href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_30 [label=coords href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_31 [label=origin href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_32 [label=x_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_33 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_34 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_35 [label=y_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_36 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_37 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_38 [label=z_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_39 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_40 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_41 [label=x href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_42 [label=y href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_43 [label=z href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_44 [label=label href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 1\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	45 [label="\('mount_hole',\ 2\),\ 'top',\ " href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_46 [label=coords href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_47 [label=origin href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_48 [label=x_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_49 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_50 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_51 [label=y_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_52 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_53 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_54 [label=z_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_55 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_56 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_57 [label=x href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_58 [label=y href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_59 [label=z href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_60 [label=label href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 2\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	61 [label="\('mount_hole',\ 3\),\ 'top',\ " href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_62 [label=coords href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_63 [label=origin href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_64 [label=x_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_65 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_66 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_67 [label=y_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_68 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_69 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_70 [label=z_arrow href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_71 [label=stem href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_72 [label=head href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_73 [label=x href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_74 [label=y href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_75 [label=z href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_76 [label=label href="javascript:s=&quot;\(&quot;\(&#x27;mount_hole&#x27;,\ 3\),\ &#x27;top&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	77 [label="'usbC',\ 'face_centre',\ 3,\ " href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_78 [label=coords href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_79 [label=origin href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_80 [label=x_arrow href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_81 [label=stem href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_82 [label=head href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_83 [label=y_arrow href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_84 [label=stem href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_85 [label=head href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_86 [label=z_arrow href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_87 [label=stem href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_88 [label=head href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_89 [label=x href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_90 [label=y href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_91 [label=z href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_92 [label=label href="javascript:s=&quot;\(&quot;&#x27;usbC&#x27;,\ &#x27;face_centre&#x27;,\ 3,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	93 [label="'cpu',\ 'face_centre',\ 4,\ " href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_94 [label=coords href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_95 [label=origin href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_96 [label=x_arrow href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_97 [label=stem href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_98 [label=head href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_99 [label=y_arrow href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_100 [label=stem href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_101 [label=head href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_102 [label=z_arrow href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_103 [label=stem href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_104 [label=head href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_105 [label=x href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_106 [label=y href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_107 [label=z href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_108 [label=label href="javascript:s=&quot;\(&quot;&#x27;cpu&#x27;,\ &#x27;face_centre&#x27;,\ 4,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_1 -> default_2
+	default_2 -> board_3
+	board_3 -> shell_4
+	board_3 -> hull_5
+	default_2 -> mount_hole_6
+	default_2 -> mount_hole_7
+	default_2 -> mount_hole_8
+	default_2 -> mount_hole_9
+	default_2 -> usbC_10
+	default_2 -> usbC_11
+	default_2 -> cpu_12
+	root_1 -> 13
+	13 -> coords_14
+	coords_14 -> origin_15
+	coords_14 -> x_arrow_16
+	x_arrow_16 -> stem_17
+	x_arrow_16 -> head_18
+	coords_14 -> y_arrow_19
+	y_arrow_19 -> stem_20
+	y_arrow_19 -> head_21
+	coords_14 -> z_arrow_22
+	z_arrow_22 -> stem_23
+	z_arrow_22 -> head_24
+	13 -> x_25
+	13 -> y_26
+	13 -> z_27
+	13 -> label_28
+	root_1 -> 29
+	29 -> coords_30
+	coords_30 -> origin_31
+	coords_30 -> x_arrow_32
+	x_arrow_32 -> stem_33
+	x_arrow_32 -> head_34
+	coords_30 -> y_arrow_35
+	y_arrow_35 -> stem_36
+	y_arrow_35 -> head_37
+	coords_30 -> z_arrow_38
+	z_arrow_38 -> stem_39
+	z_arrow_38 -> head_40
+	29 -> x_41
+	29 -> y_42
+	29 -> z_43
+	29 -> label_44
+	root_1 -> 45
+	45 -> coords_46
+	coords_46 -> origin_47
+	coords_46 -> x_arrow_48
+	x_arrow_48 -> stem_49
+	x_arrow_48 -> head_50
+	coords_46 -> y_arrow_51
+	y_arrow_51 -> stem_52
+	y_arrow_51 -> head_53
+	coords_46 -> z_arrow_54
+	z_arrow_54 -> stem_55
+	z_arrow_54 -> head_56
+	45 -> x_57
+	45 -> y_58
+	45 -> z_59
+	45 -> label_60
+	root_1 -> 61
+	61 -> coords_62
+	coords_62 -> origin_63
+	coords_62 -> x_arrow_64
+	x_arrow_64 -> stem_65
+	x_arrow_64 -> head_66
+	coords_62 -> y_arrow_67
+	y_arrow_67 -> stem_68
+	y_arrow_67 -> head_69
+	coords_62 -> z_arrow_70
+	z_arrow_70 -> stem_71
+	z_arrow_70 -> head_72
+	61 -> x_73
+	61 -> y_74
+	61 -> z_75
+	61 -> label_76
+	root_1 -> 77
+	77 -> coords_78
+	coords_78 -> origin_79
+	coords_78 -> x_arrow_80
+	x_arrow_80 -> stem_81
+	x_arrow_80 -> head_82
+	coords_78 -> y_arrow_83
+	y_arrow_83 -> stem_84
+	y_arrow_83 -> head_85
+	coords_78 -> z_arrow_86
+	z_arrow_86 -> stem_87
+	z_arrow_86 -> head_88
+	77 -> x_89
+	77 -> y_90
+	77 -> z_91
+	77 -> label_92
+	root_1 -> 93
+	93 -> coords_94
+	coords_94 -> origin_95
+	coords_94 -> x_arrow_96
+	x_arrow_96 -> stem_97
+	x_arrow_96 -> head_98
+	coords_94 -> y_arrow_99
+	y_arrow_99 -> stem_100
+	y_arrow_99 -> head_101
+	coords_94 -> z_arrow_102
+	z_arrow_102 -> stem_103
+	z_arrow_102 -> head_104
+	93 -> x_105
+	93 -> y_106
+	93 -> z_107
+	93 -> label_108
+}

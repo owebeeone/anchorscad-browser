@@ -1,0 +1,50 @@
+digraph default {
+	graph [rankdir=LR]
+	root_204 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_205 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nShellAssembly&quot;; console.log(s); alert(s);" tooltip=ShellAssembly]
+	outline_206 [label=outline href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outline&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	stock_207 [label=stock href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outline&#x27;,\ &#x27;stock&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	cavity_208 [label=cavity href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outline&#x27;,\ &#x27;cavity&#x27;\)\nBasicCavityOutline&quot;; console.log(s); alert(s);" tooltip=BasicCavityOutline]
+	inner_cavity_209 [label=inner_cavity href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outline&#x27;,\ &#x27;cavity&#x27;,\ &#x27;inner_cavity&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	flange_cavity_210 [label=flange_cavity href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outline&#x27;,\ &#x27;cavity&#x27;,\ &#x27;flange_cavity&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	flanges_211 [label=flanges href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;\)\nFlangeOutline&quot;; console.log(s); alert(s);" tooltip=FlangeOutline]
+	cage_212 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	flange_213 [label="\('flange',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 0\)\)\nTaperedFlange&quot;; console.log(s); alert(s);" tooltip=TaperedFlange]
+	tapered_flange_214 [label=tapered_flange href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 0\),\ &#x27;tapered_flange&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	extrusion_215 [label=extrusion href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 0\),\ &#x27;tapered_flange&#x27;,\ &#x27;extrusion&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	intersector_216 [label=intersector href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 0\),\ &#x27;tapered_flange&#x27;,\ &#x27;intersector&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stopper_217 [label=stopper href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 0\),\ &#x27;stopper&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	flange_218 [label="\('flange',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 1\)\)\nTaperedFlange&quot;; console.log(s); alert(s);" tooltip=TaperedFlange]
+	tapered_flange_219 [label=tapered_flange href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 1\),\ &#x27;tapered_flange&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	extrusion_220 [label=extrusion href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 1\),\ &#x27;tapered_flange&#x27;,\ &#x27;extrusion&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	intersector_221 [label=intersector href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 1\),\ &#x27;tapered_flange&#x27;,\ &#x27;intersector&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stopper_222 [label=stopper href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 1\),\ &#x27;stopper&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	flange_223 [label="\('flange',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 2\)\)\nTaperedFlange&quot;; console.log(s); alert(s);" tooltip=TaperedFlange]
+	tapered_flange_224 [label=tapered_flange href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 2\),\ &#x27;tapered_flange&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	extrusion_225 [label=extrusion href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 2\),\ &#x27;tapered_flange&#x27;,\ &#x27;extrusion&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	intersector_226 [label=intersector href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 2\),\ &#x27;tapered_flange&#x27;,\ &#x27;intersector&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stopper_227 [label=stopper href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;flanges&#x27;,\ \(&#x27;flange&#x27;,\ 2\),\ &#x27;stopper&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	root_204 -> default_205
+	default_205 -> outline_206
+	outline_206 -> stock_207
+	outline_206 -> cavity_208
+	cavity_208 -> inner_cavity_209
+	cavity_208 -> flange_cavity_210
+	default_205 -> flanges_211
+	flanges_211 -> cage_212
+	flanges_211 -> flange_213
+	flange_213 -> tapered_flange_214
+	tapered_flange_214 -> extrusion_215
+	tapered_flange_214 -> intersector_216
+	flange_213 -> stopper_217
+	flanges_211 -> flange_218
+	flange_218 -> tapered_flange_219
+	tapered_flange_219 -> extrusion_220
+	tapered_flange_219 -> intersector_221
+	flange_218 -> stopper_222
+	flanges_211 -> flange_223
+	flange_223 -> tapered_flange_224
+	tapered_flange_224 -> extrusion_225
+	tapered_flange_224 -> intersector_226
+	flange_223 -> stopper_227
+}

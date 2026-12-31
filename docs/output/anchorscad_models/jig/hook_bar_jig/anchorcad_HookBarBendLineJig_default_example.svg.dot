@@ -1,0 +1,20 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nHookBarBendLineJig&quot;; console.log(s); alert(s);" tooltip=HookBarBendLineJig]
+	jig_3 [label=jig href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jig&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stock_holes_4 [label=stock_holes href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_holes&#x27;\)\nHookBarStockWithHoles&quot;; console.log(s); alert(s);" tooltip=HookBarStockWithHoles]
+	stock_5 [label=stock href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_holes&#x27;,\ &#x27;stock&#x27;\)\nHookBarStock&quot;; console.log(s); alert(s);" tooltip=HookBarStock]
+	cage_6 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_holes&#x27;,\ &#x27;stock&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stock_7 [label=stock href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_holes&#x27;,\ &#x27;stock&#x27;,\ &#x27;stock&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	hole_8 [label="\('hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_holes&#x27;,\ \(&#x27;hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hole_9 [label="\('hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stock_holes&#x27;,\ \(&#x27;hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_1 -> default_2
+	default_2 -> jig_3
+	default_2 -> stock_holes_4
+	stock_holes_4 -> stock_5
+	stock_5 -> cage_6
+	stock_5 -> stock_7
+	stock_holes_4 -> hole_8
+	stock_holes_4 -> hole_9
+}

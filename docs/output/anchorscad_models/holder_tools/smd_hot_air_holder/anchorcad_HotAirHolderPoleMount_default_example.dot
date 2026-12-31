@@ -1,0 +1,21 @@
+digraph default {
+    root_357 [label="root"];
+    default_358 [label="default"];
+    mount_359 [label="mount"];
+    cage_360 [label="cage"];
+    box_cylinder_361 [label="box_cylinder"];
+    cylinder_362 [label="cylinder"];
+    mount_holes_363 [label="mount_holes"];
+    pole_hole_364 [label="pole_hole"];
+    pole_screw_365 [label="pole_screw"];
+    pole_screw_access_366 [label="pole_screw_access"];
+    root_357 -> default_358;
+    default_358 -> mount_359;
+    mount_359 -> cage_360;
+    mount_359 -> box_cylinder_361;
+    mount_359 -> cylinder_362;
+    default_358 -> mount_holes_363;
+    mount_holes_363 -> pole_hole_364;
+    mount_holes_363 -> pole_screw_365;
+    mount_holes_363 -> pole_screw_access_366;
+}

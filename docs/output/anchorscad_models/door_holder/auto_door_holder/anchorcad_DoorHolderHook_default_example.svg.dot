@@ -1,0 +1,44 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nDoorHolderHook&quot;; console.log(s); alert(s);" tooltip=DoorHolderHook]
+	hook_3 [label=hook href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hook&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	ring_4 [label=ring href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;\)\nDoorHolderRing&quot;; console.log(s); alert(s);" tooltip=DoorHolderRing]
+	scaffold_5 [label=scaffold href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ &#x27;scaffold&#x27;\)\nDoorHolderRingScaffold&quot;; console.log(s); alert(s);" tooltip=DoorHolderRingScaffold]
+	cage_6 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ &#x27;scaffold&#x27;,\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	ring_7 [label=ring href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ &#x27;scaffold&#x27;,\ &#x27;ring&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	base_plate_8 [label=base_plate href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ &#x27;scaffold&#x27;,\ &#x27;base_plate&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	screw_hole_9 [label="\('screw_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\)\)\nCountersunkScrew&quot;; console.log(s); alert(s);" tooltip=CountersunkScrew]
+	screw_cage_10 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_11 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_12 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_13 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_14 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	screw_hole_15 [label="\('screw_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\)\)\nCountersunkScrew&quot;; console.log(s); alert(s);" tooltip=CountersunkScrew]
+	screw_cage_16 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_17 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_18 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_19 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_20 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	pin_hole_21 [label=pin_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;pin_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_1 -> default_2
+	default_2 -> hook_3
+	default_2 -> ring_4
+	ring_4 -> scaffold_5
+	scaffold_5 -> cage_6
+	scaffold_5 -> ring_7
+	scaffold_5 -> base_plate_8
+	ring_4 -> screw_hole_9
+	screw_hole_9 -> screw_cage_10
+	screw_hole_9 -> tap_shaft_11
+	screw_hole_9 -> thru_shaft_12
+	screw_hole_9 -> access_hole_13
+	screw_hole_9 -> screw_hole_14
+	ring_4 -> screw_hole_15
+	screw_hole_15 -> screw_cage_16
+	screw_hole_15 -> tap_shaft_17
+	screw_hole_15 -> thru_shaft_18
+	screw_hole_15 -> access_hole_19
+	screw_hole_15 -> screw_hole_20
+	default_2 -> pin_hole_21
+}

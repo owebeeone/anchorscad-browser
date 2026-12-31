@@ -1,0 +1,12 @@
+digraph default {
+	graph [rankdir=LR]
+	root_112 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_113 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nDoorHolderRingScaffold&quot;; console.log(s); alert(s);" tooltip=DoorHolderRingScaffold]
+	cage_114 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	ring_115 [label=ring href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;ring&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	base_plate_116 [label=base_plate href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;base_plate&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	root_112 -> default_113
+	default_113 -> cage_114
+	default_113 -> ring_115
+	default_113 -> base_plate_116
+}

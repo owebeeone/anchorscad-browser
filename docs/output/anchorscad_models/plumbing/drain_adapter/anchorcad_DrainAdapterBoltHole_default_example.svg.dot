@@ -1,0 +1,12 @@
+digraph default {
+	graph [rankdir=LR]
+	root_72 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_73 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nDrainAdapterBoltHole&quot;; console.log(s); alert(s);" tooltip=DrainAdapterBoltHole]
+	bolt_hole_74 [label=bolt_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;bolt_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	nut_75 [label=nut href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;nut&#x27;\)\nRegularPrism&quot;; console.log(s); alert(s);" tooltip=RegularPrism]
+	prism_76 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;nut&#x27;,\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_72 -> default_73
+	default_73 -> bolt_hole_74
+	default_73 -> nut_75
+	nut_75 -> prism_76
+}

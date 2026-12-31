@@ -1,0 +1,10 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1430 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_1431 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nFibreOpticLampLightPipe&quot;; console.log(s); alert(s);" tooltip=FibreOpticLampLightPipe]
+	pipe_wall_1432 [label=pipe_wall href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;pipe_wall&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pipe_hole_1433 [label=pipe_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;pipe_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	root_1430 -> default_1431
+	default_1431 -> pipe_wall_1432
+	default_1431 -> pipe_hole_1433
+}

@@ -1,0 +1,28 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nKnifeBlock&quot;; console.log(s); alert(s);" tooltip=KnifeBlock]
+	knife_block_3 [label=knife_block href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;knife_block&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	transformed_4 [label=transformed href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;knife_block&#x27;,\ &#x27;transformed&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	main_5 [label=main href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;knife_block&#x27;,\ &#x27;transformed&#x27;,\ &#x27;main&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_0_0_6 [label=slot_0_0 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;knife_block&#x27;,\ &#x27;transformed&#x27;,\ &#x27;slot_0_0&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_0_1_7 [label=slot_0_1 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;knife_block&#x27;,\ &#x27;transformed&#x27;,\ &#x27;slot_0_1&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_0_2_8 [label=slot_0_2 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;knife_block&#x27;,\ &#x27;transformed&#x27;,\ &#x27;slot_0_2&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_1_0_9 [label=slot_1_0 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;knife_block&#x27;,\ &#x27;transformed&#x27;,\ &#x27;slot_1_0&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_1_1_10 [label=slot_1_1 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;knife_block&#x27;,\ &#x27;transformed&#x27;,\ &#x27;slot_1_1&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_1_2_11 [label=slot_1_2 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;knife_block&#x27;,\ &#x27;transformed&#x27;,\ &#x27;slot_1_2&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	slot_1_3_12 [label=slot_1_3 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;knife_block&#x27;,\ &#x27;transformed&#x27;,\ &#x27;slot_1_3&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	base_cut_13 [label=base_cut href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;knife_block&#x27;,\ &#x27;base_cut&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	root_1 -> default_2
+	default_2 -> knife_block_3
+	knife_block_3 -> transformed_4
+	transformed_4 -> main_5
+	transformed_4 -> slot_0_0_6
+	transformed_4 -> slot_0_1_7
+	transformed_4 -> slot_0_2_8
+	transformed_4 -> slot_1_0_9
+	transformed_4 -> slot_1_1_10
+	transformed_4 -> slot_1_2_11
+	transformed_4 -> slot_1_3_12
+	knife_block_3 -> base_cut_13
+}

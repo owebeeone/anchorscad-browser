@@ -21,7 +21,7 @@
         </head>
         <body>
             <h1>Datatree Injected Fields for TactileEvq</h1>
-            <p>Assembly of the Panasonic EVQ tactile switch model.<br/>Args:<br/>    h: Length of cylinder.<br/>    post_cyl_r: None<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    plunger_h: Length of cylinder.<br/>    plunger_r: Radius of cylinder.<br/>    centre_plate_h: The height of the extrusion.<br/>    centre_plate_twist: The twist of the extrusion in degrees.<br/>    centre_plate_slices: The number of slices to use for the extrusion if twist is applied.<br/>    centre_plate_scale: The scale of the extrusion in X and Y.<br/>    centre_plate_path_fn: The number of facets to use for the extrusion.<br/>    centre_plate_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>Other args:<br/>    w, block2_w, s1, s2, tab_w, tab_d, base_plate_h, terminal_sep, terminal_w, terminal_h, terminal_d, terminal_ref_d, epsilon</p>
+            <p>Assembly of the Panasonic EVQ tactile switch model.<br/>Args:<br/>    h: Length of cylinder.<br/>    post_cyl_r: Radius of cylinder.<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    plunger_h: Length of cylinder.<br/>    plunger_r: Radius of cylinder.<br/>    centre_plate_h: The height of the extrusion.<br/>    centre_plate_twist: The twist of the extrusion in degrees.<br/>    centre_plate_slices: The number of slices to use for the extrusion if twist is applied.<br/>    centre_plate_scale: The scale of the extrusion in X and Y.<br/>    centre_plate_path_fn: The number of facets to use for the extrusion.<br/>    centre_plate_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    centre_plate_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    centre_plate_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    centre_plate_profile: Open path of (signed offset, height).<br/>    centre_plate_profile_fn: Sampling resolution for the profile.<br/>Other args:<br/>    w, block2_w, s1, s2, tab_w, tab_d, base_plate_h, terminal_sep, terminal_w, terminal_h, terminal_d, terminal_ref_d, epsilon</p>
             <table>
                 <thead>
                     <tr>
@@ -44,6 +44,40 @@
                     <td><a href='<class 'anchorscad_models.components.switches.tactile_evq.PostOutline'>'>PostOutline</a></td>
                 </tr>
                 
+                <tr>
+                    <td>centre_plate_cut_planes</td>
+                    <td>centre_plate_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.components.switches.tactile_evq.CentrePlate'>'>CentrePlate</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>centre_plate_cut_planes_debug</td>
+                    <td>centre_plate_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.components.switches.tactile_evq.CentrePlate'>'>CentrePlate</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
                 <tr>
                     <td>centre_plate_h</td>
                     <td>centre_plate_h</td>
@@ -72,6 +106,40 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>centre_plate_profile</td>
+                    <td>centre_plate_profile</td>
+                    <td><a href='<class 'anchorscad_models.components.switches.tactile_evq.CentrePlate'>'>CentrePlate</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>centre_plate_profile_fn</td>
+                    <td>centre_plate_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.components.switches.tactile_evq.CentrePlate'>'>CentrePlate</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
                 </tr>
                 </table>

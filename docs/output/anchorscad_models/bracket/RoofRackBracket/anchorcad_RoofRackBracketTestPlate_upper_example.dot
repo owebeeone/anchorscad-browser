@@ -1,0 +1,15 @@
+digraph upper {
+    root_235 [label="root"];
+    upper_236 [label="upper"];
+    cage_237 [label="cage"];
+    block_238 [label="block"];
+    rack_outline_239 [label="rack_outline"];
+    outline_240 [label="outline"];
+    notch_241 [label="notch"];
+    root_235 -> upper_236;
+    upper_236 -> cage_237;
+    upper_236 -> block_238;
+    upper_236 -> rack_outline_239;
+    rack_outline_239 -> outline_240;
+    rack_outline_239 -> notch_241;
+}

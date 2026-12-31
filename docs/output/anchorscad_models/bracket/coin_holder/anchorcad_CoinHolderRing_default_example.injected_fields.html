@@ -1,0 +1,1326 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for CoinHolderRing</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for CoinHolderRing</h1>
+            <p>A coin holder ring and eyelet. This can be used to make a coin to it can<br/>    be a decoration for a Christmas tree.<br/>    <br/>    Best printed in TPU. It will be too difficult to insert the coin if printed<br/>    in PLA. PETG might work.<br/>    <br/>Args:<br/>    t: Thickness of the main outer portion of the adaptor.<br/>    h: Height of the main outer portion of the adaptor.<br/>    ot: Overhang of the top of the adaptor.<br/>    ob: Overhang of the base of the adaptor.<br/>    oh: Overhang thickness of the adaptor.<br/>    r: Inner radius of the coin.<br/>    br: Bend radius of the adaptor.<br/>    angle: The sweep angle to extrude.<br/>    convexity: Openscad convexity parameter.<br/>    use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    profile: Open path of (signed offset, angle in degrees).<br/>    profile_fn: Sampling resolution for the profile.<br/>    swiss_eyelet_r: Radius of the stadium<br/>    swiss_eyelet_inner_r: Offset of the stadium path<br/>    swiss_eyelet_w: Width of the stadium<br/>    swiss_eyelet_t: Top width of the stadium<br/>    swiss_eyelet_offset: Offset of the stadium path<br/>    swiss_eyelet_square_left: Square the left side of the stadium<br/>    swiss_eyelet_square_right: Square the right side of the stadium<br/>    swiss_eyelet_h: The height of the extrusion.<br/>    swiss_eyelet_lin_extrude_twist: The twist of the extrusion in degrees.<br/>    swiss_eyelet_lin_extrude_slices: The number of slices to use for the extrusion if twist is applied.<br/>    swiss_eyelet_lin_extrude_scale: The scale of the extrusion in X and Y.<br/>    swiss_eyelet_lin_extrude_path_fn: The number of facets to use for the extrusion.<br/>    swiss_eyelet_lin_extrude_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    swiss_eyelet_lin_extrude_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    swiss_eyelet_lin_extrude_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    swiss_eyelet_lin_extrude_profile: Open path of (signed offset, height).<br/>    swiss_eyelet_lin_extrude_profile_fn: Sampling resolution for the profile.<br/>    swiss_eyelet_rot_extrude_convexity: Openscad convexity parameter.<br/>    swiss_eyelet_rot_extrude_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    swiss_eyelet_rot_extrude_profile: Open path of (signed offset, angle in degrees).<br/>    swiss_eyelet_rot_extrude_profile_fn: Sampling resolution for the profile.<br/>Other args:<br/>    path_fn, fn, fa, fs, d, base_w, depth, depth_outer, riser_l, swiss_eyelet_bend_degrees, swiss_eyelet_hide_cage, swiss_eyelet_sweep_angle, swiss_eyelet_rot_extrude_path_fn</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>angle</td>
+                    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_w</td>
+                    <td>base_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>br</td>
+                    <td>br</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.CoinHolderProfile'>'>CoinHolderProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>convexity</td>
+                    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>d</td>
+                    <td>d</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>depth</td>
+                    <td>depth</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>depth_outer</td>
+                    <td>depth_outer</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.CoinHolderProfile'>'>CoinHolderProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ob</td>
+                    <td>ob</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.CoinHolderProfile'>'>CoinHolderProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>oh</td>
+                    <td>oh</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.CoinHolderProfile'>'>CoinHolderProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ot</td>
+                    <td>ot</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.CoinHolderProfile'>'>CoinHolderProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path</td>
+                    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.CoinHolderProfile'>'>CoinHolderProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>riser_l</td>
+                    <td>riser_l</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>swiss_eyelet_bend_degrees</td>
+                    <td>swiss_eyelet_bend_degrees</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>swiss_eyelet_h</td>
+                    <td>swiss_eyelet_h</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_hide_cage</td>
+                    <td>swiss_eyelet_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10cae2ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_inner_r</td>
+                    <td>swiss_eyelet_inner_r</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>inner_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>inner_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>offset</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_lin_extrude_cut_planes</td>
+                    <td>swiss_eyelet_lin_extrude_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_lin_extrude_cut_planes_debug</td>
+                    <td>swiss_eyelet_lin_extrude_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_lin_extrude_path_fn</td>
+                    <td>swiss_eyelet_lin_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_lin_extrude_profile</td>
+                    <td>swiss_eyelet_lin_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_lin_extrude_profile_fn</td>
+                    <td>swiss_eyelet_lin_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_lin_extrude_scale</td>
+                    <td>swiss_eyelet_lin_extrude_scale</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_scale</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_scale</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_lin_extrude_slices</td>
+                    <td>swiss_eyelet_lin_extrude_slices</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_slices</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_slices</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_lin_extrude_twist</td>
+                    <td>swiss_eyelet_lin_extrude_twist</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_twist</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_twist</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_lin_extrude_use_polyhedrons</td>
+                    <td>swiss_eyelet_lin_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_offset</td>
+                    <td>swiss_eyelet_offset</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>offset</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>offset</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>offset</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_r</td>
+                    <td>swiss_eyelet_r</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_rot_extrude_convexity</td>
+                    <td>swiss_eyelet_rot_extrude_convexity</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_convexity</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_convexity</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_rot_extrude_path_fn</td>
+                    <td>swiss_eyelet_rot_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_rot_extrude_profile</td>
+                    <td>swiss_eyelet_rot_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_rot_extrude_profile_fn</td>
+                    <td>swiss_eyelet_rot_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_rot_extrude_use_polyhedrons</td>
+                    <td>swiss_eyelet_rot_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_square_left</td>
+                    <td>swiss_eyelet_square_left</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_square_right</td>
+                    <td>swiss_eyelet_square_right</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_sweep_angle</td>
+                    <td>swiss_eyelet_sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_t</td>
+                    <td>swiss_eyelet_t</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>swiss_eyelet_w</td>
+                    <td>swiss_eyelet_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.SwissEyeletBase'>'>SwissEyeletBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>t</td>
+                    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.bracket.coin_holder.CoinHolderProfile'>'>CoinHolderProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

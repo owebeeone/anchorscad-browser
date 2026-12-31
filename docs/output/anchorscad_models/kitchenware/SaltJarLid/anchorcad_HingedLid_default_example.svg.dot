@@ -1,0 +1,458 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nHingedLid&quot;; console.log(s); alert(s);" tooltip=HingedLid]
+	lid_3 [label=lid href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;\)\nSplitLid&quot;; console.log(s); alert(s);" tooltip=SplitLid]
+	lid_4 [label=lid href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;\)\nLidWithScrewHoles&quot;; console.log(s); alert(s);" tooltip=LidWithScrewHoles]
+	lid_5 [label=lid href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;\)\nLidExtrusion&quot;; console.log(s); alert(s);" tooltip=LidExtrusion]
+	lid_6 [label=lid href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sh1_7 [label=sh1 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;sh1&#x27;\)\nFlatSunkScrew&quot;; console.log(s); alert(s);" tooltip=FlatSunkScrew]
+	screw_cage_8 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;sh1&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_9 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;sh1&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_10 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;sh1&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_11 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;sh1&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_12 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;sh1&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	sh2_13 [label=sh2 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;sh2&#x27;\)\nFlatSunkScrew&quot;; console.log(s); alert(s);" tooltip=FlatSunkScrew]
+	screw_cage_14 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;sh2&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_15 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;sh2&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_16 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;sh2&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_17 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;sh2&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_18 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;sh2&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	wedge_lhs_19 [label=wedge_lhs href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;wedge_lhs&#x27;\)\nTriangularPrism&quot;; console.log(s); alert(s);" tooltip=TriangularPrism]
+	cage_20 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;wedge_lhs&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	prism_21 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;wedge_lhs&#x27;,\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	wedge_rhs_22 [label=wedge_rhs href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;wedge_rhs&#x27;\)\nTriangularPrism&quot;; console.log(s); alert(s);" tooltip=TriangularPrism]
+	cage_23 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;wedge_rhs&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	prism_24 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;lid&#x27;,\ &#x27;wedge_rhs&#x27;,\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	cut_box_25 [label=cut_box href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lid&#x27;,\ &#x27;cut_box&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hinge_26 [label=hinge href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;\)\nHinge&quot;; console.log(s); alert(s);" tooltip=Hinge]
+	bar_27 [label=bar href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;\)\nHingeBar&quot;; console.log(s); alert(s);" tooltip=HingeBar]
+	bar_28 [label=bar href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ &#x27;bar&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hole_29 [label="\('hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 0\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_30 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 0\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_31 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 0\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_32 [label="\('hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 1\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_33 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 1\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_34 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 1\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_35 [label="\('hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 2\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_36 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 2\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_37 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 2\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_38 [label="\('hole',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 3\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_39 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 3\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_40 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 3\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_41 [label="\('hole',\ 4\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 4\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_42 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 4\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_43 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 4\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_44 [label="\('hole',\ 5\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 5\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_45 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 5\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_46 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 5\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_47 [label="\('hole',\ 6\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 6\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_48 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 6\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_49 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 6\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_50 [label="\('hole',\ 7\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 7\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_51 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 7\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_52 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 7\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_53 [label="\('hole',\ 8\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 8\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_54 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 8\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_55 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 8\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_56 [label="\('hole',\ 9\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 9\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_57 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 9\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_58 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 9\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_59 [label="\('hole',\ 10\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 10\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_60 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 10\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_61 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 10\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_62 [label="\('hole',\ 11\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 11\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_63 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 11\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_64 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 11\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_65 [label="\('hole',\ 12\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 12\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_66 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 12\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_67 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 12\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_68 [label="\('hole',\ 13\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 13\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_69 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 13\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_70 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;bar&#x27;,\ \(&#x27;hole&#x27;,\ 13\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	sleeve_evens_71 [label=sleeve_evens href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;\)\nHingeBarSleeveHoles&quot;; console.log(s); alert(s);" tooltip=HingeBarSleeveHoles]
+	cage_72 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;\)\nHingeBar&quot;; console.log(s); alert(s);" tooltip=HingeBar]
+	bar_73 [label=bar href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ &#x27;bar&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hole_74 [label="\('hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 0\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_75 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 0\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_76 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 0\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_77 [label="\('hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 1\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_78 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 1\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_79 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 1\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_80 [label="\('hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 2\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_81 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 2\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_82 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 2\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_83 [label="\('hole',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 3\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_84 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 3\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_85 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 3\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_86 [label="\('hole',\ 4\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 4\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_87 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 4\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_88 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 4\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_89 [label="\('hole',\ 5\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 5\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_90 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 5\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_91 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 5\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_92 [label="\('hole',\ 6\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 6\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_93 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 6\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_94 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 6\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_95 [label="\('hole',\ 7\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 7\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_96 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 7\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_97 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 7\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_98 [label="\('hole',\ 8\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 8\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_99 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 8\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_100 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 8\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_101 [label="\('hole',\ 9\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 9\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_102 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 9\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_103 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 9\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_104 [label="\('hole',\ 10\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 10\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_105 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 10\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_106 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 10\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_107 [label="\('hole',\ 11\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 11\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_108 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 11\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_109 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 11\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_110 [label="\('hole',\ 12\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 12\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_111 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 12\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_112 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 12\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_113 [label="\('hole',\ 13\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 13\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_114 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 13\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_115 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 13\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	sleeve_116 [label="\('sleeve',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 0\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_117 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 0\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_118 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 0\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_119 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 0\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sleeve_120 [label="\('sleeve',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 2\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_121 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 2\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_122 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 2\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_123 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 2\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sleeve_124 [label="\('sleeve',\ 4\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 4\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_125 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 4\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_126 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 4\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_127 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 4\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sleeve_128 [label="\('sleeve',\ 6\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 6\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_129 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 6\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_130 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 6\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_131 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 6\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sleeve_132 [label="\('sleeve',\ 8\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 8\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_133 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 8\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_134 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 8\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_135 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 8\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sleeve_136 [label="\('sleeve',\ 10\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 10\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_137 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 10\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_138 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 10\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_139 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 10\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sleeve_140 [label="\('sleeve',\ 12\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 12\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_141 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 12\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_142 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 12\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_143 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 12\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sleeve_144 [label="\('sleeve',\ 14\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 14\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_145 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 14\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_146 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 14\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_147 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ \(&#x27;sleeve&#x27;,\ 14\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sleeve_base_148 [label=sleeve_base href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;sleeve_base&#x27;\)\nSleeve&quot;; console.log(s); alert(s);" tooltip=Sleeve]
+	outer_149 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;sleeve_base&#x27;,\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_150 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;sleeve_base&#x27;,\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_151 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;sleeve_base&#x27;,\ &#x27;sleeve&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	sleeve_top_152 [label=sleeve_top href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;sleeve_top&#x27;\)\nSleeve&quot;; console.log(s); alert(s);" tooltip=Sleeve]
+	outer_153 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;sleeve_top&#x27;,\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_154 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;sleeve_top&#x27;,\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_155 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_evens&#x27;,\ &#x27;sleeve_top&#x27;,\ &#x27;sleeve&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	sleeve_odds_156 [label=sleeve_odds href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;\)\nHingeBarSleeveHoles&quot;; console.log(s); alert(s);" tooltip=HingeBarSleeveHoles]
+	cage_157 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;\)\nHingeBar&quot;; console.log(s); alert(s);" tooltip=HingeBar]
+	bar_158 [label=bar href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ &#x27;bar&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hole_159 [label="\('hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 0\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_160 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 0\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_161 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 0\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_162 [label="\('hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 1\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_163 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 1\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_164 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 1\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_165 [label="\('hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 2\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_166 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 2\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_167 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 2\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_168 [label="\('hole',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 3\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_169 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 3\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_170 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 3\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_171 [label="\('hole',\ 4\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 4\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_172 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 4\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_173 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 4\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_174 [label="\('hole',\ 5\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 5\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_175 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 5\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_176 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 5\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_177 [label="\('hole',\ 6\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 6\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_178 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 6\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_179 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 6\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_180 [label="\('hole',\ 7\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 7\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_181 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 7\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_182 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 7\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_183 [label="\('hole',\ 8\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 8\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_184 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 8\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_185 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 8\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_186 [label="\('hole',\ 9\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 9\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_187 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 9\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_188 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 9\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_189 [label="\('hole',\ 10\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 10\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_190 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 10\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_191 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 10\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_192 [label="\('hole',\ 11\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 11\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_193 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 11\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_194 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 11\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_195 [label="\('hole',\ 12\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 12\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_196 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 12\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_197 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 12\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	hole_198 [label="\('hole',\ 13\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 13\)\)\nHingeHole&quot;; console.log(s); alert(s);" tooltip=HingeHole]
+	cage_199 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 13\),\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	hinge_hole_200 [label=hinge_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ &#x27;cage&#x27;,\ \(&#x27;hole&#x27;,\ 13\),\ &#x27;hinge_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	sleeve_201 [label="\('sleeve',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 1\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_202 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 1\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_203 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 1\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_204 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 1\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sleeve_205 [label="\('sleeve',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 3\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_206 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 3\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_207 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 3\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_208 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 3\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sleeve_209 [label="\('sleeve',\ 5\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 5\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_210 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 5\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_211 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 5\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_212 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 5\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sleeve_213 [label="\('sleeve',\ 7\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 7\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_214 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 7\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_215 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 7\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_216 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 7\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sleeve_217 [label="\('sleeve',\ 9\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 9\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_218 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 9\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_219 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 9\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_220 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 9\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sleeve_221 [label="\('sleeve',\ 11\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 11\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_222 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 11\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_223 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 11\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_224 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 11\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	sleeve_225 [label="\('sleeve',\ 13\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 13\)\)\nSleeveAndKeyway&quot;; console.log(s); alert(s);" tooltip=SleeveAndKeyway]
+	outer_226 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 13\),\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_227 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 13\),\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	sleeve_228 [label=sleeve href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hinge&#x27;,\ &#x27;sleeve_odds&#x27;,\ \(&#x27;sleeve&#x27;,\ 13\),\ &#x27;sleeve&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_1 -> default_2
+	default_2 -> lid_3
+	lid_3 -> lid_4
+	lid_4 -> lid_5
+	lid_5 -> lid_6
+	lid_4 -> sh1_7
+	sh1_7 -> screw_cage_8
+	sh1_7 -> tap_shaft_9
+	sh1_7 -> thru_shaft_10
+	sh1_7 -> access_hole_11
+	sh1_7 -> screw_hole_12
+	lid_4 -> sh2_13
+	sh2_13 -> screw_cage_14
+	sh2_13 -> tap_shaft_15
+	sh2_13 -> thru_shaft_16
+	sh2_13 -> access_hole_17
+	sh2_13 -> screw_hole_18
+	lid_4 -> wedge_lhs_19
+	wedge_lhs_19 -> cage_20
+	wedge_lhs_19 -> prism_21
+	lid_4 -> wedge_rhs_22
+	wedge_rhs_22 -> cage_23
+	wedge_rhs_22 -> prism_24
+	lid_3 -> cut_box_25
+	default_2 -> hinge_26
+	hinge_26 -> bar_27
+	bar_27 -> bar_28
+	bar_27 -> hole_29
+	hole_29 -> cage_30
+	hole_29 -> hinge_hole_31
+	bar_27 -> hole_32
+	hole_32 -> cage_33
+	hole_32 -> hinge_hole_34
+	bar_27 -> hole_35
+	hole_35 -> cage_36
+	hole_35 -> hinge_hole_37
+	bar_27 -> hole_38
+	hole_38 -> cage_39
+	hole_38 -> hinge_hole_40
+	bar_27 -> hole_41
+	hole_41 -> cage_42
+	hole_41 -> hinge_hole_43
+	bar_27 -> hole_44
+	hole_44 -> cage_45
+	hole_44 -> hinge_hole_46
+	bar_27 -> hole_47
+	hole_47 -> cage_48
+	hole_47 -> hinge_hole_49
+	bar_27 -> hole_50
+	hole_50 -> cage_51
+	hole_50 -> hinge_hole_52
+	bar_27 -> hole_53
+	hole_53 -> cage_54
+	hole_53 -> hinge_hole_55
+	bar_27 -> hole_56
+	hole_56 -> cage_57
+	hole_56 -> hinge_hole_58
+	bar_27 -> hole_59
+	hole_59 -> cage_60
+	hole_59 -> hinge_hole_61
+	bar_27 -> hole_62
+	hole_62 -> cage_63
+	hole_62 -> hinge_hole_64
+	bar_27 -> hole_65
+	hole_65 -> cage_66
+	hole_65 -> hinge_hole_67
+	bar_27 -> hole_68
+	hole_68 -> cage_69
+	hole_68 -> hinge_hole_70
+	hinge_26 -> sleeve_evens_71
+	sleeve_evens_71 -> cage_72
+	cage_72 -> bar_73
+	cage_72 -> hole_74
+	hole_74 -> cage_75
+	hole_74 -> hinge_hole_76
+	cage_72 -> hole_77
+	hole_77 -> cage_78
+	hole_77 -> hinge_hole_79
+	cage_72 -> hole_80
+	hole_80 -> cage_81
+	hole_80 -> hinge_hole_82
+	cage_72 -> hole_83
+	hole_83 -> cage_84
+	hole_83 -> hinge_hole_85
+	cage_72 -> hole_86
+	hole_86 -> cage_87
+	hole_86 -> hinge_hole_88
+	cage_72 -> hole_89
+	hole_89 -> cage_90
+	hole_89 -> hinge_hole_91
+	cage_72 -> hole_92
+	hole_92 -> cage_93
+	hole_92 -> hinge_hole_94
+	cage_72 -> hole_95
+	hole_95 -> cage_96
+	hole_95 -> hinge_hole_97
+	cage_72 -> hole_98
+	hole_98 -> cage_99
+	hole_98 -> hinge_hole_100
+	cage_72 -> hole_101
+	hole_101 -> cage_102
+	hole_101 -> hinge_hole_103
+	cage_72 -> hole_104
+	hole_104 -> cage_105
+	hole_104 -> hinge_hole_106
+	cage_72 -> hole_107
+	hole_107 -> cage_108
+	hole_107 -> hinge_hole_109
+	cage_72 -> hole_110
+	hole_110 -> cage_111
+	hole_110 -> hinge_hole_112
+	cage_72 -> hole_113
+	hole_113 -> cage_114
+	hole_113 -> hinge_hole_115
+	sleeve_evens_71 -> sleeve_116
+	sleeve_116 -> outer_117
+	sleeve_116 -> inner_118
+	sleeve_116 -> sleeve_119
+	sleeve_evens_71 -> sleeve_120
+	sleeve_120 -> outer_121
+	sleeve_120 -> inner_122
+	sleeve_120 -> sleeve_123
+	sleeve_evens_71 -> sleeve_124
+	sleeve_124 -> outer_125
+	sleeve_124 -> inner_126
+	sleeve_124 -> sleeve_127
+	sleeve_evens_71 -> sleeve_128
+	sleeve_128 -> outer_129
+	sleeve_128 -> inner_130
+	sleeve_128 -> sleeve_131
+	sleeve_evens_71 -> sleeve_132
+	sleeve_132 -> outer_133
+	sleeve_132 -> inner_134
+	sleeve_132 -> sleeve_135
+	sleeve_evens_71 -> sleeve_136
+	sleeve_136 -> outer_137
+	sleeve_136 -> inner_138
+	sleeve_136 -> sleeve_139
+	sleeve_evens_71 -> sleeve_140
+	sleeve_140 -> outer_141
+	sleeve_140 -> inner_142
+	sleeve_140 -> sleeve_143
+	sleeve_evens_71 -> sleeve_144
+	sleeve_144 -> outer_145
+	sleeve_144 -> inner_146
+	sleeve_144 -> sleeve_147
+	sleeve_evens_71 -> sleeve_base_148
+	sleeve_base_148 -> outer_149
+	sleeve_base_148 -> inner_150
+	sleeve_base_148 -> sleeve_151
+	sleeve_evens_71 -> sleeve_top_152
+	sleeve_top_152 -> outer_153
+	sleeve_top_152 -> inner_154
+	sleeve_top_152 -> sleeve_155
+	hinge_26 -> sleeve_odds_156
+	sleeve_odds_156 -> cage_157
+	cage_157 -> bar_158
+	cage_157 -> hole_159
+	hole_159 -> cage_160
+	hole_159 -> hinge_hole_161
+	cage_157 -> hole_162
+	hole_162 -> cage_163
+	hole_162 -> hinge_hole_164
+	cage_157 -> hole_165
+	hole_165 -> cage_166
+	hole_165 -> hinge_hole_167
+	cage_157 -> hole_168
+	hole_168 -> cage_169
+	hole_168 -> hinge_hole_170
+	cage_157 -> hole_171
+	hole_171 -> cage_172
+	hole_171 -> hinge_hole_173
+	cage_157 -> hole_174
+	hole_174 -> cage_175
+	hole_174 -> hinge_hole_176
+	cage_157 -> hole_177
+	hole_177 -> cage_178
+	hole_177 -> hinge_hole_179
+	cage_157 -> hole_180
+	hole_180 -> cage_181
+	hole_180 -> hinge_hole_182
+	cage_157 -> hole_183
+	hole_183 -> cage_184
+	hole_183 -> hinge_hole_185
+	cage_157 -> hole_186
+	hole_186 -> cage_187
+	hole_186 -> hinge_hole_188
+	cage_157 -> hole_189
+	hole_189 -> cage_190
+	hole_189 -> hinge_hole_191
+	cage_157 -> hole_192
+	hole_192 -> cage_193
+	hole_192 -> hinge_hole_194
+	cage_157 -> hole_195
+	hole_195 -> cage_196
+	hole_195 -> hinge_hole_197
+	cage_157 -> hole_198
+	hole_198 -> cage_199
+	hole_198 -> hinge_hole_200
+	sleeve_odds_156 -> sleeve_201
+	sleeve_201 -> outer_202
+	sleeve_201 -> inner_203
+	sleeve_201 -> sleeve_204
+	sleeve_odds_156 -> sleeve_205
+	sleeve_205 -> outer_206
+	sleeve_205 -> inner_207
+	sleeve_205 -> sleeve_208
+	sleeve_odds_156 -> sleeve_209
+	sleeve_209 -> outer_210
+	sleeve_209 -> inner_211
+	sleeve_209 -> sleeve_212
+	sleeve_odds_156 -> sleeve_213
+	sleeve_213 -> outer_214
+	sleeve_213 -> inner_215
+	sleeve_213 -> sleeve_216
+	sleeve_odds_156 -> sleeve_217
+	sleeve_217 -> outer_218
+	sleeve_217 -> inner_219
+	sleeve_217 -> sleeve_220
+	sleeve_odds_156 -> sleeve_221
+	sleeve_221 -> outer_222
+	sleeve_221 -> inner_223
+	sleeve_221 -> sleeve_224
+	sleeve_odds_156 -> sleeve_225
+	sleeve_225 -> outer_226
+	sleeve_225 -> inner_227
+	sleeve_225 -> sleeve_228
+}

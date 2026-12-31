@@ -1,0 +1,20 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nZipperTag&quot;; console.log(s); alert(s);" tooltip=ZipperTag]
+	tag_3 [label=tag href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tag&#x27;\)\nParallelogramRounded&quot;; console.log(s); alert(s);" tooltip=ParallelogramRounded]
+	prism_4 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tag&#x27;,\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	lower_tag_5 [label=lower_tag href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lower_tag&#x27;\)\nParallelogramRounded&quot;; console.log(s); alert(s);" tooltip=ParallelogramRounded]
+	prism_6 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lower_tag&#x27;,\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	upper_tag_7 [label=upper_tag href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;upper_tag&#x27;\)\nParallelogramRounded&quot;; console.log(s); alert(s);" tooltip=ParallelogramRounded]
+	prism_8 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;upper_tag&#x27;,\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	hole_9 [label=hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_1 -> default_2
+	default_2 -> tag_3
+	tag_3 -> prism_4
+	default_2 -> lower_tag_5
+	lower_tag_5 -> prism_6
+	default_2 -> upper_tag_7
+	upper_tag_7 -> prism_8
+	default_2 -> hole_9
+}

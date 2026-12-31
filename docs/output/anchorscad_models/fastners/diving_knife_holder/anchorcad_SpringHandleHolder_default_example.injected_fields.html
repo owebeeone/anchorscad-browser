@@ -21,7 +21,7 @@
         </head>
         <body>
             <h1>Datatree Injected Fields for SpringHandleHolder</h1>
-            <p>The whole knife holder assembly.<br/>This is intended to be printed in an elastic material like a flexible TPU/TPE <br/><br/>Args:<br/>    scaffold_r: Radius of the stadium<br/>    scaffold_inner_r: Offset of the stadium path<br/>    scaffold_w: Width of the stadium<br/>    scaffold_t: Top width of the stadium<br/>    scaffold_offset: Offset of the stadium path<br/>    scaffold_square_left: Square the left side of the stadium<br/>    scaffold_square_right: Square the right side of the stadium<br/>    scaffold_h: The height of the extrusion.<br/>    scaffold_lin_extrude_twist: The twist of the extrusion in degrees.<br/>    scaffold_lin_extrude_slices: The number of slices to use for the extrusion if twist is applied.<br/>    scaffold_lin_extrude_scale: The scale of the extrusion in X and Y.<br/>    fn: None<br/>    scaffold_lin_extrude_path_fn: The number of facets to use for the extrusion.<br/>    scaffold_lin_extrude_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    scaffold_rot_extrude_convexity: Openscad convexity parameter.<br/>    scaffold_rot_extrude_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    mount_inner_h: The height of the extrusion.<br/>    mount_inner_twist: The twist of the extrusion in degrees.<br/>    mount_inner_slices: The number of slices to use for the extrusion if twist is applied.<br/>    mount_inner_scale: The scale of the extrusion in X and Y.<br/>    mount_inner_path_fn: The number of facets to use for the extrusion.<br/>    mount_inner_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    mount_top_scale: Scale factor (x, y) to create a wedge to hold the base.<br/>    mount_recess_h: The height of the extrusion.<br/>    mount_recess_twist: The twist of the extrusion in degrees.<br/>    mount_recess_slices: The number of slices to use for the extrusion if twist is applied.<br/>    mount_recess_scale: The scale of the extrusion in X and Y.<br/>    mount_recess_path_fn: The number of facets to use for the extrusion.<br/>    mount_recess_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>Other args:<br/>    d, base_w, depth, depth_outer, riser_l, scaffold_bend_degrees, num_springs, knife_handle_r, tab_angle, tab_bevel_r, tab_l, tab_w, scaffold_hide_cage, scaffold_sweep_angle, scaffold_rot_extrude_path_fn, fa, fs, mount_inner_base_w, mount_inner_centre_w, mount_inner_base_h, mount_recess_base_w, mount_recess_centre_w, mount_recess_base_h</p>
+            <p>The whole knife holder assembly.<br/>    This is intended to be printed in an elastic material like a flexible TPU/TPE <br/>    <br/>Args:<br/>    scaffold_r: Radius of the stadium<br/>    scaffold_inner_r: Offset of the stadium path<br/>    scaffold_w: Width of the stadium<br/>    scaffold_t: Top width of the stadium<br/>    scaffold_offset: Offset of the stadium path<br/>    scaffold_square_left: Square the left side of the stadium<br/>    scaffold_square_right: Square the right side of the stadium<br/>    scaffold_h: The height of the extrusion.<br/>    scaffold_lin_extrude_twist: The twist of the extrusion in degrees.<br/>    scaffold_lin_extrude_slices: The number of slices to use for the extrusion if twist is applied.<br/>    scaffold_lin_extrude_scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    scaffold_lin_extrude_path_fn: The number of facets to use for the extrusion.<br/>    scaffold_lin_extrude_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    scaffold_lin_extrude_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    scaffold_lin_extrude_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    scaffold_lin_extrude_profile: Open path of (signed offset, height).<br/>    scaffold_lin_extrude_profile_fn: Sampling resolution for the profile.<br/>    scaffold_rot_extrude_convexity: Openscad convexity parameter.<br/>    scaffold_rot_extrude_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    scaffold_rot_extrude_profile: Open path of (signed offset, angle in degrees).<br/>    scaffold_rot_extrude_profile_fn: Sampling resolution for the profile.<br/>    mount_inner_h: The height of the extrusion.<br/>    mount_inner_twist: The twist of the extrusion in degrees.<br/>    mount_inner_slices: The number of slices to use for the extrusion if twist is applied.<br/>    mount_inner_scale: The scale of the extrusion in X and Y.<br/>    mount_inner_path_fn: The number of facets to use for the extrusion.<br/>    mount_inner_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    mount_inner_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    mount_inner_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    mount_inner_profile: Open path of (signed offset, height).<br/>    mount_inner_profile_fn: Sampling resolution for the profile.<br/>    mount_top_scale: Scale factor (x, y) to create a wedge to hold the base.<br/>    mount_recess_h: The height of the extrusion.<br/>    mount_recess_twist: The twist of the extrusion in degrees.<br/>    mount_recess_slices: The number of slices to use for the extrusion if twist is applied.<br/>    mount_recess_scale: The scale of the extrusion in X and Y.<br/>    mount_recess_path_fn: The number of facets to use for the extrusion.<br/>    mount_recess_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    mount_recess_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    mount_recess_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    mount_recess_profile: Open path of (signed offset, height).<br/>    mount_recess_profile_fn: Sampling resolution for the profile.<br/>Other args:<br/>    d, base_w, depth, depth_outer, riser_l, scaffold_bend_degrees, num_springs, knife_handle_r, tab_angle, tab_bevel_r, tab_l, tab_w, scaffold_hide_cage, scaffold_sweep_angle, scaffold_rot_extrude_path_fn, fa, fs, mount_inner_base_w, mount_inner_centre_w, mount_inner_base_h, mount_recess_base_w, mount_recess_centre_w, mount_recess_base_h</p>
             <table>
                 <thead>
                     <tr>
@@ -269,6 +269,40 @@
                     </tr>
                     
                 <tr>
+                    <td>mount_inner_cut_planes</td>
+                    <td>inner_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.ScabbardMountHole'>'>ScabbardMountHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>mount_inner_cut_planes_debug</td>
+                    <td>inner_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.ScabbardMountHole'>'>ScabbardMountHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
                     <td>mount_inner_h</td>
                     <td>inner_h</td>
                     <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.ScabbardMountHole'>'>ScabbardMountHole</a></td>
@@ -296,6 +330,40 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>mount_inner_profile</td>
+                    <td>inner_profile</td>
+                    <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.ScabbardMountHole'>'>ScabbardMountHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>mount_inner_profile_fn</td>
+                    <td>inner_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.ScabbardMountHole'>'>ScabbardMountHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
                 </tr>
                 </table>
@@ -422,6 +490,40 @@
                     </tr>
                     
                 <tr>
+                    <td>mount_recess_cut_planes</td>
+                    <td>recess_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.ScabbardMountHole'>'>ScabbardMountHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>mount_recess_cut_planes_debug</td>
+                    <td>recess_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.ScabbardMountHole'>'>ScabbardMountHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
                     <td>mount_recess_h</td>
                     <td>recess_h</td>
                     <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.ScabbardMountHole'>'>ScabbardMountHole</a></td>
@@ -449,6 +551,40 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>mount_recess_profile</td>
+                    <td>recess_profile</td>
+                    <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.ScabbardMountHole'>'>ScabbardMountHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>mount_recess_profile_fn</td>
+                    <td>recess_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.ScabbardMountHole'>'>ScabbardMountHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
                 </tr>
                 </table>
@@ -613,7 +749,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>hide_cage</td>
-                    <td><a href='<function cageof at 0x0000017FD2D87920>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10d82ede0>'>cageof</a></td>
                 </tr>
                 </table>
                         </td>
@@ -665,6 +801,84 @@
                     </tr>
                     
                 <tr>
+                    <td>scaffold_lin_extrude_cut_planes</td>
+                    <td>scaffold_lin_extrude_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.SpringBase'>'>SpringBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_lin_extrude_cut_planes_debug</td>
+                    <td>scaffold_lin_extrude_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.SpringBase'>'>SpringBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
                     <td>scaffold_lin_extrude_path_fn</td>
                     <td>scaffold_lin_extrude_path_fn</td>
                     <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.SpringBase'>'>SpringBase</a></td>
@@ -691,6 +905,84 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_lin_extrude_profile</td>
+                    <td>scaffold_lin_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.SpringBase'>'>SpringBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_lin_extrude_profile_fn</td>
+                    <td>scaffold_lin_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.SpringBase'>'>SpringBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
                 </tr>
                 </table>
@@ -1019,6 +1311,84 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_rot_extrude_profile</td>
+                    <td>scaffold_rot_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.SpringBase'>'>SpringBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scaffold_rot_extrude_profile_fn</td>
+                    <td>scaffold_rot_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.fastners.diving_knife_holder.SpringBase'>'>SpringBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
                 </tr>
                 </table>

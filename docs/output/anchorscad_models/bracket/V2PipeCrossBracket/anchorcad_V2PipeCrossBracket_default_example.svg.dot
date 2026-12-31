@@ -1,0 +1,124 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nV2PipeCrossBracket&quot;; console.log(s); alert(s);" tooltip=V2PipeCrossBracket]
+	scaled_3 [label=scaled href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	bracket_4 [label=bracket href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;bracket&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	side1_5 [label=side1 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;side1&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	side2_6 [label=side2 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;side2&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	pad_7 [label=pad href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;pad&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	pipe1_8 [label=pipe1 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;pipe1&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	pipe2_9 [label=pipe2 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;pipe2&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tie_hole_10 [label="\('tie_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ \(&#x27;tie_hole&#x27;,\ 0\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	tie_hole_11 [label="\('tie_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ \(&#x27;tie_hole&#x27;,\ 1\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	tie_hole_12 [label="\('tie_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ \(&#x27;tie_hole&#x27;,\ 2\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	tie_hole_13 [label="\('tie_hole',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ \(&#x27;tie_hole&#x27;,\ 3\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	face_cutter_14 [label=face_cutter href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;face_cutter&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	cutter_cage_15 [label=cutter_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;face_cutter&#x27;,\ &#x27;cutter_cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	cutter_16 [label=cutter href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;face_cutter&#x27;,\ &#x27;cutter&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	cutter_bigger_17 [label=cutter_bigger href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;face_cutter&#x27;,\ &#x27;cutter_bigger&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	screw1_18 [label=screw1 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw1&#x27;\)\nFlatSunkScrew&quot;; console.log(s); alert(s);" tooltip=FlatSunkScrew]
+	screw_cage_19 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw1&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_20 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw1&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_21 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw1&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_22 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw1&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_23 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw1&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	screw2_24 [label=screw2 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw2&#x27;\)\nFlatSunkScrew&quot;; console.log(s); alert(s);" tooltip=FlatSunkScrew]
+	screw_cage_25 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw2&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_26 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw2&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_27 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw2&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_28 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw2&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_29 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;scaled&#x27;,\ &#x27;screw2&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	30 [label="'pipe1',\ 'surface',\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False" href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_31 [label=coords href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_32 [label=origin href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_33 [label=x_arrow href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_34 [label=stem href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_35 [label=head href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_36 [label=y_arrow href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_37 [label=stem href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_38 [label=head href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_39 [label=z_arrow href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_40 [label=stem href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_41 [label=head href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_42 [label=x href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_43 [label=y href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_44 [label=z href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_45 [label=label href="javascript:s=&quot;\(&quot;&#x27;pipe1&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	46 [label="'pipe2',\ 'surface',\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False" href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_47 [label=coords href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_48 [label=origin href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_49 [label=x_arrow href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_50 [label=stem href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_51 [label=head href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_52 [label=y_arrow href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_53 [label=stem href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_54 [label=head href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_55 [label=z_arrow href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_56 [label=stem href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_57 [label=head href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_58 [label=x href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_59 [label=y href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_60 [label=z href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_61 [label=label href="javascript:s=&quot;\(&quot;&#x27;pipe2&#x27;,\ &#x27;surface&#x27;,\ 15,\ rh=0\.5,\ radius_delta=1\.5,\ tangent=False&quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_1 -> default_2
+	default_2 -> scaled_3
+	scaled_3 -> bracket_4
+	scaled_3 -> side1_5
+	scaled_3 -> side2_6
+	scaled_3 -> pad_7
+	scaled_3 -> pipe1_8
+	scaled_3 -> pipe2_9
+	scaled_3 -> tie_hole_10
+	scaled_3 -> tie_hole_11
+	scaled_3 -> tie_hole_12
+	scaled_3 -> tie_hole_13
+	scaled_3 -> face_cutter_14
+	face_cutter_14 -> cutter_cage_15
+	face_cutter_14 -> cutter_16
+	face_cutter_14 -> cutter_bigger_17
+	scaled_3 -> screw1_18
+	screw1_18 -> screw_cage_19
+	screw1_18 -> tap_shaft_20
+	screw1_18 -> thru_shaft_21
+	screw1_18 -> access_hole_22
+	screw1_18 -> screw_hole_23
+	scaled_3 -> screw2_24
+	screw2_24 -> screw_cage_25
+	screw2_24 -> tap_shaft_26
+	screw2_24 -> thru_shaft_27
+	screw2_24 -> access_hole_28
+	screw2_24 -> screw_hole_29
+	root_1 -> 30
+	30 -> coords_31
+	coords_31 -> origin_32
+	coords_31 -> x_arrow_33
+	x_arrow_33 -> stem_34
+	x_arrow_33 -> head_35
+	coords_31 -> y_arrow_36
+	y_arrow_36 -> stem_37
+	y_arrow_36 -> head_38
+	coords_31 -> z_arrow_39
+	z_arrow_39 -> stem_40
+	z_arrow_39 -> head_41
+	30 -> x_42
+	30 -> y_43
+	30 -> z_44
+	30 -> label_45
+	root_1 -> 46
+	46 -> coords_47
+	coords_47 -> origin_48
+	coords_47 -> x_arrow_49
+	x_arrow_49 -> stem_50
+	x_arrow_49 -> head_51
+	coords_47 -> y_arrow_52
+	y_arrow_52 -> stem_53
+	y_arrow_52 -> head_54
+	coords_47 -> z_arrow_55
+	z_arrow_55 -> stem_56
+	z_arrow_55 -> head_57
+	46 -> x_58
+	46 -> y_59
+	46 -> z_60
+	46 -> label_61
+}

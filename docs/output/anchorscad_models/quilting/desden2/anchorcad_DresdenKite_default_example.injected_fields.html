@@ -1,0 +1,219 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for DresdenKite</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for DresdenKite</h1>
+            <p>DresdenKite(n_points: int = 16, small_r: float = 120, small_r2: float = 150, large_r2: float = 290, large_r: float = 340, margin: float = 6.35, outer_h: float = 3, outer_twist: float = 0.0, outer_slices: int = 4, outer_scale: float = (1.0, 1.0), fn: int = None, outer_path_fn: int = None, outer_use_polyhedrons: bool = None, outer_cut_planes: tuple = (), outer_cut_planes_debug: bool = False, outer_profile: anchorscad.extrude.Path = None, outer_profile_fn: int = None, wall_size: float = 15, inner_twist: float = 0.0, inner_slices: int = 4, inner_scale: float = (1.0, 1.0), inner_path_fn: int = None, inner_use_polyhedrons: bool = None, inner_cut_planes: tuple = (), inner_cut_planes_debug: bool = False, inner_profile: anchorscad.extrude.Path = None, inner_profile_fn: int = None, epsilon: float = 0.1)<br/>Args:<br/>    n_points: Number of points<br/>    small_r: Radius of the small circle<br/>    small_r2: Radius of the inner small circle<br/>    large_r2: Radius of the inner large circle<br/>    large_r: Radius of the large circle<br/>    margin: Margin<br/>    outer_h: Thickness<br/>    outer_twist: The twist of the extrusion in degrees.<br/>    outer_slices: The number of slices to use for the extrusion if twist is applied.<br/>    outer_scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    outer_path_fn: The number of facets to use for the extrusion.<br/>    outer_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    outer_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    outer_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    outer_profile: Open path of (signed offset, height).<br/>    outer_profile_fn: Sampling resolution for the profile.<br/>    wall_size: Wall size<br/>    inner_twist: The twist of the extrusion in degrees.<br/>    inner_slices: The number of slices to use for the extrusion if twist is applied.<br/>    inner_scale: The scale of the extrusion in X and Y.<br/>    inner_path_fn: The number of facets to use for the extrusion.<br/>    inner_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    inner_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    inner_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    inner_profile: Open path of (signed offset, height).<br/>    inner_profile_fn: Sampling resolution for the profile.<br/>    epsilon: Epsilon</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>inner_cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>inner_cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>inner_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>inner_path</td>
+                    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>inner_path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>inner_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>inner_profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>inner_scale</td>
+                    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>inner_slices</td>
+                    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>inner_twist</td>
+                    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>inner_use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>large_r</td>
+                    <td>large_r</td>
+                    <td><a href='<class 'anchorscad_models.quilting.desden2.DresdenKitePathBuilder'>'>DresdenKitePathBuilder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>large_r2</td>
+                    <td>large_r2</td>
+                    <td><a href='<class 'anchorscad_models.quilting.desden2.DresdenKitePathBuilder'>'>DresdenKitePathBuilder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>margin</td>
+                    <td>margin</td>
+                    <td><a href='<class 'anchorscad_models.quilting.desden2.DresdenKitePathBuilder'>'>DresdenKitePathBuilder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>n_points</td>
+                    <td>n_points</td>
+                    <td><a href='<class 'anchorscad_models.quilting.desden2.DresdenKitePathBuilder'>'>DresdenKitePathBuilder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outer_cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outer_cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outer_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outer_path</td>
+                    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outer_path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outer_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outer_profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outer_scale</td>
+                    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outer_slices</td>
+                    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outer_twist</td>
+                    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outer_use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>small_r</td>
+                    <td>small_r</td>
+                    <td><a href='<class 'anchorscad_models.quilting.desden2.DresdenKitePathBuilder'>'>DresdenKitePathBuilder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>small_r2</td>
+                    <td>small_r2</td>
+                    <td><a href='<class 'anchorscad_models.quilting.desden2.DresdenKitePathBuilder'>'>DresdenKitePathBuilder</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

@@ -1,0 +1,302 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for FibreOpticLampMockLedAssembly</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for FibreOpticLampMockLedAssembly</h1>
+            <p>    A mock LED assembly for the circuit board.<br/>    <br/>Args:<br/>    led_r: Radius of the LED<br/>    led_r_base: Radius of the base lip<br/>    led_h: overall height of the LED<br/>    led_h_base: base lip height<br/>    led_angle: The sweep angle to extrude.<br/>    led_convexity: Openscad convexity parameter.<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    led_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    led_profile: Open path of (signed offset, angle in degrees).<br/>    led_profile_fn: Sampling resolution for the profile.<br/>    led_epsilon: A delta to avoid Z-fighting<br/>    board_size: Size of the PCB board<br/>    pcb_hole_r: Radius of the PCB hole<br/>    epsilon: Small offset to avoid z-fighting<br/>Other args:<br/>    led_path_fn, fn</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>board_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Box'>'>Box</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedBody'>'>CylindricalLedBody</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedBody'>'>CylindricalLedBody</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedBody'>'>CylindricalLedBody</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>led_angle</td>
+                    <td>angle</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedBody'>'>CylindricalLedBody</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>led_convexity</td>
+                    <td>convexity</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedBody'>'>CylindricalLedBody</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>led_epsilon</td>
+                    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedBody'>'>CylindricalLedBody</a></td>
+                </tr>
+                
+                <tr>
+                    <td>led_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedBody'>'>CylindricalLedBody</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedPathBuilder'>'>CylindricalLedPathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>led_h_base</td>
+                    <td>h_base</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedBody'>'>CylindricalLedBody</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h_base</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedPathBuilder'>'>CylindricalLedPathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>led_path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedBody'>'>CylindricalLedBody</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>led_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedBody'>'>CylindricalLedBody</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>led_profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedBody'>'>CylindricalLedBody</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>led_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedBody'>'>CylindricalLedBody</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedPathBuilder'>'>CylindricalLedPathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>led_r_base</td>
+                    <td>r_base</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedBody'>'>CylindricalLedBody</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r_base</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedPathBuilder'>'>CylindricalLedPathBuilder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>led_use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.components.led.cylindical_led.CylindricalLedBody'>'>CylindricalLedBody</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>pcb_hole_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>pcb_hole_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

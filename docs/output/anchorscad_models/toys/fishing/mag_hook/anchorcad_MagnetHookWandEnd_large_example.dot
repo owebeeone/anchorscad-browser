@@ -1,0 +1,25 @@
+digraph large {
+    root_91 [label="root"];
+    large_92 [label="large"];
+    hook_93 [label="hook"];
+    hook_94 [label="hook"];
+    prism_95 [label="prism"];
+    96 [label="hook\-top"];
+    prism_97 [label="prism"];
+    cavity_98 [label="cavity"];
+    magnet_99 [label="magnet"];
+    string_100 [label="string"];
+    hole_101 [label="hole"];
+    wedge_102 [label="wedge"];
+    root_91 -> large_92;
+    large_92 -> hook_93;
+    hook_93 -> hook_94;
+    hook_94 -> prism_95;
+    hook_93 -> 96;
+    96 -> prism_97;
+    hook_93 -> cavity_98;
+    cavity_98 -> magnet_99;
+    cavity_98 -> string_100;
+    cavity_98 -> hole_101;
+    large_92 -> wedge_102;
+}

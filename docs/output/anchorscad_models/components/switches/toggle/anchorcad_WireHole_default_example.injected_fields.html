@@ -21,7 +21,7 @@
         </head>
         <body>
             <h1>Datatree Injected Fields for WireHole</h1>
-            <p>Wire hole.<br/><br/>Args:<br/>    r: Radius of the wire hole<br/>    d: Depth of hole<br/>    vd: Vertical depth of the wire hole<br/>    ld: Lateral depth of the wire hole<br/>    radius: Radius of the wire hole<br/>    wh_angle: Angle of the wire hole<br/>    lex_twist: The twist of the extrusion in degrees.<br/>    lex_slices: The number of slices to use for the extrusion if twist is applied.<br/>    lex_scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    path_fn: The number of facets to use for the extrusion.<br/>    use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    rex_convexity: Openscad convexity parameter.<br/>Other args:<br/>    anchors, items, path_xform, angle, fa, fs</p>
+            <p>    Wire hole.<br/>    <br/>Args:<br/>    r: Radius of the wire hole<br/>    d: Depth of hole<br/>    vd: Vertical depth of the wire hole<br/>    ld: Lateral depth of the wire hole<br/>    radius: Radius of the wire hole<br/>    wh_angle: Angle of the wire hole<br/>    lex_twist: The twist of the extrusion in degrees.<br/>    lex_slices: The number of slices to use for the extrusion if twist is applied.<br/>    lex_scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    lex_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    lex_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    lex_profile: Open path of (signed offset, height).<br/>    lex_profile_fn: Sampling resolution for the profile.<br/>    path_fn: The number of facets to use for the extrusion.<br/>    use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    rex_convexity: Openscad convexity parameter.<br/>    rex_profile: Open path of (signed offset, angle in degrees).<br/>    rex_profile_fn: Sampling resolution for the profile.<br/>Other args:<br/>    anchors, items, path_xform, angle, fa, fs</p>
             <table>
                 <thead>
                     <tr>
@@ -161,6 +161,118 @@
                     <td><a href='<class 'anchorscad_models.basic.extruded_sequence.ExtrudedSequenceBuilder'>'>ExtrudedSequenceBuilder</a></td>
                 </tr>
                 
+                <tr>
+                    <td>lex_cut_planes</td>
+                    <td>lex_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.basic.extruded_sequence.ExtrudedSequenceBuilder'>'>ExtrudedSequenceBuilder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lex_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.basic.extruded_sequence.LinearSequenceItem'>'>LinearSequenceItem</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lex_cut_planes_debug</td>
+                    <td>lex_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.basic.extruded_sequence.ExtrudedSequenceBuilder'>'>ExtrudedSequenceBuilder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lex_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.basic.extruded_sequence.LinearSequenceItem'>'>LinearSequenceItem</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lex_profile</td>
+                    <td>lex_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.extruded_sequence.ExtrudedSequenceBuilder'>'>ExtrudedSequenceBuilder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lex_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.extruded_sequence.LinearSequenceItem'>'>LinearSequenceItem</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lex_profile_fn</td>
+                    <td>lex_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.extruded_sequence.ExtrudedSequenceBuilder'>'>ExtrudedSequenceBuilder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lex_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.extruded_sequence.LinearSequenceItem'>'>LinearSequenceItem</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
                 <tr>
                     <td>lex_scale</td>
                     <td>lex_scale</td>
@@ -342,6 +454,62 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rex_profile</td>
+                    <td>rex_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.extruded_sequence.ExtrudedSequenceBuilder'>'>ExtrudedSequenceBuilder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rex_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.extruded_sequence.RotateSequenceItem'>'>RotateSequenceItem</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rex_profile_fn</td>
+                    <td>rex_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.extruded_sequence.ExtrudedSequenceBuilder'>'>ExtrudedSequenceBuilder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rex_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.extruded_sequence.RotateSequenceItem'>'>RotateSequenceItem</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
                 </tr>
                 </table>

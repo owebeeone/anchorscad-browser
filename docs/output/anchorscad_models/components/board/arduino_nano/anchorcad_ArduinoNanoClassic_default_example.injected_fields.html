@@ -21,7 +21,7 @@
         </head>
         <body>
             <h1>Datatree Injected Fields for ArduinoNanoClassic</h1>
-            <p>Outline for the classic Arduino Nano board.<br/>Pins are numbered from 1 to 30. Mount holes are numbered from 1 to 4<br/>in the same order as pins.<br/><br/>Args:<br/>    pcb_size: The (x,y,z) size of PCB for the Arduino Nano Classic board<br/>    mount_r: Radius of cylinder.<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    small_fn: fixed number of segments. Overrides fa and fs<br/>    pin_hole_r: Radius of cylinder.<br/>    icsp_header_w: Length of prism sides. Overrides parameter r<br/>    icsp_header_taper_l: The height of the extrusion.<br/>    icsp_header_base_h: The height of the extrusion.<br/>    icsp_header_base_twist: The twist of the extrusion in degrees.<br/>    icsp_header_base_slices: The number of slices to use for the extrusion if twist is applied.<br/>    icsp_header_base_scale: The scale of the extrusion in X and Y.<br/>    icsp_header_base_path_fn: The number of facets to use for the extrusion.<br/>    icsp_header_base_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    usb_size: None<br/>Other args:<br/>    pitch, icsp_header_pins_x, icsp_header_pins_y, icsp_header_solder_side_l, icsp_header_l, icsp_header_base_w, icsp_header_base_c, usb_anchor, epsilon</p>
+            <p>    Outline for the classic Arduino Nano board.<br/>    Pins are numbered from 1 to 30. Mount holes are numbered from 1 to 4<br/>    in the same order as pins.<br/>    <br/>Args:<br/>    pcb_size: The (x,y,z) size of PCB for the Arduino Nano Classic board<br/>    mount_r: Radius of cylinder.<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    small_fn: fixed number of segments. Overrides fa and fs<br/>    pin_hole_r: Radius of cylinder.<br/>    icsp_header_plastic_material: Material of the base<br/>    icsp_header_metal_material: Material of the pins<br/>    icsp_header_plastic_colour: Colour of the base<br/>    icsp_header_metal_colour: Colour of the pins<br/>    icsp_header_w: Length of prism sides. Overrides parameter r<br/>    icsp_header_taper_l: The height of the extrusion.<br/>    icsp_header_base_h: The height of the extrusion.<br/>    icsp_header_base_twist: The twist of the extrusion in degrees.<br/>    icsp_header_base_slices: The number of slices to use for the extrusion if twist is applied.<br/>    icsp_header_base_scale: The scale of the extrusion in X and Y.<br/>    icsp_header_base_path_fn: The number of facets to use for the extrusion.<br/>    icsp_header_base_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    icsp_header_base_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    icsp_header_base_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    icsp_header_base_profile: Open path of (signed offset, height).<br/>    icsp_header_base_profile_fn: Sampling resolution for the profile.<br/>    usb_size: None<br/>Other args:<br/>    pitch, icsp_header_pins_x, icsp_header_pins_y, icsp_header_solder_side_l, icsp_header_l, icsp_header_base_w, icsp_header_base_c, usb_anchor, epsilon</p>
             <table>
                 <thead>
                     <tr>
@@ -151,6 +151,62 @@
                     </tr>
                     
                 <tr>
+                    <td>icsp_header_base_cut_planes</td>
+                    <td>base_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>icsp_header_base_cut_planes_debug</td>
+                    <td>base_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
                     <td>icsp_header_base_h</td>
                     <td>base_h</td>
                     <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
@@ -197,6 +253,62 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>icsp_header_base_profile</td>
+                    <td>base_profile</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>icsp_header_base_profile_fn</td>
+                    <td>base_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
                 </tr>
                 </table>
@@ -353,6 +465,18 @@
                     </tr>
                     
                 <tr>
+                    <td>icsp_header_metal_colour</td>
+                    <td>metal_colour</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                <tr>
+                    <td>icsp_header_metal_material</td>
+                    <td>metal_material</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                <tr>
                     <td>icsp_header_pins_x</td>
                     <td>pins_x</td>
                     <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
@@ -361,6 +485,18 @@
                 <tr>
                     <td>icsp_header_pins_y</td>
                     <td>pins_y</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                <tr>
+                    <td>icsp_header_plastic_colour</td>
+                    <td>plastic_colour</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                <tr>
+                    <td>icsp_header_plastic_material</td>
+                    <td>plastic_material</td>
                     <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
                 </tr>
                 
@@ -436,7 +572,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>side_l</td>
-                    <td><a href='<function regular_polygon at 0x000001B1FC3D8D60>'>regular_polygon</a></td>
+                    <td><a href='<function regular_polygon at 0x10c839b20>'>regular_polygon</a></td>
                 </tr>
                 </table>
                         </td>
@@ -452,7 +588,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>side_l</td>
-                    <td><a href='<function regular_polygon at 0x000001B1FC3D8D60>'>regular_polygon</a></td>
+                    <td><a href='<function regular_polygon at 0x10c839b20>'>regular_polygon</a></td>
                 </tr>
                 </table>
                         </td>

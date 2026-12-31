@@ -1,0 +1,3077 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for HotAirHolder</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for HotAirHolder</h1>
+            <p>The final assembly of the hot air holder.<br/>    <br/>Args:<br/>    bar_margin: Margin between bar and edge of plate<br/>    bar_h: Height of hinge bar<br/>    sep: Separation between hinge sides. Depends on how accurate the printer is.<br/>    seg_count: Number of segments in hinge bar<br/>    chain_width_seq: Sequence of widths of chain links<br/>    epsilon: Epsilon to add to holes to prevent aliasing<br/>    nib_r: Radius of inner hinge nib<br/>    nib_ang_len: Angle length of inner hinge nib<br/>    nib_angle: Angle degrees of hinge nib<br/>    edge_len: Length between nib and edge og hinge<br/>    rx_angle: The sweep angle to extrude.<br/>    rx_convexity: Openscad convexity parameter.<br/>    fn: Number of facets<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    rx_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    rx_profile: Open path of (signed offset, angle in degrees).<br/>    rx_profile_fn: Sampling resolution for the profile.<br/>    sleeve_inside_r: Inner radius<br/>    sleeve_outside_r: Outer radius<br/>    sleeve_start_angle: Start angle of sleeve<br/>    sleeve_end_angle: End angle of sleeve<br/>    sleeve_keyway_start_angle: Start angle of keyway<br/>    sleeve_keyway_end_angle: End angle of keyway<br/>    vent_margin: Margin between vent and edge of plate<br/>    vent_bevel_radius: Bevel radius for vent holes<br/>    sl_screw_sep: Separation between screws<br/>    sl_screw_x_offset: X offset between screws<br/>    sl_screw_y_offset: Y offset between screws<br/>    sl_side: Side of preheating station 0=Left, 1=Right<br/>    sl_screw_shaft_overall_length: The overall length of the screw shaft.<br/>    sl_screw_size_name: The name of the screw size.<br/>    screw_offset: Offset of screw locator from edge of plate<br/>    pole_r: Radius of pole<br/>    pole_screw_r: Radius of pole screws<br/>    pole_screw_h: Height of pole screws<br/>    pole_screw_access_r: Radius of head of pole screws<br/>    pole_screw_access_h: Height of pole screw access hole<br/>    pole_screw_access_offset: Offset of pole screw access hole from edge of plate<br/>    mount_margin: Margin between mount and edge of plate<br/>    mount_z_size_offset: Offset of mount size in Z<br/>    hole_depth: Depth of hole for pole mount<br/>Other args:<br/>    nib_metadata, rx_path_fn, sleeve_hide_cage, sleeve_epsilon, bar_cage_hide_cage, bar_ends_hide_cage, hide_cage, vent_size, vent_cage_shape, vent_cage_hide_cage, vent_cage_cage_name, vent_cage_properties, vent_profile, sl_screw_include_thru_shaft, sl_screw_tap_shaft_dia_delta, sl_screw_access_hole_depth, sl_screw_shaft_taper_length, sl_screw_shaft_dims, sl_screw_head_dims, sl_screw_head_depth_factor, sl_screw_head_sink_factor, sl_screw_as_solid, sl_screw_hide_cage, sl_screw_shaft_hide_cage, mount_box_cage_shape, mount_box_cage_hide_cage, mount_box_cage_cage_name, mount_box_cage_properties, mount_cylinder_cage_shape, mount_cylinder_cage_hide_cage, mount_cylinder_cage_cage_name, mount_cylinder_cage_properties</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>bar_cage_hide_cage</td>
+                    <td>bar_cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bar_cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bar_cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bar_ends_hide_cage</td>
+                    <td>bar_ends_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bar_ends_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bar_ends_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBarSleeveHoles'>'>HingeBarSleeveHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bar_h</td>
+                    <td>bar_h</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bar_h</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bar_h</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bar_h</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bar_margin</td>
+                    <td>bar_margin</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bar_margin</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>chain_width_seq</td>
+                    <td>chain_width_seq</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>chain_width_seq</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>edge_len</td>
+                    <td>edge_len</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>edge_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>edge_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>edge_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>edge_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>edge_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHolePath'>'>HingeHolePath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>epsilon</td>
+                    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMountHoles'>'>HotAirHolderPoleMountHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMountHoles'>'>HotAirHolderPoleMountHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMountHoles'>'>HotAirHolderPoleMountHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hide_cage</td>
+                    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hole_depth</td>
+                    <td>hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                <tr>
+                    <td>mount_box_cage_cage_name</td>
+                    <td>mount_box_cage_cage_name</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>box_cage_cage_name</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cage_name</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>mount_box_cage_hide_cage</td>
+                    <td>mount_box_cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>box_cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>mount_box_cage_properties</td>
+                    <td>mount_box_cage_properties</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>box_cage_properties</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>properties</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>mount_box_cage_shape</td>
+                    <td>mount_box_cage_shape</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>box_cage_shape</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shape</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>mount_cylinder_cage_cage_name</td>
+                    <td>mount_cylinder_cage_cage_name</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cylinder_cage_cage_name</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cage_name</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>mount_cylinder_cage_hide_cage</td>
+                    <td>mount_cylinder_cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cylinder_cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>mount_cylinder_cage_properties</td>
+                    <td>mount_cylinder_cage_properties</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cylinder_cage_properties</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>properties</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>mount_cylinder_cage_shape</td>
+                    <td>mount_cylinder_cage_shape</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cylinder_cage_shape</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_cylinder.BoxCylinder'>'>BoxCylinder</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shape</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>mount_margin</td>
+                    <td>mount_margin</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                <tr>
+                    <td>mount_z_size_offset</td>
+                    <td>mount_z_size_offset</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                <tr>
+                    <td>nib_ang_len</td>
+                    <td>nib_ang_len</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_ang_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_ang_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_ang_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_ang_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_ang_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHolePath'>'>HingeHolePath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>nib_angle</td>
+                    <td>nib_angle</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHolePath'>'>HingeHolePath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>nib_metadata</td>
+                    <td>nib_metadata</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_metadata</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_metadata</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_metadata</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_metadata</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_metadata</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHolePath'>'>HingeHolePath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>nib_r</td>
+                    <td>nib_r</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHolePath'>'>HingeHolePath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>pole_h</td>
+                    <td>pole_h</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pole_h</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMountHoles'>'>HotAirHolderPoleMountHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>pole_r</td>
+                    <td>pole_r</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pole_r</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMountHoles'>'>HotAirHolderPoleMountHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>pole_screw_access_h</td>
+                    <td>pole_screw_access_h</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pole_screw_access_h</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMountHoles'>'>HotAirHolderPoleMountHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>pole_screw_access_offset</td>
+                    <td>pole_screw_access_offset</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pole_screw_access_offset</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMountHoles'>'>HotAirHolderPoleMountHoles</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>pole_screw_access_r</td>
+                    <td>pole_screw_access_r</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pole_screw_access_r</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMountHoles'>'>HotAirHolderPoleMountHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>pole_screw_h</td>
+                    <td>pole_screw_h</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pole_screw_h</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMountHoles'>'>HotAirHolderPoleMountHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>pole_screw_r</td>
+                    <td>pole_screw_r</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMount'>'>HotAirHolderPoleMount</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pole_screw_r</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderPoleMountHoles'>'>HotAirHolderPoleMountHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rx_angle</td>
+                    <td>rx_angle</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rx_convexity</td>
+                    <td>rx_convexity</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_convexity</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_convexity</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_convexity</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_convexity</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rx_path_fn</td>
+                    <td>rx_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rx_profile</td>
+                    <td>rx_profile</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rx_profile_fn</td>
+                    <td>rx_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rx_use_polyhedrons</td>
+                    <td>rx_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>seg_count</td>
+                    <td>seg_count</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>seg_count</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>seg_count</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>seg_count</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sep</td>
+                    <td>sep</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sep</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sep</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sep</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sep</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sep</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHolePath'>'>HingeHolePath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sl_plate_h</td>
+                    <td>plate_h</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                <tr>
+                    <td>sl_screw_access_hole_depth</td>
+                    <td>screw_access_hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>access_hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sl_screw_as_solid</td>
+                    <td>screw_as_solid</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>as_solid</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sl_screw_head_depth_factor</td>
+                    <td>screw_head_depth_factor</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>head_depth_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sl_screw_head_dims</td>
+                    <td>screw_head_dims</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>head_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sl_screw_head_sink_factor</td>
+                    <td>screw_head_sink_factor</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>head_sink_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sl_screw_hide_cage</td>
+                    <td>screw_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sl_screw_include_thru_shaft</td>
+                    <td>screw_include_thru_shaft</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>include_thru_shaft</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sl_screw_sep</td>
+                    <td>screw_sep</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                <tr>
+                    <td>sl_screw_shaft_dims</td>
+                    <td>screw_shaft_dims</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sl_screw_shaft_hide_cage</td>
+                    <td>screw_shaft_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sl_screw_shaft_overall_length</td>
+                    <td>screw_shaft_overall_length</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_overall_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sl_screw_shaft_taper_length</td>
+                    <td>screw_shaft_taper_length</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_taper_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sl_screw_size_name</td>
+                    <td>screw_size_name</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>size_name</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sl_screw_tap_shaft_dia_delta</td>
+                    <td>screw_tap_shaft_dia_delta</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>tap_shaft_dia_delta</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sl_screw_x_offset</td>
+                    <td>screw_x_offset</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                <tr>
+                    <td>sl_screw_y_offset</td>
+                    <td>screw_y_offset</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                <tr>
+                    <td>sl_side</td>
+                    <td>side</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScrewLocator'>'>HotAirHolderScrewLocator</a></td>
+                </tr>
+                
+                <tr>
+                    <td>sleeve_end_angle</td>
+                    <td>sleeve_end_angle</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_end_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_end_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_end_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>end_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>end_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sleeve_epsilon</td>
+                    <td>sleeve_epsilon</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_epsilon</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_epsilon</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_epsilon</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sleeve_hide_cage</td>
+                    <td>sleeve_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sleeve_inside_r</td>
+                    <td>sleeve_inside_r</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_inside_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_inside_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_inside_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>inside_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>inside_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sleeve_keyway_end_angle</td>
+                    <td>sleeve_keyway_end_angle</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_keyway_end_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_keyway_end_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_keyway_end_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>keyway_end_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sleeve_keyway_start_angle</td>
+                    <td>sleeve_keyway_start_angle</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_keyway_start_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_keyway_start_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_keyway_start_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>keyway_start_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sleeve_outside_r</td>
+                    <td>sleeve_outside_r</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_outside_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_outside_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_outside_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outside_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>outside_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sleeve_start_angle</td>
+                    <td>sleeve_start_angle</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_start_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeChain'>'>HingeChain</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_start_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_start_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>start_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>start_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>vent_bevel_radius</td>
+                    <td>vent_bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>vent_cage_cage_name</td>
+                    <td>vent_cage_cage_name</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cage_cage_name</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cage_name</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>vent_cage_hide_cage</td>
+                    <td>vent_cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>vent_cage_properties</td>
+                    <td>vent_cage_properties</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cage_properties</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>properties</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>vent_cage_shape</td>
+                    <td>vent_cage_shape</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cage_shape</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shape</td>
+                    <td><a href='<function cageof at 0x10b8cade0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>vent_margin</td>
+                    <td>vent_margin</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                <tr>
+                    <td>vent_profile</td>
+                    <td>vent_profile</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>vent_size</td>
+                    <td>vent_size</td>
+                    <td><a href='<class 'anchorscad_models.holder_tools.smd_hot_air_holder.HotAirHolderScaffold'>'>HotAirHolderScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>size</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

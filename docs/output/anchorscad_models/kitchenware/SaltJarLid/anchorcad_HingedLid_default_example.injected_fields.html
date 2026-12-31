@@ -1,0 +1,2505 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for HingedLid</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for HingedLid</h1>
+            <p>Vintage depression glass salt pig lid. <br/>    <br/>    Original lids were wooden and virtually all of them are degraded<br/>    and unusable. This model is a one piece hinged lid. The washers<br/>    (see the model below) are shaped to fit in the hole provided <br/>    at the rear of the salt pig.<br/>    <br/>    See link below for a similar (if not identical salt pig) this was<br/>    designed to it.<br/>    https://www.antiquesnavigator.com/d-225708/vintage-depression-glass-salt-box-salt-pig.html<br/>    <br/>Args:<br/>    big_lid_r: Radius of big lid<br/>    small_lid_h: Depth of small lid<br/>    big_lid_w: Half the width of big lid flat<br/>    small_lid_w: Half the width of small lid flat<br/>    h: Thickness of the lid<br/>    twist: The twist of the extrusion in degrees.<br/>    slices: The number of slices to use for the extrusion if twist is applied.<br/>    scale: The scale of the extrusion in X and Y.<br/>    path_fn: The number of facets to use for the extrusion.<br/>    use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    profile: Open path of (signed offset, height).<br/>    profile_fn: Sampling resolution for the profile.<br/>    lid_fn: The number of facets to use for the extrusion.<br/>    screw_spacing: Space betweeen screwholes<br/>    screwhole_d: Diameter of screwhole<br/>    screw_shaft_overall_length: Overall screw length<br/>    screw_shaft_thru_length: Screwhole depth<br/>    screw_fn: fixed number of segments. Overrides fa and fs<br/>    screw_fa: minimum angle (in degrees) of each segment<br/>    screw_fs: minimum length of each segment<br/>    z_fac: Z translation factor<br/>    wedge_skew: Skew factor, 0.5 will create an isocelies triange 0 and 1 are right angled.<br/>    sep: Separation factor for the two lid parts<br/>    hinge_epsilon: Fudge factor<br/>    hinge_nib_r: Radius of inner hinge nib<br/>    hinge_nib_ang_len: Angle length of inner hinge nib<br/>    hinge_nib_angle: Angle degrees of hinge nib<br/>    hinge_edge_len: Length between nib and edge og hinge<br/>    hinge_rx_angle: The sweep angle to extrude.<br/>    hinge_rx_convexity: Openscad convexity parameter.<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    hinge_rx_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    hinge_rx_profile: Open path of (signed offset, angle in degrees).<br/>    hinge_rx_profile_fn: Sampling resolution for the profile.<br/>    hinge_seg_count: Number of segments in hinge bar<br/>    hinge_sleeve_inside_r: Inner radius<br/>    hinge_sleeve_outside_r: Outer radius<br/>    hinge_sleeve_start_angle: Start angle of sleeve<br/>    hinge_sleeve_end_angle: End angle of sleeve<br/>    hinge_sleeve_keyway_start_angle: Start angle of keyway<br/>    hinge_sleeve_keyway_end_angle: End angle of keyway<br/>Other args:<br/>    screw_tap_shaft_dia_delta, screw_size_name, screw_head_depth_factor, screw_include_tap_shaft, screw_include_thru_shaft, screw_as_solid, screw_access_hole_depth, screw_shaft_taper_length, screw_shaft_dims, screw_head_dims, screw_head_sink_factor, screw_hide_cage, screw_shaft_hide_cage, epsilon, lid_side, hinge_nib_metadata, hinge_rx_path_fn, hinge_sleeve_hide_cage, hinge_sleeve_epsilon, hinge_bar_cage_hide_cage, hinge_bar_ends_hide_cage</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>big_lid_r</td>
+                    <td>big_lid_r</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>big_lid_r</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>big_lid_r</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>big_lid_r</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidPath'>'>LidPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>big_lid_w</td>
+                    <td>big_lid_w</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>big_lid_w</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>big_lid_w</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>big_lid_w</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidPath'>'>LidPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>epsilon</td>
+                    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_bar_cage_hide_cage</td>
+                    <td>bar_cage_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10d83eca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_bar_ends_hide_cage</td>
+                    <td>bar_ends_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBarSleeveHoles'>'>HingeBarSleeveHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10d83eca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_bar_h</td>
+                    <td>bar_h</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bar_h</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_edge_len</td>
+                    <td>edge_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>edge_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>edge_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>edge_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHolePath'>'>HingeHolePath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_epsilon</td>
+                    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_nib_ang_len</td>
+                    <td>nib_ang_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_ang_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_ang_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_ang_len</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHolePath'>'>HingeHolePath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_nib_angle</td>
+                    <td>nib_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHolePath'>'>HingeHolePath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_nib_metadata</td>
+                    <td>nib_metadata</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_metadata</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_metadata</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_metadata</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHolePath'>'>HingeHolePath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_nib_r</td>
+                    <td>nib_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>nib_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHolePath'>'>HingeHolePath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_rx_angle</td>
+                    <td>rx_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_rx_convexity</td>
+                    <td>rx_convexity</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_convexity</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_convexity</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_rx_path_fn</td>
+                    <td>rx_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_rx_profile</td>
+                    <td>rx_profile</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_rx_profile_fn</td>
+                    <td>rx_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_rx_use_polyhedrons</td>
+                    <td>rx_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_seg_count</td>
+                    <td>seg_count</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>seg_count</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_sleeve_end_angle</td>
+                    <td>sleeve_end_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_end_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>end_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>end_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_sleeve_epsilon</td>
+                    <td>sleeve_epsilon</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_epsilon</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_sleeve_hide_cage</td>
+                    <td>sleeve_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10d83eca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10d83eca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_sleeve_inside_r</td>
+                    <td>sleeve_inside_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_inside_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>inside_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>inside_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_sleeve_keyway_end_angle</td>
+                    <td>sleeve_keyway_end_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_keyway_end_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>keyway_end_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_sleeve_keyway_start_angle</td>
+                    <td>sleeve_keyway_start_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_keyway_start_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>keyway_start_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_sleeve_outside_r</td>
+                    <td>sleeve_outside_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_outside_r</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outside_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>outside_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hinge_sleeve_start_angle</td>
+                    <td>sleeve_start_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sleeve_start_angle</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>start_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.Sleeve'>'>Sleeve</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>start_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.sleeve.SleeveAndKeyway'>'>SleeveAndKeyway</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lid_fn</td>
+                    <td>lid_fn</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lid_fn</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lid_fn</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>lid_side</td>
+                    <td>lid_side</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>scale</td>
+                    <td>scale</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_access_hole_depth</td>
+                    <td>screw_access_hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_access_hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>access_hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_as_solid</td>
+                    <td>screw_as_solid</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_as_solid</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>as_solid</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_fa</td>
+                    <td>screw_fa</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_fa</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_fn</td>
+                    <td>screw_fn</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_fn</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_fs</td>
+                    <td>screw_fs</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_fs</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_head_depth_factor</td>
+                    <td>screw_head_depth_factor</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_head_depth_factor</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>head_depth_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_head_dims</td>
+                    <td>screw_head_dims</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_head_dims</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>head_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_head_sink_factor</td>
+                    <td>screw_head_sink_factor</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_head_sink_factor</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>head_sink_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hide_cage</td>
+                    <td>screw_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10d83eca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_include_tap_shaft</td>
+                    <td>screw_include_tap_shaft</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_include_tap_shaft</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_include_thru_shaft</td>
+                    <td>screw_include_thru_shaft</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_include_thru_shaft</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>include_thru_shaft</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_shaft_dims</td>
+                    <td>screw_shaft_dims</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_shaft_dims</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_shaft_hide_cage</td>
+                    <td>screw_shaft_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_shaft_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10d83eca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_shaft_overall_length</td>
+                    <td>screw_shaft_overall_length</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_shaft_overall_length</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_overall_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_shaft_taper_length</td>
+                    <td>screw_shaft_taper_length</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_shaft_taper_length</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_taper_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_shaft_thru_length</td>
+                    <td>screw_shaft_thru_length</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_shaft_thru_length</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_thru_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_size_name</td>
+                    <td>screw_size_name</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_size_name</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>size_name</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_spacing</td>
+                    <td>screw_spacing</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_spacing</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_tap_shaft_dia_delta</td>
+                    <td>screw_tap_shaft_dia_delta</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screw_tap_shaft_dia_delta</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>tap_shaft_dia_delta</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.FlatSunkScrew'>'>FlatSunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screwhole_d</td>
+                    <td>screwhole_d</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>screwhole_d</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>sep</td>
+                    <td>sep</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>sep</td>
+                    <td>sep</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sep</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sep</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sep</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHolePath'>'>HingeHolePath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>slices</td>
+                    <td>slices</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>small_lid_h</td>
+                    <td>small_lid_h</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>small_lid_h</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>small_lid_h</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>small_lid_h</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidPath'>'>LidPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>small_lid_w</td>
+                    <td>small_lid_w</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>small_lid_w</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>small_lid_w</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>small_lid_w</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidPath'>'>LidPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>twist</td>
+                    <td>twist</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidExtrusion'>'>LidExtrusion</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>wedge_skew</td>
+                    <td>wedge_skew</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>wedge_skew</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>skew</td>
+                    <td><a href='<class 'anchorscad_models.basic.TriangularPrism.TriangularPrism'>'>TriangularPrism</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>z_fac</td>
+                    <td>z_fac</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.SplitLid'>'>SplitLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>z_fac</td>
+                    <td><a href='<class 'anchorscad_models.kitchenware.SaltJarLid.LidWithScrewHoles'>'>LidWithScrewHoles</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

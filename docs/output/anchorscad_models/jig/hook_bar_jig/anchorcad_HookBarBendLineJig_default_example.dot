@@ -1,0 +1,19 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    jig_3 [label="jig"];
+    stock_holes_4 [label="stock_holes"];
+    stock_5 [label="stock"];
+    cage_6 [label="cage"];
+    stock_7 [label="stock"];
+    hole_8 [label="\('hole',\ 0\)"];
+    hole_9 [label="\('hole',\ 1\)"];
+    root_1 -> default_2;
+    default_2 -> jig_3;
+    default_2 -> stock_holes_4;
+    stock_holes_4 -> stock_5;
+    stock_5 -> cage_6;
+    stock_5 -> stock_7;
+    stock_holes_4 -> hole_8;
+    stock_holes_4 -> hole_9;
+}

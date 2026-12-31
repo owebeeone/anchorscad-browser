@@ -1,0 +1,11 @@
+digraph default {
+    root_149 [label="root"];
+    default_150 [label="default"];
+    wedge_151 [label="wedge"];
+    drain_pipe_shell_152 [label="drain_pipe_shell"];
+    pipe_shell_153 [label="pipe_shell"];
+    root_149 -> default_150;
+    default_150 -> wedge_151;
+    default_150 -> drain_pipe_shell_152;
+    drain_pipe_shell_152 -> pipe_shell_153;
+}

@@ -1,0 +1,18 @@
+digraph default {
+	graph [rankdir=LR]
+	root_42 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_43 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nBoltHeadRecess&quot;; console.log(s); alert(s);" tooltip=BoltHeadRecess]
+	bolt_head_44 [label="\('bolt_head',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;bolt_head&#x27;,\ 0\)\)\nRegularPrism&quot;; console.log(s); alert(s);" tooltip=RegularPrism]
+	prism_45 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;bolt_head&#x27;,\ 0\),\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	bolt_head_46 [label="\('bolt_head',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;bolt_head&#x27;,\ 1\)\)\nRegularPrism&quot;; console.log(s); alert(s);" tooltip=RegularPrism]
+	prism_47 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;bolt_head&#x27;,\ 1\),\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	bolt_head_48 [label="\('bolt_head',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;bolt_head&#x27;,\ 2\)\)\nRegularPrism&quot;; console.log(s); alert(s);" tooltip=RegularPrism]
+	prism_49 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;bolt_head&#x27;,\ 2\),\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_42 -> default_43
+	default_43 -> bolt_head_44
+	bolt_head_44 -> prism_45
+	default_43 -> bolt_head_46
+	bolt_head_46 -> prism_47
+	default_43 -> bolt_head_48
+	bolt_head_48 -> prism_49
+}

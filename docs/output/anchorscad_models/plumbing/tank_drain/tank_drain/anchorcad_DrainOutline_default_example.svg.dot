@@ -1,0 +1,40 @@
+digraph default {
+	graph [rankdir=LR]
+	root_106 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_107 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nDrainOutline&quot;; console.log(s); alert(s);" tooltip=DrainOutline]
+	drain_108 [label=drain href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;drain&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	109 [label="'flange_base',\ " href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_110 [label=coords href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_111 [label=origin href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_112 [label=x_arrow href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_113 [label=stem href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_114 [label=head href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_115 [label=y_arrow href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_116 [label=stem href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_117 [label=head href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_118 [label=z_arrow href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_119 [label=stem href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_120 [label=head href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_121 [label=x href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_122 [label=y href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_123 [label=z href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_124 [label=label href="javascript:s=&quot;\(&quot;&#x27;flange_base&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_106 -> default_107
+	default_107 -> drain_108
+	root_106 -> 109
+	109 -> coords_110
+	coords_110 -> origin_111
+	coords_110 -> x_arrow_112
+	x_arrow_112 -> stem_113
+	x_arrow_112 -> head_114
+	coords_110 -> y_arrow_115
+	y_arrow_115 -> stem_116
+	y_arrow_115 -> head_117
+	coords_110 -> z_arrow_118
+	z_arrow_118 -> stem_119
+	z_arrow_118 -> head_120
+	109 -> x_121
+	109 -> y_122
+	109 -> z_123
+	109 -> label_124
+}

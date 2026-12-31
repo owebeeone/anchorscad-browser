@@ -1,0 +1,20 @@
+digraph default {
+	graph [rankdir=LR]
+	root_14 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_15 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nCylinderStack&quot;; console.log(s); alert(s);" tooltip=CylinderStack]
+	cylinder_16 [label="\('cylinder',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cylinder&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	cylinder_17 [label="\('cylinder',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cylinder&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	cylinder_18 [label="\('cylinder',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cylinder&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	cylinder_19 [label="\('cylinder',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cylinder&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	cylinder_20 [label="\('cylinder',\ 4\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cylinder&#x27;,\ 4\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	cylinder_21 [label="\('cylinder',\ 5\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cylinder&#x27;,\ 5\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	bbox_22 [label=bbox href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;bbox&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	root_14 -> default_15
+	default_15 -> cylinder_16
+	default_15 -> cylinder_17
+	default_15 -> cylinder_18
+	default_15 -> cylinder_19
+	default_15 -> cylinder_20
+	default_15 -> cylinder_21
+	default_15 -> bbox_22
+}

@@ -1,0 +1,25 @@
+digraph default {
+    root_67 [label="root"];
+    default_68 [label="default"];
+    hook_69 [label="hook"];
+    hook_70 [label="hook"];
+    prism_71 [label="prism"];
+    72 [label="hook\-top"];
+    prism_73 [label="prism"];
+    cavity_74 [label="cavity"];
+    magnet_75 [label="magnet"];
+    string_76 [label="string"];
+    hole_77 [label="hole"];
+    wedge_78 [label="wedge"];
+    root_67 -> default_68;
+    default_68 -> hook_69;
+    hook_69 -> hook_70;
+    hook_70 -> prism_71;
+    hook_69 -> 72;
+    72 -> prism_73;
+    hook_69 -> cavity_74;
+    cavity_74 -> magnet_75;
+    cavity_74 -> string_76;
+    cavity_74 -> hole_77;
+    default_68 -> wedge_78;
+}

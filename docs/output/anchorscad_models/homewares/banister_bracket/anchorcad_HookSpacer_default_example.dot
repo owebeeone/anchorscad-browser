@@ -1,0 +1,21 @@
+digraph default {
+    root_125 [label="root"];
+    default_126 [label="default"];
+    spacer_127 [label="spacer"];
+    cavity_128 [label="cavity"];
+    shell_129 [label="shell"];
+    hull_130 [label="hull"];
+    base_mount_hole_131 [label="\('base_mount_hole',\ 0\)"];
+    base_mount_hole_132 [label="\('base_mount_hole',\ 1\)"];
+    mount_hole_133 [label="\('mount_hole',\ 0\)"];
+    mount_hole_134 [label="\('mount_hole',\ 1\)"];
+    root_125 -> default_126;
+    default_126 -> spacer_127;
+    default_126 -> cavity_128;
+    cavity_128 -> shell_129;
+    cavity_128 -> hull_130;
+    default_126 -> base_mount_hole_131;
+    default_126 -> base_mount_hole_132;
+    default_126 -> mount_hole_133;
+    default_126 -> mount_hole_134;
+}

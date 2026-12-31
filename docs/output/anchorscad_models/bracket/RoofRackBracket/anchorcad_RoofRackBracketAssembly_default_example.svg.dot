@@ -1,0 +1,104 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nRoofRackBracketAssembly&quot;; console.log(s); alert(s);" tooltip=RoofRackBracketAssembly]
+	assembly_3 [label=assembly href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	block_4 [label=block href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;block&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	base_block_5 [label=base_block href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;base_block&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	rack_cutout_6 [label=rack_cutout href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;rack_cutout&#x27;\)\nRoofRackBracketHole&quot;; console.log(s); alert(s);" tooltip=RoofRackBracketHole]
+	outline_7 [label=outline href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;rack_cutout&#x27;,\ &#x27;outline&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	notch_8 [label=notch href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;rack_cutout&#x27;,\ &#x27;notch&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	slit_cutout_9 [label=slit_cutout href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;slit_cutout&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	bolt_cutout_10 [label=bolt_cutout href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;\)\nRoofRackBracketUBoltCutout&quot;; console.log(s); alert(s);" tooltip=RoofRackBracketUBoltCutout]
+	ubolt_11 [label=ubolt href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;ubolt&#x27;\)\nStadiumSequence&quot;; console.log(s); alert(s);" tooltip=StadiumSequence]
+	12 [label="element\-0" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;ubolt&#x27;,\ &#x27;element\-0&#x27;\)\nStadiumPrism&quot;; console.log(s); alert(s);" tooltip=StadiumPrism]
+	cage_13 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;ubolt&#x27;,\ &#x27;element\-0&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stadium_14 [label=stadium href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;ubolt&#x27;,\ &#x27;element\-0&#x27;,\ &#x27;stadium&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	15 [label="element\-1" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;ubolt&#x27;,\ &#x27;element\-1&#x27;\)\nStadiumRevolution&quot;; console.log(s); alert(s);" tooltip=StadiumRevolution]
+	stadium_16 [label=stadium href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;ubolt&#x27;,\ &#x27;element\-1&#x27;,\ &#x27;stadium&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	17 [label="element\-2" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;ubolt&#x27;,\ &#x27;element\-2&#x27;\)\nStadiumPrism&quot;; console.log(s); alert(s);" tooltip=StadiumPrism]
+	cage_18 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;ubolt&#x27;,\ &#x27;element\-2&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stadium_19 [label=stadium href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;ubolt&#x27;,\ &#x27;element\-2&#x27;,\ &#x27;stadium&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	20 [label="element\-3" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;ubolt&#x27;,\ &#x27;element\-3&#x27;\)\nStadiumRevolution&quot;; console.log(s); alert(s);" tooltip=StadiumRevolution]
+	stadium_21 [label=stadium href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;ubolt&#x27;,\ &#x27;element\-3&#x27;,\ &#x27;stadium&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	22 [label="element\-4" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;ubolt&#x27;,\ &#x27;element\-4&#x27;\)\nStadiumPrism&quot;; console.log(s); alert(s);" tooltip=StadiumPrism]
+	cage_23 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;ubolt&#x27;,\ &#x27;element\-4&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stadium_24 [label=stadium href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;ubolt&#x27;,\ &#x27;element\-4&#x27;,\ &#x27;stadium&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	extension1_25 [label=extension1 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;extension1&#x27;\)\nStadiumPrism&quot;; console.log(s); alert(s);" tooltip=StadiumPrism]
+	cage_26 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;extension1&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stadium_27 [label=stadium href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;extension1&#x27;,\ &#x27;stadium&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	extension2_28 [label=extension2 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;extension2&#x27;\)\nStadiumPrism&quot;; console.log(s); alert(s);" tooltip=StadiumPrism]
+	cage_29 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;extension2&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stadium_30 [label=stadium href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;extension2&#x27;,\ &#x27;stadium&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	flat_base_31 [label=flat_base href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;flat_base&#x27;\)\nStadiumPrism&quot;; console.log(s); alert(s);" tooltip=StadiumPrism]
+	cage_32 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;flat_base&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stadium_33 [label=stadium href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;bolt_cutout&#x27;,\ &#x27;flat_base&#x27;,\ &#x27;stadium&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	label_34 [label=label href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;assembly&#x27;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	cap_35 [label=cap href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cap&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	36 [label="'face_centre',\ 'back',\ " href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_37 [label=coords href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_38 [label=origin href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_39 [label=x_arrow href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_40 [label=stem href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_41 [label=head href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_42 [label=y_arrow href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_43 [label=stem href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_44 [label=head href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_45 [label=z_arrow href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_46 [label=stem href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_47 [label=head href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_48 [label=x href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_49 [label=y href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_50 [label=z href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_51 [label=label href="javascript:s=&quot;\(&quot;&#x27;face_centre&#x27;,\ &#x27;back&#x27;,\ &quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_1 -> default_2
+	default_2 -> assembly_3
+	assembly_3 -> block_4
+	assembly_3 -> base_block_5
+	assembly_3 -> rack_cutout_6
+	rack_cutout_6 -> outline_7
+	rack_cutout_6 -> notch_8
+	assembly_3 -> slit_cutout_9
+	assembly_3 -> bolt_cutout_10
+	bolt_cutout_10 -> ubolt_11
+	ubolt_11 -> 12
+	12 -> cage_13
+	12 -> stadium_14
+	ubolt_11 -> 15
+	15 -> stadium_16
+	ubolt_11 -> 17
+	17 -> cage_18
+	17 -> stadium_19
+	ubolt_11 -> 20
+	20 -> stadium_21
+	ubolt_11 -> 22
+	22 -> cage_23
+	22 -> stadium_24
+	bolt_cutout_10 -> extension1_25
+	extension1_25 -> cage_26
+	extension1_25 -> stadium_27
+	bolt_cutout_10 -> extension2_28
+	extension2_28 -> cage_29
+	extension2_28 -> stadium_30
+	bolt_cutout_10 -> flat_base_31
+	flat_base_31 -> cage_32
+	flat_base_31 -> stadium_33
+	assembly_3 -> label_34
+	default_2 -> cap_35
+	root_1 -> 36
+	36 -> coords_37
+	coords_37 -> origin_38
+	coords_37 -> x_arrow_39
+	x_arrow_39 -> stem_40
+	x_arrow_39 -> head_41
+	coords_37 -> y_arrow_42
+	y_arrow_42 -> stem_43
+	y_arrow_42 -> head_44
+	coords_37 -> z_arrow_45
+	z_arrow_45 -> stem_46
+	z_arrow_45 -> head_47
+	36 -> x_48
+	36 -> y_49
+	36 -> z_50
+	36 -> label_51
+}

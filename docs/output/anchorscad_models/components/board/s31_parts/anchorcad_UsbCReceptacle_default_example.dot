@@ -1,0 +1,23 @@
+digraph default {
+    root_64 [label="root"];
+    default_65 [label="default"];
+    shell_66 [label="shell"];
+    outside_67 [label="outside"];
+    inside_68 [label="inside"];
+    tongue_69 [label="tongue"];
+    contacts_70 [label="contacts"];
+    leg_71 [label="\('leg',\ \-1,\ 0\)"];
+    leg_72 [label="\('leg',\ \-1,\ 1\)"];
+    leg_73 [label="\('leg',\ 1,\ 0\)"];
+    leg_74 [label="\('leg',\ 1,\ 1\)"];
+    root_64 -> default_65;
+    default_65 -> shell_66;
+    shell_66 -> outside_67;
+    shell_66 -> inside_68;
+    default_65 -> tongue_69;
+    default_65 -> contacts_70;
+    default_65 -> leg_71;
+    default_65 -> leg_72;
+    default_65 -> leg_73;
+    default_65 -> leg_74;
+}

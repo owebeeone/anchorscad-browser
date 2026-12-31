@@ -1,0 +1,13 @@
+digraph adjuster {
+    root_195 [label="root"];
+    adjuster_196 [label="adjuster"];
+    adjuster_197 [label="adjuster"];
+    inner_198 [label="inner"];
+    outer_199 [label="outer"];
+    blade_hole_200 [label="blade_hole"];
+    root_195 -> adjuster_196;
+    adjuster_196 -> adjuster_197;
+    adjuster_197 -> inner_198;
+    adjuster_197 -> outer_199;
+    adjuster_197 -> blade_hole_200;
+}

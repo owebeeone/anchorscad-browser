@@ -1,0 +1,10 @@
+digraph s11 {
+	graph [rankdir=LR]
+	root_19 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	s11_20 [label=s11 href="javascript:s=&quot;\(&#x27;s11&#x27;,\)\nDrainGuage&quot;; console.log(s); alert(s);" tooltip=DrainGuage]
+	guage_21 [label=guage href="javascript:s=&quot;\(&#x27;s11&#x27;,\ &#x27;guage&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	text_22 [label=text href="javascript:s=&quot;\(&#x27;s11&#x27;,\ &#x27;text&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_19 -> s11_20
+	s11_20 -> guage_21
+	s11_20 -> text_22
+}

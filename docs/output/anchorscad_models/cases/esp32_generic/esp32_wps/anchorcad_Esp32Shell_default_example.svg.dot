@@ -1,0 +1,460 @@
+digraph default {
+	graph [rankdir=LR]
+	root_5 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_6 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nEsp32Shell&quot;; console.log(s); alert(s);" tooltip=Esp32Shell]
+	cut_case_7 [label=cut_case href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	assembled_8 [label=assembled href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	shell_9 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;shell&#x27;\)\nBoxShell&quot;; console.log(s); alert(s);" tooltip=BoxShell]
+	outer_10 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;shell&#x27;,\ &#x27;outer&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_11 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;shell&#x27;,\ &#x27;outer&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_12 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;shell&#x27;,\ &#x27;outer&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	shell_centre_13 [label=shell_centre href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;shell&#x27;,\ &#x27;shell_centre&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_14 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;shell&#x27;,\ &#x27;shell_centre&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_15 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;shell&#x27;,\ &#x27;shell_centre&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	inner_16 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;shell&#x27;,\ &#x27;inner&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_17 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;shell&#x27;,\ &#x27;inner&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_18 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;shell&#x27;,\ &#x27;inner&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	top_cutter_19 [label=top_cutter href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;top_cutter&#x27;\)\nCaseShellCutter&quot;; console.log(s); alert(s);" tooltip=CaseShellCutter]
+	cage_20 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;top_cutter&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	cutter_21 [label=cutter href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;top_cutter&#x27;,\ &#x27;cutter&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	base_cutter_22 [label=base_cutter href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;base_cutter&#x27;\)\nCaseShellCutter&quot;; console.log(s); alert(s);" tooltip=CaseShellCutter]
+	cage_23 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;base_cutter&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	cutter_24 [label=cutter href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;base_cutter&#x27;,\ &#x27;cutter&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	mount_25 [label="\('mount',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;mount&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	screw_hole_26 [label="\('screw_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\)\)\nCountersinkSelfTapHole&quot;; console.log(s); alert(s);" tooltip=CountersinkSelfTapHole]
+	screw_hole_27 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;\)\nSelfTapHole&quot;; console.log(s); alert(s);" tooltip=SelfTapHole]
+	pipe_28 [label=pipe href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;pipe&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	thru_29 [label=thru href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_30 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_31 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_32 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_33 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_34 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_35 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	tap_36 [label=tap href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_37 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_38 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_39 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_40 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_41 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_42 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	access_hole_43 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;access_hole&#x27;\)\nCountersinkAccessHole&quot;; console.log(s); alert(s);" tooltip=CountersinkAccessHole]
+	access_hole_cage_44 [label=access_hole_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;access_hole&#x27;,\ &#x27;access_hole_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	access_hole_45 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;access_hole&#x27;,\ &#x27;access_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	couter_sink_hole_46 [label=couter_sink_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\),\ &#x27;access_hole&#x27;,\ &#x27;couter_sink_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	mount_47 [label="\('mount',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;mount&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	screw_hole_48 [label="\('screw_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\)\)\nCountersinkSelfTapHole&quot;; console.log(s); alert(s);" tooltip=CountersinkSelfTapHole]
+	screw_hole_49 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;\)\nSelfTapHole&quot;; console.log(s); alert(s);" tooltip=SelfTapHole]
+	pipe_50 [label=pipe href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;pipe&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	thru_51 [label=thru href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_52 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_53 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_54 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_55 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_56 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_57 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	tap_58 [label=tap href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_59 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_60 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_61 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_62 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_63 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_64 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	access_hole_65 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;access_hole&#x27;\)\nCountersinkAccessHole&quot;; console.log(s); alert(s);" tooltip=CountersinkAccessHole]
+	access_hole_cage_66 [label=access_hole_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;access_hole&#x27;,\ &#x27;access_hole_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	access_hole_67 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;access_hole&#x27;,\ &#x27;access_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	couter_sink_hole_68 [label=couter_sink_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\),\ &#x27;access_hole&#x27;,\ &#x27;couter_sink_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	mount_69 [label="\('mount',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;mount&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	screw_hole_70 [label="\('screw_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\)\)\nCountersinkSelfTapHole&quot;; console.log(s); alert(s);" tooltip=CountersinkSelfTapHole]
+	screw_hole_71 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;\)\nSelfTapHole&quot;; console.log(s); alert(s);" tooltip=SelfTapHole]
+	pipe_72 [label=pipe href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;pipe&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	thru_73 [label=thru href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_74 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_75 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_76 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_77 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_78 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_79 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	tap_80 [label=tap href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_81 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_82 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_83 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_84 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_85 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_86 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	access_hole_87 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;access_hole&#x27;\)\nCountersinkAccessHole&quot;; console.log(s); alert(s);" tooltip=CountersinkAccessHole]
+	access_hole_cage_88 [label=access_hole_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;access_hole&#x27;,\ &#x27;access_hole_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	access_hole_89 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;access_hole&#x27;,\ &#x27;access_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	couter_sink_hole_90 [label=couter_sink_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\),\ &#x27;access_hole&#x27;,\ &#x27;couter_sink_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	mount_91 [label="\('mount',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;mount&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	screw_hole_92 [label="\('screw_hole',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\)\)\nCountersinkSelfTapHole&quot;; console.log(s); alert(s);" tooltip=CountersinkSelfTapHole]
+	screw_hole_93 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;\)\nSelfTapHole&quot;; console.log(s); alert(s);" tooltip=SelfTapHole]
+	pipe_94 [label=pipe href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;pipe&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	thru_95 [label=thru href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_96 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_97 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_98 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_99 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_100 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_101 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	tap_102 [label=tap href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_103 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_104 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_105 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_106 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_107 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_108 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;,\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	access_hole_109 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;access_hole&#x27;\)\nCountersinkAccessHole&quot;; console.log(s); alert(s);" tooltip=CountersinkAccessHole]
+	access_hole_cage_110 [label=access_hole_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;access_hole&#x27;,\ &#x27;access_hole_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	access_hole_111 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;access_hole&#x27;,\ &#x27;access_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	couter_sink_hole_112 [label=couter_sink_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\),\ &#x27;access_hole&#x27;,\ &#x27;couter_sink_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	fastener_hole_113 [label="\('fastener_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 0\)\)\nPcbMountingHole&quot;; console.log(s); alert(s);" tooltip=PcbMountingHole]
+	pcb_screw_hole_114 [label=pcb_screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 0\),\ &#x27;pcb_screw_hole&#x27;\)\nFlatHeadScrew&quot;; console.log(s); alert(s);" tooltip=FlatHeadScrew]
+	screw_cage_115 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 0\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_116 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 0\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_117 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 0\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_118 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 0\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_119 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 0\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	fastener_hole_120 [label="\('fastener_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 1\)\)\nPcbMountingHole&quot;; console.log(s); alert(s);" tooltip=PcbMountingHole]
+	pcb_screw_hole_121 [label=pcb_screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 1\),\ &#x27;pcb_screw_hole&#x27;\)\nFlatHeadScrew&quot;; console.log(s); alert(s);" tooltip=FlatHeadScrew]
+	screw_cage_122 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 1\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_123 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 1\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_124 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 1\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_125 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 1\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_126 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 1\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	fastener_hole_127 [label="\('fastener_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 2\)\)\nPcbMountingHole&quot;; console.log(s); alert(s);" tooltip=PcbMountingHole]
+	pcb_screw_hole_128 [label=pcb_screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 2\),\ &#x27;pcb_screw_hole&#x27;\)\nFlatHeadScrew&quot;; console.log(s); alert(s);" tooltip=FlatHeadScrew]
+	screw_cage_129 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 2\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_130 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 2\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_131 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 2\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_132 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 2\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_133 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 2\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	fastener_hole_134 [label="\('fastener_hole',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 3\)\)\nPcbMountingHole&quot;; console.log(s); alert(s);" tooltip=PcbMountingHole]
+	pcb_screw_hole_135 [label=pcb_screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 3\),\ &#x27;pcb_screw_hole&#x27;\)\nFlatHeadScrew&quot;; console.log(s); alert(s);" tooltip=FlatHeadScrew]
+	screw_cage_136 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 3\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_137 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 3\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_138 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 3\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_139 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 3\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_140 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ \(&#x27;fastener_hole&#x27;,\ 3\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	jack_housing_141 [label=jack_housing href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;jack_housing&#x27;\)\nDc022aHousing&quot;; console.log(s); alert(s);" tooltip=Dc022aHousing]
+	extender_142 [label=extender href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;jack_housing&#x27;,\ &#x27;extender&#x27;\)\nStadiumPrism&quot;; console.log(s); alert(s);" tooltip=StadiumPrism]
+	cage_143 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;jack_housing&#x27;,\ &#x27;extender&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stadium_144 [label=stadium href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;jack_housing&#x27;,\ &#x27;extender&#x27;,\ &#x27;stadium&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	housing_145 [label=housing href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;jack_housing&#x27;,\ &#x27;housing&#x27;\)\nDC022A&quot;; console.log(s); alert(s);" tooltip=DC022A]
+	outer_146 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;jack_housing&#x27;,\ &#x27;housing&#x27;,\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	body_147 [label=body href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;jack_housing&#x27;,\ &#x27;housing&#x27;,\ &#x27;body&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	top_access_hole_148 [label=top_access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;jack_housing&#x27;,\ &#x27;housing&#x27;,\ &#x27;top_access_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	rear_access_hole_149 [label=rear_access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;jack_housing&#x27;,\ &#x27;housing&#x27;,\ &#x27;rear_access_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	wiring_access_hole_150 [label=wiring_access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;wiring_access_hole&#x27;\)\nWiringAccessHole&quot;; console.log(s); alert(s);" tooltip=WiringAccessHole]
+	access_hole_151 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;assembled&#x27;,\ &#x27;wiring_access_hole&#x27;,\ &#x27;access_hole&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	cutter_152 [label=cutter href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;cutter&#x27;\)\nCaseShellCutter&quot;; console.log(s); alert(s);" tooltip=CaseShellCutter]
+	cage_153 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;cutter&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	cutter_154 [label=cutter href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cut_case&#x27;,\ &#x27;cutter&#x27;,\ &#x27;cutter&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	exp32_assembly_155 [label=exp32_assembly href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;\)\nExp32Assembly&quot;; console.log(s); alert(s);" tooltip=Exp32Assembly]
+	pcb_156 [label=pcb href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;pcb&#x27;\)\nPrototypePcbOutline&quot;; console.log(s); alert(s);" tooltip=PrototypePcbOutline]
+	board_157 [label=board href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;pcb&#x27;,\ &#x27;board&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_158 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;pcb&#x27;,\ &#x27;board&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_159 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;pcb&#x27;,\ &#x27;board&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	mount_hole_160 [label="\('mount_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;pcb&#x27;,\ \(&#x27;mount_hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_161 [label="\('mount_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;pcb&#x27;,\ \(&#x27;mount_hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_162 [label="\('mount_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;pcb&#x27;,\ \(&#x27;mount_hole&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_163 [label="\('mount_hole',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;pcb&#x27;,\ \(&#x27;mount_hole&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	esp32_164 [label=esp32 href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;esp32&#x27;\)\nEsp32Outline&quot;; console.log(s); alert(s);" tooltip=Esp32Outline]
+	board_165 [label=board href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;esp32&#x27;,\ &#x27;board&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_166 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;esp32&#x27;,\ &#x27;board&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_167 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;esp32&#x27;,\ &#x27;board&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	mount_hole_168 [label="\('mount_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;esp32&#x27;,\ \(&#x27;mount_hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_169 [label="\('mount_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;esp32&#x27;,\ \(&#x27;mount_hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_170 [label="\('mount_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;esp32&#x27;,\ \(&#x27;mount_hole&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_171 [label="\('mount_hole',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;esp32&#x27;,\ \(&#x27;mount_hole&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	usbC_172 [label=usbC href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;esp32&#x27;,\ &#x27;usbC&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	usbC_173 [label="\('usbC',\ 'outer'\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;esp32&#x27;,\ \(&#x27;usbC&#x27;,\ &#x27;outer&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	cpu_174 [label=cpu href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ &#x27;esp32&#x27;,\ &#x27;cpu&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	tactile_switch_175 [label="\('tactile_switch',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\)\)\nTactileSwitchTL59&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59]
+	body_176 [label=body href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\),\ &#x27;body&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	shaft_177 [label=shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\),\ &#x27;shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	lead_pos_cage_178 [label="\('lead_pos_cage',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\),\ \(&#x27;lead_pos_cage&#x27;,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	lead_179 [label="\('lead',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\),\ \(&#x27;lead&#x27;,\ 1\)\)\nTactileSwitchTL59Lead&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59Lead]
+	terminal_180 [label=terminal href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\),\ \(&#x27;lead&#x27;,\ 1\),\ &#x27;terminal&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	lead_181 [label="\('lead',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\),\ \(&#x27;lead&#x27;,\ 2\)\)\nTactileSwitchTL59Lead&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59Lead]
+	terminal_182 [label=terminal href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 0\),\ \(&#x27;lead&#x27;,\ 2\),\ &#x27;terminal&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	tactile_switch_183 [label="\('tactile_switch',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\)\)\nTactileSwitchTL59&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59]
+	body_184 [label=body href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\),\ &#x27;body&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	shaft_185 [label=shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\),\ &#x27;shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	lead_pos_cage_186 [label="\('lead_pos_cage',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\),\ \(&#x27;lead_pos_cage&#x27;,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	lead_187 [label="\('lead',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\),\ \(&#x27;lead&#x27;,\ 1\)\)\nTactileSwitchTL59Lead&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59Lead]
+	terminal_188 [label=terminal href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\),\ \(&#x27;lead&#x27;,\ 1\),\ &#x27;terminal&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	lead_189 [label="\('lead',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\),\ \(&#x27;lead&#x27;,\ 2\)\)\nTactileSwitchTL59Lead&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59Lead]
+	terminal_190 [label=terminal href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 1\),\ \(&#x27;lead&#x27;,\ 2\),\ &#x27;terminal&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	tactile_switch_191 [label="\('tactile_switch',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\)\)\nTactileSwitchTL59&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59]
+	body_192 [label=body href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\),\ &#x27;body&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	shaft_193 [label=shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\),\ &#x27;shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	lead_pos_cage_194 [label="\('lead_pos_cage',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\),\ \(&#x27;lead_pos_cage&#x27;,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	lead_195 [label="\('lead',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\),\ \(&#x27;lead&#x27;,\ 1\)\)\nTactileSwitchTL59Lead&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59Lead]
+	terminal_196 [label=terminal href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\),\ \(&#x27;lead&#x27;,\ 1\),\ &#x27;terminal&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	lead_197 [label="\('lead',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\),\ \(&#x27;lead&#x27;,\ 2\)\)\nTactileSwitchTL59Lead&quot;; console.log(s); alert(s);" tooltip=TactileSwitchTL59Lead]
+	terminal_198 [label=terminal href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;exp32_assembly&#x27;,\ \(&#x27;tactile_switch&#x27;,\ 2\),\ \(&#x27;lead&#x27;,\ 2\),\ &#x27;terminal&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	199 [label="\(\('pcb_support',\ 0\),\ False\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(\(&#x27;pcb_support&#x27;,\ 0\),\ False\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	200 [label="\(\('pcb_support',\ 2\),\ False\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(\(&#x27;pcb_support&#x27;,\ 2\),\ False\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	201 [label="\(\('pcb_support',\ 1\),\ False\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(\(&#x27;pcb_support&#x27;,\ 1\),\ False\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	202 [label="\(\('pcb_support',\ 3\),\ False\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(\(&#x27;pcb_support&#x27;,\ 3\),\ False\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	button_hole_203 [label="\('button_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;button_hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	button_hole_204 [label="\('button_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;button_hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	button_hole_205 [label="\('button_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;button_hole&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pcb_mounting_hole_206 [label="\('pcb_mounting_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 0\)\)\nPcbMountingHole&quot;; console.log(s); alert(s);" tooltip=PcbMountingHole]
+	pcb_screw_hole_207 [label=pcb_screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 0\),\ &#x27;pcb_screw_hole&#x27;\)\nFlatHeadScrew&quot;; console.log(s); alert(s);" tooltip=FlatHeadScrew]
+	screw_cage_208 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 0\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_209 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 0\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_210 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 0\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_211 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 0\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_212 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 0\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	pcb_mounting_hole_213 [label="\('pcb_mounting_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 1\)\)\nPcbMountingHole&quot;; console.log(s); alert(s);" tooltip=PcbMountingHole]
+	pcb_screw_hole_214 [label=pcb_screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 1\),\ &#x27;pcb_screw_hole&#x27;\)\nFlatHeadScrew&quot;; console.log(s); alert(s);" tooltip=FlatHeadScrew]
+	screw_cage_215 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 1\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_216 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 1\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_217 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 1\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_218 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 1\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_219 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 1\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	pcb_mounting_hole_220 [label="\('pcb_mounting_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 2\)\)\nPcbMountingHole&quot;; console.log(s); alert(s);" tooltip=PcbMountingHole]
+	pcb_screw_hole_221 [label=pcb_screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 2\),\ &#x27;pcb_screw_hole&#x27;\)\nFlatHeadScrew&quot;; console.log(s); alert(s);" tooltip=FlatHeadScrew]
+	screw_cage_222 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 2\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_223 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 2\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_224 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 2\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_225 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 2\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_226 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 2\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	pcb_mounting_hole_227 [label="\('pcb_mounting_hole',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 3\)\)\nPcbMountingHole&quot;; console.log(s); alert(s);" tooltip=PcbMountingHole]
+	pcb_screw_hole_228 [label=pcb_screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 3\),\ &#x27;pcb_screw_hole&#x27;\)\nFlatHeadScrew&quot;; console.log(s); alert(s);" tooltip=FlatHeadScrew]
+	screw_cage_229 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 3\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_230 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 3\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_231 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 3\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_232 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 3\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_233 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;pcb_mounting_hole&#x27;,\ 3\),\ &#x27;pcb_screw_hole&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	root_5 -> default_6
+	default_6 -> cut_case_7
+	cut_case_7 -> assembled_8
+	assembled_8 -> shell_9
+	shell_9 -> outer_10
+	outer_10 -> shell_11
+	outer_10 -> hull_12
+	shell_9 -> shell_centre_13
+	shell_centre_13 -> shell_14
+	shell_centre_13 -> hull_15
+	shell_9 -> inner_16
+	inner_16 -> shell_17
+	inner_16 -> hull_18
+	assembled_8 -> top_cutter_19
+	top_cutter_19 -> cage_20
+	top_cutter_19 -> cutter_21
+	assembled_8 -> base_cutter_22
+	base_cutter_22 -> cage_23
+	base_cutter_22 -> cutter_24
+	assembled_8 -> mount_25
+	assembled_8 -> screw_hole_26
+	screw_hole_26 -> screw_hole_27
+	screw_hole_27 -> pipe_28
+	screw_hole_27 -> thru_29
+	thru_29 -> outer_30
+	outer_30 -> pie_cage_31
+	outer_30 -> pie_32
+	thru_29 -> inner_33
+	inner_33 -> pie_cage_34
+	inner_33 -> pie_35
+	screw_hole_27 -> tap_36
+	tap_36 -> outer_37
+	outer_37 -> pie_cage_38
+	outer_37 -> pie_39
+	tap_36 -> inner_40
+	inner_40 -> pie_cage_41
+	inner_40 -> pie_42
+	screw_hole_26 -> access_hole_43
+	access_hole_43 -> access_hole_cage_44
+	access_hole_43 -> access_hole_45
+	access_hole_43 -> couter_sink_hole_46
+	assembled_8 -> mount_47
+	assembled_8 -> screw_hole_48
+	screw_hole_48 -> screw_hole_49
+	screw_hole_49 -> pipe_50
+	screw_hole_49 -> thru_51
+	thru_51 -> outer_52
+	outer_52 -> pie_cage_53
+	outer_52 -> pie_54
+	thru_51 -> inner_55
+	inner_55 -> pie_cage_56
+	inner_55 -> pie_57
+	screw_hole_49 -> tap_58
+	tap_58 -> outer_59
+	outer_59 -> pie_cage_60
+	outer_59 -> pie_61
+	tap_58 -> inner_62
+	inner_62 -> pie_cage_63
+	inner_62 -> pie_64
+	screw_hole_48 -> access_hole_65
+	access_hole_65 -> access_hole_cage_66
+	access_hole_65 -> access_hole_67
+	access_hole_65 -> couter_sink_hole_68
+	assembled_8 -> mount_69
+	assembled_8 -> screw_hole_70
+	screw_hole_70 -> screw_hole_71
+	screw_hole_71 -> pipe_72
+	screw_hole_71 -> thru_73
+	thru_73 -> outer_74
+	outer_74 -> pie_cage_75
+	outer_74 -> pie_76
+	thru_73 -> inner_77
+	inner_77 -> pie_cage_78
+	inner_77 -> pie_79
+	screw_hole_71 -> tap_80
+	tap_80 -> outer_81
+	outer_81 -> pie_cage_82
+	outer_81 -> pie_83
+	tap_80 -> inner_84
+	inner_84 -> pie_cage_85
+	inner_84 -> pie_86
+	screw_hole_70 -> access_hole_87
+	access_hole_87 -> access_hole_cage_88
+	access_hole_87 -> access_hole_89
+	access_hole_87 -> couter_sink_hole_90
+	assembled_8 -> mount_91
+	assembled_8 -> screw_hole_92
+	screw_hole_92 -> screw_hole_93
+	screw_hole_93 -> pipe_94
+	screw_hole_93 -> thru_95
+	thru_95 -> outer_96
+	outer_96 -> pie_cage_97
+	outer_96 -> pie_98
+	thru_95 -> inner_99
+	inner_99 -> pie_cage_100
+	inner_99 -> pie_101
+	screw_hole_93 -> tap_102
+	tap_102 -> outer_103
+	outer_103 -> pie_cage_104
+	outer_103 -> pie_105
+	tap_102 -> inner_106
+	inner_106 -> pie_cage_107
+	inner_106 -> pie_108
+	screw_hole_92 -> access_hole_109
+	access_hole_109 -> access_hole_cage_110
+	access_hole_109 -> access_hole_111
+	access_hole_109 -> couter_sink_hole_112
+	assembled_8 -> fastener_hole_113
+	fastener_hole_113 -> pcb_screw_hole_114
+	pcb_screw_hole_114 -> screw_cage_115
+	pcb_screw_hole_114 -> tap_shaft_116
+	pcb_screw_hole_114 -> thru_shaft_117
+	pcb_screw_hole_114 -> access_hole_118
+	pcb_screw_hole_114 -> screw_hole_119
+	assembled_8 -> fastener_hole_120
+	fastener_hole_120 -> pcb_screw_hole_121
+	pcb_screw_hole_121 -> screw_cage_122
+	pcb_screw_hole_121 -> tap_shaft_123
+	pcb_screw_hole_121 -> thru_shaft_124
+	pcb_screw_hole_121 -> access_hole_125
+	pcb_screw_hole_121 -> screw_hole_126
+	assembled_8 -> fastener_hole_127
+	fastener_hole_127 -> pcb_screw_hole_128
+	pcb_screw_hole_128 -> screw_cage_129
+	pcb_screw_hole_128 -> tap_shaft_130
+	pcb_screw_hole_128 -> thru_shaft_131
+	pcb_screw_hole_128 -> access_hole_132
+	pcb_screw_hole_128 -> screw_hole_133
+	assembled_8 -> fastener_hole_134
+	fastener_hole_134 -> pcb_screw_hole_135
+	pcb_screw_hole_135 -> screw_cage_136
+	pcb_screw_hole_135 -> tap_shaft_137
+	pcb_screw_hole_135 -> thru_shaft_138
+	pcb_screw_hole_135 -> access_hole_139
+	pcb_screw_hole_135 -> screw_hole_140
+	assembled_8 -> jack_housing_141
+	jack_housing_141 -> extender_142
+	extender_142 -> cage_143
+	extender_142 -> stadium_144
+	jack_housing_141 -> housing_145
+	housing_145 -> outer_146
+	housing_145 -> body_147
+	housing_145 -> top_access_hole_148
+	housing_145 -> rear_access_hole_149
+	assembled_8 -> wiring_access_hole_150
+	wiring_access_hole_150 -> access_hole_151
+	cut_case_7 -> cutter_152
+	cutter_152 -> cage_153
+	cutter_152 -> cutter_154
+	default_6 -> exp32_assembly_155
+	exp32_assembly_155 -> pcb_156
+	pcb_156 -> board_157
+	board_157 -> shell_158
+	board_157 -> hull_159
+	pcb_156 -> mount_hole_160
+	pcb_156 -> mount_hole_161
+	pcb_156 -> mount_hole_162
+	pcb_156 -> mount_hole_163
+	exp32_assembly_155 -> esp32_164
+	esp32_164 -> board_165
+	board_165 -> shell_166
+	board_165 -> hull_167
+	esp32_164 -> mount_hole_168
+	esp32_164 -> mount_hole_169
+	esp32_164 -> mount_hole_170
+	esp32_164 -> mount_hole_171
+	esp32_164 -> usbC_172
+	esp32_164 -> usbC_173
+	esp32_164 -> cpu_174
+	exp32_assembly_155 -> tactile_switch_175
+	tactile_switch_175 -> body_176
+	tactile_switch_175 -> shaft_177
+	tactile_switch_175 -> lead_pos_cage_178
+	tactile_switch_175 -> lead_179
+	lead_179 -> terminal_180
+	tactile_switch_175 -> lead_181
+	lead_181 -> terminal_182
+	exp32_assembly_155 -> tactile_switch_183
+	tactile_switch_183 -> body_184
+	tactile_switch_183 -> shaft_185
+	tactile_switch_183 -> lead_pos_cage_186
+	tactile_switch_183 -> lead_187
+	lead_187 -> terminal_188
+	tactile_switch_183 -> lead_189
+	lead_189 -> terminal_190
+	exp32_assembly_155 -> tactile_switch_191
+	tactile_switch_191 -> body_192
+	tactile_switch_191 -> shaft_193
+	tactile_switch_191 -> lead_pos_cage_194
+	tactile_switch_191 -> lead_195
+	lead_195 -> terminal_196
+	tactile_switch_191 -> lead_197
+	lead_197 -> terminal_198
+	default_6 -> 199
+	default_6 -> 200
+	default_6 -> 201
+	default_6 -> 202
+	default_6 -> button_hole_203
+	default_6 -> button_hole_204
+	default_6 -> button_hole_205
+	default_6 -> pcb_mounting_hole_206
+	pcb_mounting_hole_206 -> pcb_screw_hole_207
+	pcb_screw_hole_207 -> screw_cage_208
+	pcb_screw_hole_207 -> tap_shaft_209
+	pcb_screw_hole_207 -> thru_shaft_210
+	pcb_screw_hole_207 -> access_hole_211
+	pcb_screw_hole_207 -> screw_hole_212
+	default_6 -> pcb_mounting_hole_213
+	pcb_mounting_hole_213 -> pcb_screw_hole_214
+	pcb_screw_hole_214 -> screw_cage_215
+	pcb_screw_hole_214 -> tap_shaft_216
+	pcb_screw_hole_214 -> thru_shaft_217
+	pcb_screw_hole_214 -> access_hole_218
+	pcb_screw_hole_214 -> screw_hole_219
+	default_6 -> pcb_mounting_hole_220
+	pcb_mounting_hole_220 -> pcb_screw_hole_221
+	pcb_screw_hole_221 -> screw_cage_222
+	pcb_screw_hole_221 -> tap_shaft_223
+	pcb_screw_hole_221 -> thru_shaft_224
+	pcb_screw_hole_221 -> access_hole_225
+	pcb_screw_hole_221 -> screw_hole_226
+	default_6 -> pcb_mounting_hole_227
+	pcb_mounting_hole_227 -> pcb_screw_hole_228
+	pcb_screw_hole_228 -> screw_cage_229
+	pcb_screw_hole_228 -> tap_shaft_230
+	pcb_screw_hole_228 -> thru_shaft_231
+	pcb_screw_hole_228 -> access_hole_232
+	pcb_screw_hole_228 -> screw_hole_233
+}

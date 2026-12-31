@@ -1,0 +1,108 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nFanHousing&quot;; console.log(s); alert(s);" tooltip=FanHousing]
+	housing_3 [label=housing href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	fan_4 [label=fan href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;fan&#x27;\)\nFanModel&quot;; console.log(s); alert(s);" tooltip=FanModel]
+	cage_5 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;fan&#x27;,\ &#x27;cage&#x27;\)\nHoleLocations&quot;; console.log(s); alert(s);" tooltip=HoleLocations]
+	mount_screw_locator_6 [label=mount_screw_locator href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;fan&#x27;,\ &#x27;cage&#x27;,\ &#x27;mount_screw_locator&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	fan_7 [label=fan href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;fan&#x27;,\ &#x27;fan&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_8 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;fan&#x27;,\ &#x27;fan&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_9 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;fan&#x27;,\ &#x27;fan&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_10 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;fan&#x27;,\ &#x27;fan&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_11 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;fan&#x27;,\ &#x27;fan&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_12 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;fan&#x27;,\ &#x27;fan&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_13 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;fan&#x27;,\ &#x27;fan&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	motor_case_14 [label=motor_case href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;fan&#x27;,\ &#x27;motor_case&#x27;\)\nPolyConical&quot;; console.log(s); alert(s);" tooltip=PolyConical]
+	poly_cone_15 [label=poly_cone href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;fan&#x27;,\ &#x27;motor_case&#x27;,\ &#x27;poly_cone&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	rotor_plate_16 [label=rotor_plate href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;fan&#x27;,\ &#x27;rotor_plate&#x27;\)\nFanRotorPlate&quot;; console.log(s); alert(s);" tooltip=FanRotorPlate]
+	plate_17 [label=plate href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;fan&#x27;,\ &#x27;rotor_plate&#x27;,\ &#x27;plate&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	base_plate_18 [label=base_plate href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;base_plate&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_19 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;base_plate&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_20 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;housing&#x27;,\ &#x27;base_plate&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	cage_21 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;\)\nFanModel&quot;; console.log(s); alert(s);" tooltip=FanModel]
+	cage_22 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;,\ &#x27;cage&#x27;\)\nHoleLocations&quot;; console.log(s); alert(s);" tooltip=HoleLocations]
+	mount_screw_locator_23 [label=mount_screw_locator href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;,\ &#x27;cage&#x27;,\ &#x27;mount_screw_locator&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	fan_24 [label=fan href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;,\ &#x27;fan&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_25 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;,\ &#x27;fan&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_26 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;,\ &#x27;fan&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_27 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;,\ &#x27;fan&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_28 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;,\ &#x27;fan&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_29 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;,\ &#x27;fan&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_30 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;,\ &#x27;fan&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	motor_case_31 [label=motor_case href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;,\ &#x27;motor_case&#x27;\)\nPolyConical&quot;; console.log(s); alert(s);" tooltip=PolyConical]
+	poly_cone_32 [label=poly_cone href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;,\ &#x27;motor_case&#x27;,\ &#x27;poly_cone&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	rotor_plate_33 [label=rotor_plate href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;,\ &#x27;rotor_plate&#x27;\)\nFanRotorPlate&quot;; console.log(s); alert(s);" tooltip=FanRotorPlate]
+	plate_34 [label=plate href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;,\ &#x27;rotor_plate&#x27;,\ &#x27;plate&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	screw_hole_35 [label="\('screw_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	screw_head_36 [label="\('screw_head',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_head&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	screw_hole_37 [label="\('screw_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	screw_head_38 [label="\('screw_head',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_head&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	screw_hole_39 [label="\('screw_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_hole&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	screw_head_40 [label="\('screw_head',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_head&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	screw_hole_41 [label="\('screw_hole',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_hole&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	screw_head_42 [label="\('screw_head',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_head&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	screw_hole_43 [label="\('screw_hole',\ 4\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_hole&#x27;,\ 4\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	screw_head_44 [label="\('screw_head',\ 4\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_head&#x27;,\ 4\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	cable_hole_vertical_45 [label=cable_hole_vertical href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cable_hole_vertical&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	cable_channel_46 [label=cable_channel href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cable_channel&#x27;\)\nBoxCylinder&quot;; console.log(s); alert(s);" tooltip=BoxCylinder]
+	cage_47 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cable_channel&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	box_cylinder_48 [label=box_cylinder href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cable_channel&#x27;,\ &#x27;box_cylinder&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	cylinder_49 [label=cylinder href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cable_channel&#x27;,\ &#x27;cylinder&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_screw_50 [label="\('mount_screw',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;mount_screw&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_screw_51 [label="\('mount_screw',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;mount_screw&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_screw_52 [label="\('mount_screw',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;mount_screw&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_screw_53 [label="\('mount_screw',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;mount_screw&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_1 -> default_2
+	default_2 -> housing_3
+	housing_3 -> fan_4
+	fan_4 -> cage_5
+	cage_5 -> mount_screw_locator_6
+	fan_4 -> fan_7
+	fan_7 -> outer_8
+	outer_8 -> pie_cage_9
+	outer_8 -> pie_10
+	fan_7 -> inner_11
+	inner_11 -> pie_cage_12
+	inner_11 -> pie_13
+	fan_4 -> motor_case_14
+	motor_case_14 -> poly_cone_15
+	fan_4 -> rotor_plate_16
+	rotor_plate_16 -> plate_17
+	housing_3 -> base_plate_18
+	base_plate_18 -> shell_19
+	base_plate_18 -> hull_20
+	default_2 -> cage_21
+	cage_21 -> cage_22
+	cage_22 -> mount_screw_locator_23
+	cage_21 -> fan_24
+	fan_24 -> outer_25
+	outer_25 -> pie_cage_26
+	outer_25 -> pie_27
+	fan_24 -> inner_28
+	inner_28 -> pie_cage_29
+	inner_28 -> pie_30
+	cage_21 -> motor_case_31
+	motor_case_31 -> poly_cone_32
+	cage_21 -> rotor_plate_33
+	rotor_plate_33 -> plate_34
+	default_2 -> screw_hole_35
+	default_2 -> screw_head_36
+	default_2 -> screw_hole_37
+	default_2 -> screw_head_38
+	default_2 -> screw_hole_39
+	default_2 -> screw_head_40
+	default_2 -> screw_hole_41
+	default_2 -> screw_head_42
+	default_2 -> screw_hole_43
+	default_2 -> screw_head_44
+	default_2 -> cable_hole_vertical_45
+	default_2 -> cable_channel_46
+	cable_channel_46 -> cage_47
+	cable_channel_46 -> box_cylinder_48
+	cable_channel_46 -> cylinder_49
+	default_2 -> mount_screw_50
+	default_2 -> mount_screw_51
+	default_2 -> mount_screw_52
+	default_2 -> mount_screw_53
+}

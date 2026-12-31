@@ -1,0 +1,22 @@
+digraph default {
+	graph [rankdir=LR]
+	root_357 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_358 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nHotAirHolderPoleMount&quot;; console.log(s); alert(s);" tooltip=HotAirHolderPoleMount]
+	mount_359 [label=mount href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mount&#x27;\)\nBoxCylinder&quot;; console.log(s); alert(s);" tooltip=BoxCylinder]
+	cage_360 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mount&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	box_cylinder_361 [label=box_cylinder href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mount&#x27;,\ &#x27;box_cylinder&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	cylinder_362 [label=cylinder href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mount&#x27;,\ &#x27;cylinder&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_holes_363 [label=mount_holes href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mount_holes&#x27;\)\nHotAirHolderPoleMountHoles&quot;; console.log(s); alert(s);" tooltip=HotAirHolderPoleMountHoles]
+	pole_hole_364 [label=pole_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mount_holes&#x27;,\ &#x27;pole_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pole_screw_365 [label=pole_screw href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mount_holes&#x27;,\ &#x27;pole_screw&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pole_screw_access_366 [label=pole_screw_access href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mount_holes&#x27;,\ &#x27;pole_screw_access&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_357 -> default_358
+	default_358 -> mount_359
+	mount_359 -> cage_360
+	mount_359 -> box_cylinder_361
+	mount_359 -> cylinder_362
+	default_358 -> mount_holes_363
+	mount_holes_363 -> pole_hole_364
+	mount_holes_363 -> pole_screw_365
+	mount_holes_363 -> pole_screw_access_366
+}

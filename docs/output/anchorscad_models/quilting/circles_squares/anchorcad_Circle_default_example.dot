@@ -1,0 +1,9 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    outer_circle_3 [label="outer_circle"];
+    inner_circle_4 [label="inner_circle"];
+    root_1 -> default_2;
+    default_2 -> outer_circle_3;
+    default_2 -> inner_circle_4;
+}

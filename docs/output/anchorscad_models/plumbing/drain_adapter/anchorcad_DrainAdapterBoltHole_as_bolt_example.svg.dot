@@ -1,0 +1,10 @@
+digraph as_bolt {
+	graph [rankdir=LR]
+	root_77 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	as_bolt_78 [label=as_bolt href="javascript:s=&quot;\(&#x27;as_bolt&#x27;,\)\nDrainAdapterBoltHole&quot;; console.log(s); alert(s);" tooltip=DrainAdapterBoltHole]
+	bolt_hole_79 [label=bolt_hole href="javascript:s=&quot;\(&#x27;as_bolt&#x27;,\ &#x27;bolt_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	nut_80 [label=nut href="javascript:s=&quot;\(&#x27;as_bolt&#x27;,\ &#x27;nut&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_77 -> as_bolt_78
+	as_bolt_78 -> bolt_hole_79
+	as_bolt_78 -> nut_80
+}

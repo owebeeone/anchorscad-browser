@@ -1,0 +1,22 @@
+digraph default {
+	graph [rankdir=LR]
+	root_125 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_126 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nHookSpacer&quot;; console.log(s); alert(s);" tooltip=HookSpacer]
+	spacer_127 [label=spacer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;spacer&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	cavity_128 [label=cavity href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cavity&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_129 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cavity&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_130 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cavity&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	base_mount_hole_131 [label="\('base_mount_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;base_mount_hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	base_mount_hole_132 [label="\('base_mount_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;base_mount_hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_133 [label="\('mount_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;mount_hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_134 [label="\('mount_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;mount_hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_125 -> default_126
+	default_126 -> spacer_127
+	default_126 -> cavity_128
+	cavity_128 -> shell_129
+	cavity_128 -> hull_130
+	default_126 -> base_mount_hole_131
+	default_126 -> base_mount_hole_132
+	default_126 -> mount_hole_133
+	default_126 -> mount_hole_134
+}

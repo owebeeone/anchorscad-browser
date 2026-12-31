@@ -21,7 +21,7 @@
         </head>
         <body>
             <h1>Datatree Injected Fields for Header</h1>
-            <p>A standard PCB header<br/>Args:<br/>    w: Length of prism sides. Overrides parameter r<br/>    taper_l: The height of the extrusion.<br/>    fn: The number of facets to use for the extrusion.<br/>    base_h: The height of the extrusion.<br/>    base_twist: The twist of the extrusion in degrees.<br/>    base_slices: The number of slices to use for the extrusion if twist is applied.<br/>    base_scale: The scale of the extrusion in X and Y.<br/>    base_path_fn: The number of facets to use for the extrusion.<br/>    base_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>Other args:<br/>    pitch, solder_side_l, pins_x, pins_y, l, base_w, base_c</p>
+            <p>A standard PCB header<br/>Args:<br/>    plastic_material: Material of the base<br/>    metal_material: Material of the pins<br/>    plastic_colour: Colour of the base<br/>    metal_colour: Colour of the pins<br/>    w: Length of prism sides. Overrides parameter r<br/>    taper_l: The height of the extrusion.<br/>    fn: The number of facets to use for the extrusion.<br/>    base_h: The height of the extrusion.<br/>    base_twist: The twist of the extrusion in degrees.<br/>    base_slices: The number of slices to use for the extrusion if twist is applied.<br/>    base_scale: The scale of the extrusion in X and Y.<br/>    base_path_fn: The number of facets to use for the extrusion.<br/>    base_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    base_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    base_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    base_profile: Open path of (signed offset, height).<br/>    base_profile_fn: Sampling resolution for the profile.<br/>Other args:<br/>    pitch, solder_side_l, pins_x, pins_y, l, base_w, base_c</p>
             <table>
                 <thead>
                     <tr>
@@ -38,6 +38,40 @@
                     <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
                 </tr>
                 
+                <tr>
+                    <td>base_cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>base_cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
                 <tr>
                     <td>base_h</td>
                     <td>h</td>
@@ -66,6 +100,40 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>base_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>base_profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
                 </tr>
                 </table>
@@ -272,7 +340,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>side_l</td>
-                    <td><a href='<function regular_polygon at 0x00000154C95E8900>'>regular_polygon</a></td>
+                    <td><a href='<function regular_polygon at 0x10e9e9620>'>regular_polygon</a></td>
                 </tr>
                 </table>
                         </td>
@@ -288,7 +356,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>side_l</td>
-                    <td><a href='<function regular_polygon at 0x00000154C95E8900>'>regular_polygon</a></td>
+                    <td><a href='<function regular_polygon at 0x10e9e9620>'>regular_polygon</a></td>
                 </tr>
                 </table>
                         </td>

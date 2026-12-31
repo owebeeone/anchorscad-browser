@@ -1,0 +1,14 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nBasicToyBox&quot;; console.log(s); alert(s);" tooltip=BasicToyBox]
+	box_3 [label=box href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;box&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_4 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;box&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_5 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;box&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	text_6 [label=text href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;text&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_1 -> default_2
+	default_2 -> box_3
+	box_3 -> shell_4
+	box_3 -> hull_5
+	default_2 -> text_6
+}

@@ -1,0 +1,19 @@
+digraph default {
+    root_14 [label="root"];
+    default_15 [label="default"];
+    cylinder_16 [label="\('cylinder',\ 0\)"];
+    cylinder_17 [label="\('cylinder',\ 1\)"];
+    cylinder_18 [label="\('cylinder',\ 2\)"];
+    cylinder_19 [label="\('cylinder',\ 3\)"];
+    cylinder_20 [label="\('cylinder',\ 4\)"];
+    cylinder_21 [label="\('cylinder',\ 5\)"];
+    bbox_22 [label="bbox"];
+    root_14 -> default_15;
+    default_15 -> cylinder_16;
+    default_15 -> cylinder_17;
+    default_15 -> cylinder_18;
+    default_15 -> cylinder_19;
+    default_15 -> cylinder_20;
+    default_15 -> cylinder_21;
+    default_15 -> bbox_22;
+}

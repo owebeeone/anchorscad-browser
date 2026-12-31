@@ -1,0 +1,104 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nFootMount&quot;; console.log(s); alert(s);" tooltip=FootMount]
+	mount_3 [label=mount href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mount&#x27;\)\nTrapezoidPrism&quot;; console.log(s); alert(s);" tooltip=TrapezoidPrism]
+	prism_4 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;mount&#x27;,\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	tnut_5 [label=tnut href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut&#x27;\)\nTnutM8&quot;; console.log(s); alert(s);" tooltip=TnutM8]
+	tnut_6 [label=tnut href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut&#x27;,\ &#x27;tnut&#x27;\)\nTnut&quot;; console.log(s); alert(s);" tooltip=Tnut]
+	cage_7 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut&#x27;,\ &#x27;tnut&#x27;,\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	flat_8 [label=flat href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut&#x27;,\ &#x27;tnut&#x27;,\ &#x27;flat&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	bevel_9 [label=bevel href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut&#x27;,\ &#x27;tnut&#x27;,\ &#x27;bevel&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	shaft_10 [label=shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut&#x27;,\ &#x27;tnut&#x27;,\ &#x27;shaft&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	shaft_extension_11 [label=shaft_extension href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut&#x27;,\ &#x27;tnut&#x27;,\ &#x27;shaft_extension&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	wing_12 [label="\('wing',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut&#x27;,\ &#x27;tnut&#x27;,\ \(&#x27;wing&#x27;,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	wing_13 [label="\('wing',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut&#x27;,\ &#x27;tnut&#x27;,\ \(&#x27;wing&#x27;,\ 1\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	wing_14 [label="\('wing',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut&#x27;,\ &#x27;tnut&#x27;,\ \(&#x27;wing&#x27;,\ 2\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	wing_15 [label="\('wing',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut&#x27;,\ &#x27;tnut&#x27;,\ \(&#x27;wing&#x27;,\ 3\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	screw_left_16 [label="\('screw_left',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 0\)\)\nCountersunkScrew&quot;; console.log(s); alert(s);" tooltip=CountersunkScrew]
+	screw_cage_17 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 0\),\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_18 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 0\),\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_19 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 0\),\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_20 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 0\),\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_21 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 0\),\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	screw_right_22 [label="\('screw_right',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 0\)\)\nCountersunkScrew&quot;; console.log(s); alert(s);" tooltip=CountersunkScrew]
+	screw_cage_23 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 0\),\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_24 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 0\),\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_25 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 0\),\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_26 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 0\),\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_27 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 0\),\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	screw_left_28 [label="\('screw_left',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 1\)\)\nCountersunkScrew&quot;; console.log(s); alert(s);" tooltip=CountersunkScrew]
+	screw_cage_29 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 1\),\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_30 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 1\),\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_31 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 1\),\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_32 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 1\),\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_33 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 1\),\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	screw_right_34 [label="\('screw_right',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 1\)\)\nCountersunkScrew&quot;; console.log(s); alert(s);" tooltip=CountersunkScrew]
+	screw_cage_35 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 1\),\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_36 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 1\),\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_37 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 1\),\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_38 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 1\),\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_39 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 1\),\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	screw_left_40 [label="\('screw_left',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 2\)\)\nCountersunkScrew&quot;; console.log(s); alert(s);" tooltip=CountersunkScrew]
+	screw_cage_41 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 2\),\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_42 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 2\),\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_43 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 2\),\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_44 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 2\),\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_45 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_left&#x27;,\ 2\),\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	screw_right_46 [label="\('screw_right',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 2\)\)\nCountersunkScrew&quot;; console.log(s); alert(s);" tooltip=CountersunkScrew]
+	screw_cage_47 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 2\),\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_48 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 2\),\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_49 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 2\),\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_50 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 2\),\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_51 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;screw_right&#x27;,\ 2\),\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	root_1 -> default_2
+	default_2 -> mount_3
+	mount_3 -> prism_4
+	default_2 -> tnut_5
+	tnut_5 -> tnut_6
+	tnut_6 -> cage_7
+	tnut_6 -> flat_8
+	tnut_6 -> bevel_9
+	tnut_6 -> shaft_10
+	tnut_6 -> shaft_extension_11
+	tnut_6 -> wing_12
+	tnut_6 -> wing_13
+	tnut_6 -> wing_14
+	tnut_6 -> wing_15
+	default_2 -> screw_left_16
+	screw_left_16 -> screw_cage_17
+	screw_left_16 -> tap_shaft_18
+	screw_left_16 -> thru_shaft_19
+	screw_left_16 -> access_hole_20
+	screw_left_16 -> screw_hole_21
+	default_2 -> screw_right_22
+	screw_right_22 -> screw_cage_23
+	screw_right_22 -> tap_shaft_24
+	screw_right_22 -> thru_shaft_25
+	screw_right_22 -> access_hole_26
+	screw_right_22 -> screw_hole_27
+	default_2 -> screw_left_28
+	screw_left_28 -> screw_cage_29
+	screw_left_28 -> tap_shaft_30
+	screw_left_28 -> thru_shaft_31
+	screw_left_28 -> access_hole_32
+	screw_left_28 -> screw_hole_33
+	default_2 -> screw_right_34
+	screw_right_34 -> screw_cage_35
+	screw_right_34 -> tap_shaft_36
+	screw_right_34 -> thru_shaft_37
+	screw_right_34 -> access_hole_38
+	screw_right_34 -> screw_hole_39
+	default_2 -> screw_left_40
+	screw_left_40 -> screw_cage_41
+	screw_left_40 -> tap_shaft_42
+	screw_left_40 -> thru_shaft_43
+	screw_left_40 -> access_hole_44
+	screw_left_40 -> screw_hole_45
+	default_2 -> screw_right_46
+	screw_right_46 -> screw_cage_47
+	screw_right_46 -> tap_shaft_48
+	screw_right_46 -> thru_shaft_49
+	screw_right_46 -> access_hole_50
+	screw_right_46 -> screw_hole_51
+}

@@ -1,0 +1,10 @@
+digraph bevelled_profile {
+	graph [rankdir=LR]
+	root_1377 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	bevelled_profile_1378 [label=bevelled_profile href="javascript:s=&quot;\(&#x27;bevelled_profile&#x27;,\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_1379 [label=shell href="javascript:s=&quot;\(&#x27;bevelled_profile&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_1380 [label=hull href="javascript:s=&quot;\(&#x27;bevelled_profile&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_1377 -> bevelled_profile_1378
+	bevelled_profile_1378 -> shell_1379
+	bevelled_profile_1378 -> hull_1380
+}

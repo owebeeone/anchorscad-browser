@@ -1,0 +1,60 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nBoltCover&quot;; console.log(s); alert(s);" tooltip=BoltCover]
+	cover_3 [label=cover href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cover&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	base_cover_hole_4 [label=base_cover_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;base_cover_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	lower_recess_5 [label=lower_recess href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lower_recess&#x27;\)\nBoltHeadRecess&quot;; console.log(s); alert(s);" tooltip=BoltHeadRecess]
+	bolt_head_6 [label="\('bolt_head',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lower_recess&#x27;,\ \(&#x27;bolt_head&#x27;,\ 0\)\)\nRegularPrism&quot;; console.log(s); alert(s);" tooltip=RegularPrism]
+	prism_7 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lower_recess&#x27;,\ \(&#x27;bolt_head&#x27;,\ 0\),\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	bolt_head_8 [label="\('bolt_head',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lower_recess&#x27;,\ \(&#x27;bolt_head&#x27;,\ 1\)\)\nRegularPrism&quot;; console.log(s); alert(s);" tooltip=RegularPrism]
+	prism_9 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lower_recess&#x27;,\ \(&#x27;bolt_head&#x27;,\ 1\),\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	bolt_head_10 [label="\('bolt_head',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lower_recess&#x27;,\ \(&#x27;bolt_head&#x27;,\ 2\)\)\nRegularPrism&quot;; console.log(s); alert(s);" tooltip=RegularPrism]
+	prism_11 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lower_recess&#x27;,\ \(&#x27;bolt_head&#x27;,\ 2\),\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	upper_recess_12 [label=upper_recess href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;upper_recess&#x27;\)\nBoltHeadRecess&quot;; console.log(s); alert(s);" tooltip=BoltHeadRecess]
+	bolt_head_13 [label="\('bolt_head',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;upper_recess&#x27;,\ \(&#x27;bolt_head&#x27;,\ 0\)\)\nRegularPrism&quot;; console.log(s); alert(s);" tooltip=RegularPrism]
+	prism_14 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;upper_recess&#x27;,\ \(&#x27;bolt_head&#x27;,\ 0\),\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	bolt_head_15 [label="\('bolt_head',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;upper_recess&#x27;,\ \(&#x27;bolt_head&#x27;,\ 1\)\)\nRegularPrism&quot;; console.log(s); alert(s);" tooltip=RegularPrism]
+	prism_16 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;upper_recess&#x27;,\ \(&#x27;bolt_head&#x27;,\ 1\),\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	bolt_head_17 [label="\('bolt_head',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;upper_recess&#x27;,\ \(&#x27;bolt_head&#x27;,\ 2\)\)\nRegularPrism&quot;; console.log(s); alert(s);" tooltip=RegularPrism]
+	prism_18 [label=prism href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;upper_recess&#x27;,\ \(&#x27;bolt_head&#x27;,\ 2\),\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	hat_19 [label=hat href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hat&#x27;\)\nBoltCoverHat&quot;; console.log(s); alert(s);" tooltip=BoltCoverHat]
+	hat_20 [label=hat href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hat&#x27;,\ &#x27;hat&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	tie_21 [label="\('tie',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hat&#x27;,\ \(&#x27;tie&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	tie_22 [label="\('tie',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hat&#x27;,\ \(&#x27;tie&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	tie_23 [label="\('tie',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hat&#x27;,\ \(&#x27;tie&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	tie_24 [label="\('tie',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hat&#x27;,\ \(&#x27;tie&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	tie_25 [label="\('tie',\ 4\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hat&#x27;,\ \(&#x27;tie&#x27;,\ 4\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	tie_26 [label="\('tie',\ 5\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hat&#x27;,\ \(&#x27;tie&#x27;,\ 5\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	tie_27 [label="\('tie',\ 6\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hat&#x27;,\ \(&#x27;tie&#x27;,\ 6\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	tie_28 [label="\('tie',\ 7\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hat&#x27;,\ \(&#x27;tie&#x27;,\ 7\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	tie_29 [label="\('tie',\ 8\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hat&#x27;,\ \(&#x27;tie&#x27;,\ 8\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_1 -> default_2
+	default_2 -> cover_3
+	default_2 -> base_cover_hole_4
+	default_2 -> lower_recess_5
+	lower_recess_5 -> bolt_head_6
+	bolt_head_6 -> prism_7
+	lower_recess_5 -> bolt_head_8
+	bolt_head_8 -> prism_9
+	lower_recess_5 -> bolt_head_10
+	bolt_head_10 -> prism_11
+	default_2 -> upper_recess_12
+	upper_recess_12 -> bolt_head_13
+	bolt_head_13 -> prism_14
+	upper_recess_12 -> bolt_head_15
+	bolt_head_15 -> prism_16
+	upper_recess_12 -> bolt_head_17
+	bolt_head_17 -> prism_18
+	default_2 -> hat_19
+	hat_19 -> hat_20
+	hat_19 -> tie_21
+	hat_19 -> tie_22
+	hat_19 -> tie_23
+	hat_19 -> tie_24
+	hat_19 -> tie_25
+	hat_19 -> tie_26
+	hat_19 -> tie_27
+	hat_19 -> tie_28
+	hat_19 -> tie_29
+}

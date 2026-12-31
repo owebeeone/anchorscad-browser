@@ -1,0 +1,33 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    outer_pipe_3 [label="outer_pipe"];
+    outer_4 [label="outer"];
+    pie_cage_5 [label="pie_cage"];
+    pie_6 [label="pie"];
+    inner_7 [label="inner"];
+    pie_cage_8 [label="pie_cage"];
+    pie_9 [label="pie"];
+    inner_pipe_10 [label="inner_pipe"];
+    outer_11 [label="outer"];
+    pie_cage_12 [label="pie_cage"];
+    pie_13 [label="pie"];
+    inner_14 [label="inner"];
+    pie_cage_15 [label="pie_cage"];
+    pie_16 [label="pie"];
+    root_1 -> default_2;
+    default_2 -> outer_pipe_3;
+    outer_pipe_3 -> outer_4;
+    outer_4 -> pie_cage_5;
+    outer_4 -> pie_6;
+    outer_pipe_3 -> inner_7;
+    inner_7 -> pie_cage_8;
+    inner_7 -> pie_9;
+    default_2 -> inner_pipe_10;
+    inner_pipe_10 -> outer_11;
+    outer_11 -> pie_cage_12;
+    outer_11 -> pie_13;
+    inner_pipe_10 -> inner_14;
+    inner_14 -> pie_cage_15;
+    inner_14 -> pie_16;
+}

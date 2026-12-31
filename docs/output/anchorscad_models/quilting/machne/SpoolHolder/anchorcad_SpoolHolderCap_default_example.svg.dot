@@ -1,0 +1,18 @@
+digraph default {
+	graph [rankdir=LR]
+	root_10 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_11 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nSpoolHolderCap&quot;; console.log(s); alert(s);" tooltip=SpoolHolderCap]
+	shaft_cage_12 [label=shaft_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;shaft_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	washer_13 [label=washer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;washer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	washer_hole_14 [label=washer_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;washer_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	stem_15 [label=stem href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	top_hole_16 [label=top_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;top_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	slicer_17 [label=slicer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;slicer&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	root_10 -> default_11
+	default_11 -> shaft_cage_12
+	default_11 -> washer_13
+	default_11 -> washer_hole_14
+	default_11 -> stem_15
+	default_11 -> top_hole_16
+	default_11 -> slicer_17
+}

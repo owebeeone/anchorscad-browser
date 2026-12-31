@@ -1,0 +1,24 @@
+digraph default {
+	graph [rankdir=LR]
+	root_64 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_65 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nUsbCReceptacle&quot;; console.log(s); alert(s);" tooltip=UsbCReceptacle]
+	shell_66 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;shell&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	outside_67 [label=outside href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;shell&#x27;,\ &#x27;outside&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	inside_68 [label=inside href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;shell&#x27;,\ &#x27;inside&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	tongue_69 [label=tongue href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tongue&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	contacts_70 [label=contacts href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;contacts&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	leg_71 [label="\('leg',\ \-1,\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;leg&#x27;,\ \-1,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	leg_72 [label="\('leg',\ \-1,\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;leg&#x27;,\ \-1,\ 1\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	leg_73 [label="\('leg',\ 1,\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;leg&#x27;,\ 1,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	leg_74 [label="\('leg',\ 1,\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;leg&#x27;,\ 1,\ 1\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	root_64 -> default_65
+	default_65 -> shell_66
+	shell_66 -> outside_67
+	shell_66 -> inside_68
+	default_65 -> tongue_69
+	default_65 -> contacts_70
+	default_65 -> leg_71
+	default_65 -> leg_72
+	default_65 -> leg_73
+	default_65 -> leg_74
+}

@@ -1,0 +1,9 @@
+digraph default {
+    root_1540 [label="root"];
+    default_1541 [label="default"];
+    outer_1542 [label="outer"];
+    inner_1543 [label="inner"];
+    root_1540 -> default_1541;
+    default_1541 -> outer_1542;
+    default_1541 -> inner_1543;
+}

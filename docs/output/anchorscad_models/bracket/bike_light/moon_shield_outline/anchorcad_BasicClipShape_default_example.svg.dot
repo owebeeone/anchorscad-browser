@@ -1,0 +1,46 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nBasicClipShape&quot;; console.log(s); alert(s);" tooltip=BasicClipShape]
+	clip_with_hole_3 [label=clip_with_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;clip_with_hole&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	clip_4 [label=clip href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;clip_with_hole&#x27;,\ &#x27;clip&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	cap_hole_5 [label="\('cap_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;clip_with_hole&#x27;,\ \(&#x27;cap_hole&#x27;,\ 0\)\)\nSphericalCap&quot;; console.log(s); alert(s);" tooltip=SphericalCap]
+	cage_6 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;clip_with_hole&#x27;,\ \(&#x27;cap_hole&#x27;,\ 0\),\ &#x27;cage&#x27;\)\nSphere&quot;; console.log(s); alert(s);" tooltip=Sphere]
+	cap_7 [label=cap href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;clip_with_hole&#x27;,\ \(&#x27;cap_hole&#x27;,\ 0\),\ &#x27;cap&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	cap_hole_8 [label="\('cap_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;clip_with_hole&#x27;,\ \(&#x27;cap_hole&#x27;,\ 1\)\)\nSphericalCap&quot;; console.log(s); alert(s);" tooltip=SphericalCap]
+	cage_9 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;clip_with_hole&#x27;,\ \(&#x27;cap_hole&#x27;,\ 1\),\ &#x27;cage&#x27;\)\nSphere&quot;; console.log(s); alert(s);" tooltip=Sphere]
+	cap_10 [label=cap href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;clip_with_hole&#x27;,\ \(&#x27;cap_hole&#x27;,\ 1\),\ &#x27;cap&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	cap_hole_11 [label="\('cap_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;clip_with_hole&#x27;,\ \(&#x27;cap_hole&#x27;,\ 2\)\)\nSphericalCap&quot;; console.log(s); alert(s);" tooltip=SphericalCap]
+	cage_12 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;clip_with_hole&#x27;,\ \(&#x27;cap_hole&#x27;,\ 2\),\ &#x27;cage&#x27;\)\nSphere&quot;; console.log(s); alert(s);" tooltip=Sphere]
+	cap_13 [label=cap href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;clip_with_hole&#x27;,\ \(&#x27;cap_hole&#x27;,\ 2\),\ &#x27;cap&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	cap_solid_14 [label="\('cap_solid',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cap_solid&#x27;,\ 0\)\)\nSphericalCap&quot;; console.log(s); alert(s);" tooltip=SphericalCap]
+	cage_15 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cap_solid&#x27;,\ 0\),\ &#x27;cage&#x27;\)\nSphere&quot;; console.log(s); alert(s);" tooltip=Sphere]
+	cap_16 [label=cap href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cap_solid&#x27;,\ 0\),\ &#x27;cap&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	cap_solid_17 [label="\('cap_solid',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cap_solid&#x27;,\ 1\)\)\nSphericalCap&quot;; console.log(s); alert(s);" tooltip=SphericalCap]
+	cage_18 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cap_solid&#x27;,\ 1\),\ &#x27;cage&#x27;\)\nSphere&quot;; console.log(s); alert(s);" tooltip=Sphere]
+	cap_19 [label=cap href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cap_solid&#x27;,\ 1\),\ &#x27;cap&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	cap_solid_20 [label="\('cap_solid',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cap_solid&#x27;,\ 2\)\)\nSphericalCap&quot;; console.log(s); alert(s);" tooltip=SphericalCap]
+	cage_21 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cap_solid&#x27;,\ 2\),\ &#x27;cage&#x27;\)\nSphere&quot;; console.log(s); alert(s);" tooltip=Sphere]
+	cap_22 [label=cap href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;cap_solid&#x27;,\ 2\),\ &#x27;cap&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	root_1 -> default_2
+	default_2 -> clip_with_hole_3
+	clip_with_hole_3 -> clip_4
+	clip_with_hole_3 -> cap_hole_5
+	cap_hole_5 -> cage_6
+	cap_hole_5 -> cap_7
+	clip_with_hole_3 -> cap_hole_8
+	cap_hole_8 -> cage_9
+	cap_hole_8 -> cap_10
+	clip_with_hole_3 -> cap_hole_11
+	cap_hole_11 -> cage_12
+	cap_hole_11 -> cap_13
+	default_2 -> cap_solid_14
+	cap_solid_14 -> cage_15
+	cap_solid_14 -> cap_16
+	default_2 -> cap_solid_17
+	cap_solid_17 -> cage_18
+	cap_solid_17 -> cap_19
+	default_2 -> cap_solid_20
+	cap_solid_20 -> cage_21
+	cap_solid_20 -> cap_22
+}

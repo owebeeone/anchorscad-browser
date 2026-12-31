@@ -1,0 +1,13 @@
+digraph default {
+    root_183 [label="root"];
+    default_184 [label="default"];
+    lens_185 [label="lens"];
+    strip_outline_186 [label="strip_outline"];
+    strip_outline_187 [label="strip_outline"];
+    strip_outline_188 [label="strip_outline"];
+    root_183 -> default_184;
+    default_184 -> lens_185;
+    lens_185 -> strip_outline_186;
+    default_184 -> strip_outline_187;
+    strip_outline_187 -> strip_outline_188;
+}

@@ -1,0 +1,46 @@
+digraph back_tnut {
+	graph [rankdir=LR]
+	root_55 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	back_tnut_56 [label=back_tnut href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\)\nSluiceBracketBlock&quot;; console.log(s); alert(s);" tooltip=SluiceBracketBlock]
+	cage_57 [label=cage href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	extrusion_58 [label=extrusion href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;extrusion&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	brace_59 [label=brace href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;brace&#x27;\)\nAngleExtrusion&quot;; console.log(s); alert(s);" tooltip=AngleExtrusion]
+	extrusion_60 [label=extrusion href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;brace&#x27;,\ &#x27;extrusion&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	61 [label="tnut\-back" href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;tnut\-back&#x27;\)\nTnut&quot;; console.log(s); alert(s);" tooltip=Tnut]
+	cage_62 [label=cage href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;tnut\-back&#x27;,\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	flat_63 [label=flat href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;tnut\-back&#x27;,\ &#x27;flat&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	bevel_64 [label=bevel href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;tnut\-back&#x27;,\ &#x27;bevel&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	shaft_65 [label=shaft href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;tnut\-back&#x27;,\ &#x27;shaft&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	shaft_extension_66 [label=shaft_extension href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;tnut\-back&#x27;,\ &#x27;shaft_extension&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	wing_67 [label="\('wing',\ 0\)" href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;tnut\-back&#x27;,\ \(&#x27;wing&#x27;,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	wing_68 [label="\('wing',\ 1\)" href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;tnut\-back&#x27;,\ \(&#x27;wing&#x27;,\ 1\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	wing_69 [label="\('wing',\ 2\)" href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;tnut\-back&#x27;,\ \(&#x27;wing&#x27;,\ 2\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	wing_70 [label="\('wing',\ 3\)" href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;tnut\-back&#x27;,\ \(&#x27;wing&#x27;,\ 3\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	screw_71 [label=screw href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;screw&#x27;\)\nCountersunkScrew&quot;; console.log(s); alert(s);" tooltip=CountersunkScrew]
+	screw_cage_72 [label=screw_cage href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;screw&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_73 [label=tap_shaft href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;screw&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_74 [label=thru_shaft href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;screw&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_75 [label=access_hole href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;screw&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_76 [label=screw_hole href="javascript:s=&quot;\(&#x27;back_tnut&#x27;,\ &#x27;screw&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	root_55 -> back_tnut_56
+	back_tnut_56 -> cage_57
+	back_tnut_56 -> extrusion_58
+	back_tnut_56 -> brace_59
+	brace_59 -> extrusion_60
+	back_tnut_56 -> 61
+	61 -> cage_62
+	61 -> flat_63
+	61 -> bevel_64
+	61 -> shaft_65
+	61 -> shaft_extension_66
+	61 -> wing_67
+	61 -> wing_68
+	61 -> wing_69
+	61 -> wing_70
+	back_tnut_56 -> screw_71
+	screw_71 -> screw_cage_72
+	screw_71 -> tap_shaft_73
+	screw_71 -> thru_shaft_74
+	screw_71 -> access_hole_75
+	screw_71 -> screw_hole_76
+}

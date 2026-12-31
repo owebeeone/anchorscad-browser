@@ -1,0 +1,15 @@
+digraph label {
+    root_31 [label="root"];
+    label_32 [label="label"];
+    cage_33 [label="cage"];
+    plate_34 [label="plate"];
+    shell_35 [label="shell"];
+    hull_36 [label="hull"];
+    label_37 [label="label"];
+    root_31 -> label_32;
+    label_32 -> cage_33;
+    label_32 -> plate_34;
+    plate_34 -> shell_35;
+    plate_34 -> hull_36;
+    label_32 -> label_37;
+}

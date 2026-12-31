@@ -1,0 +1,50 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nDrainAdapter&quot;; console.log(s); alert(s);" tooltip=DrainAdapter]
+	outer_3 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outer&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_4 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outer&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_5 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outer&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_6 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outer&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_7 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outer&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_8 [label=pie_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outer&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_9 [label=pie href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outer&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	tab_10 [label="\('tab',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tab&#x27;,\ 0\)\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	tab_11 [label=tab href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tab&#x27;,\ 0\),\ &#x27;tab&#x27;\)\nDrainAdapterTab&quot;; console.log(s); alert(s);" tooltip=DrainAdapterTab]
+	extrusion_12 [label=extrusion href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tab&#x27;,\ 0\),\ &#x27;tab&#x27;,\ &#x27;extrusion&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	bolt_13 [label=bolt href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tab&#x27;,\ 0\),\ &#x27;bolt&#x27;\)\nDrainAdapterBoltHole&quot;; console.log(s); alert(s);" tooltip=DrainAdapterBoltHole]
+	bolt_hole_14 [label=bolt_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tab&#x27;,\ 0\),\ &#x27;bolt&#x27;,\ &#x27;bolt_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	nut_15 [label=nut href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tab&#x27;,\ 0\),\ &#x27;bolt&#x27;,\ &#x27;nut&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	tab_16 [label="\('tab',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tab&#x27;,\ 1\)\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	tab_17 [label=tab href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tab&#x27;,\ 1\),\ &#x27;tab&#x27;\)\nDrainAdapterTab&quot;; console.log(s); alert(s);" tooltip=DrainAdapterTab]
+	extrusion_18 [label=extrusion href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tab&#x27;,\ 1\),\ &#x27;tab&#x27;,\ &#x27;extrusion&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	bolt_19 [label=bolt href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tab&#x27;,\ 1\),\ &#x27;bolt&#x27;\)\nDrainAdapterBoltHole&quot;; console.log(s); alert(s);" tooltip=DrainAdapterBoltHole]
+	bolt_hole_20 [label=bolt_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tab&#x27;,\ 1\),\ &#x27;bolt&#x27;,\ &#x27;bolt_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	nut_21 [label=nut href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;tab&#x27;,\ 1\),\ &#x27;bolt&#x27;,\ &#x27;nut&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	port_22 [label=port href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;port&#x27;\)\nDrainAdapterPort&quot;; console.log(s); alert(s);" tooltip=DrainAdapterPort]
+	port_23 [label=port href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;port&#x27;,\ &#x27;port&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	port_hole_24 [label=port_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;port&#x27;,\ &#x27;port_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_1 -> default_2
+	default_2 -> outer_3
+	outer_3 -> outer_4
+	outer_4 -> pie_cage_5
+	outer_4 -> pie_6
+	outer_3 -> inner_7
+	inner_7 -> pie_cage_8
+	inner_7 -> pie_9
+	default_2 -> tab_10
+	tab_10 -> tab_11
+	tab_11 -> extrusion_12
+	tab_10 -> bolt_13
+	bolt_13 -> bolt_hole_14
+	bolt_13 -> nut_15
+	default_2 -> tab_16
+	tab_16 -> tab_17
+	tab_17 -> extrusion_18
+	tab_16 -> bolt_19
+	bolt_19 -> bolt_hole_20
+	bolt_19 -> nut_21
+	default_2 -> port_22
+	port_22 -> port_23
+	port_22 -> port_hole_24
+}

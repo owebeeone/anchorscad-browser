@@ -1,0 +1,21 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    left_3 [label="left"];
+    extrusion_4 [label="extrusion"];
+    right_5 [label="right"];
+    extrusion_6 [label="extrusion"];
+    slit_left_7 [label="\('slit_left',\ 0\)"];
+    slit_right_8 [label="\('slit_right',\ 0\)"];
+    slit_left_9 [label="\('slit_left',\ 1\)"];
+    slit_right_10 [label="\('slit_right',\ 1\)"];
+    root_1 -> default_2;
+    default_2 -> left_3;
+    left_3 -> extrusion_4;
+    default_2 -> right_5;
+    right_5 -> extrusion_6;
+    default_2 -> slit_left_7;
+    default_2 -> slit_right_8;
+    default_2 -> slit_left_9;
+    default_2 -> slit_right_10;
+}

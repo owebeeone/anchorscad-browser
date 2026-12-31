@@ -1,0 +1,855 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for MoonShieldClip</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for MoonShieldClip</h1>
+            <p>    A moon shield clip.<br/>    <br/>Args:<br/>    clip_h: The depth of the clip.<br/>    clip_n: The number of caps.<br/>    clip_path_h: The height of the path.<br/>    clip_path_d: The depth of the clip.<br/>    clip_path_base_w: The width of the clip at the base.<br/>    clip_path_outer_w: The width at the outer part.<br/>    clip_path_curvature: Relative spline curvature.<br/>    clip_path_outer_lower_w: The width at the lower part.<br/>    clip_path_lower_h: The height of the lower curve<br/>    clip_path_lower_curvature: Relative spline curvature.<br/>    clip_path_separation: The separation between upper and lower.<br/>    clip_path_end_d: The depth of the end.<br/>    clip_path_end_h: The height of the end.<br/>    clip_path_end_w: The width of the end.<br/>    clip_twist: The twist of the extrusion in degrees.<br/>    clip_slices: The number of slices to use for the extrusion if twist is applied.<br/>    clip_scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    clip_path_fn: The number of facets to use for the extrusion.<br/>    clip_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    clip_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    clip_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    clip_profile: Open path of (signed offset, height).<br/>    clip_profile_fn: Sampling resolution for the profile.<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    outline_cage_size: cage represents the moon shield light primary body.<br/>    outline_mount_boss_x_offset: The offset of the centre of the boss from the edge of the cage.<br/>    outline_mount_boss_r: The radius of the boss.<br/>    outline_mount_boss_h: The height of the boss.<br/>    outline_rib_size: The size of the rib.<br/>    outline_rib_separation: The separation of the ribs centres.<br/>    outline_rib_boss_offset: The offset between the ribs and boss.<br/>    outline_epsilon: An epsilon value for tearing suppression.<br/>    epsilon: The epsilon for the clip.<br/>    screw_head_depth_factor: None<br/>Other args:<br/>    outline_hide_cage, screw_size_name, screw_include_thru_shaft, screw_include_tap_shaft, screw_as_solid, screw_tap_shaft_dia_delta, screw_shaft_taper_length, screw_shaft_dims, screw_head_dims, screw_head_sink_factor, screw_hide_cage, screw_shaft_hide_cage</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>clip_cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_n</td>
+                    <td>n</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                <tr>
+                    <td>clip_path_base_w</td>
+                    <td>path_base_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_path_curvature</td>
+                    <td>path_curvature</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>curvature</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_path_d</td>
+                    <td>path_d</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>d</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_path_end_d</td>
+                    <td>path_end_d</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>end_d</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_path_end_h</td>
+                    <td>path_end_h</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>end_h</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_path_end_w</td>
+                    <td>path_end_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>end_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_path_h</td>
+                    <td>path_h</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_path_lower_curvature</td>
+                    <td>path_lower_curvature</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lower_curvature</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_path_lower_h</td>
+                    <td>path_lower_h</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lower_h</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_path_outer_lower_w</td>
+                    <td>path_outer_lower_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outer_lower_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_path_outer_w</td>
+                    <td>path_outer_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outer_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_path_separation</td>
+                    <td>path_separation</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>separation</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipPath'>'>BasicClipPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_scale</td>
+                    <td>scale</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_slices</td>
+                    <td>slices</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_twist</td>
+                    <td>twist</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.spherical_cap.SphericalCap'>'>SphericalCap</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Sphere'>'>Sphere</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.MoonShieldOutline'>'>MoonShieldOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.spherical_cap.SphericalCap'>'>SphericalCap</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Sphere'>'>Sphere</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.MoonShieldOutline'>'>MoonShieldOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.BasicClipShape'>'>BasicClipShape</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.spherical_cap.SphericalCap'>'>SphericalCap</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Sphere'>'>Sphere</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.MoonShieldOutline'>'>MoonShieldOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_cage_size</td>
+                    <td>cage_size</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.MoonShieldOutline'>'>MoonShieldOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Box'>'>Box</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_epsilon</td>
+                    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.MoonShieldOutline'>'>MoonShieldOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outline_hide_cage</td>
+                    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.MoonShieldOutline'>'>MoonShieldOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10d1eae80>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_mount_boss_h</td>
+                    <td>mount_boss_h</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.MoonShieldOutline'>'>MoonShieldOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_mount_boss_r</td>
+                    <td>mount_boss_r</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.MoonShieldOutline'>'>MoonShieldOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_mount_boss_x_offset</td>
+                    <td>mount_boss_x_offset</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.MoonShieldOutline'>'>MoonShieldOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outline_rib_boss_offset</td>
+                    <td>rib_boss_offset</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.MoonShieldOutline'>'>MoonShieldOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outline_rib_separation</td>
+                    <td>rib_separation</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.MoonShieldOutline'>'>MoonShieldOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outline_rib_size</td>
+                    <td>rib_size</td>
+                    <td><a href='<class 'anchorscad_models.bracket.bike_light.moon_shield_outline.MoonShieldOutline'>'>MoonShieldOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Box'>'>Box</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_access_hole_depth</td>
+                    <td>access_hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_as_solid</td>
+                    <td>as_solid</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_head_depth_factor</td>
+                    <td>head_depth_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_head_dims</td>
+                    <td>head_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_head_sink_factor</td>
+                    <td>head_sink_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_hide_cage</td>
+                    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10d1eae80>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_include_thru_shaft</td>
+                    <td>include_thru_shaft</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_dims</td>
+                    <td>shaft_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_hide_cage</td>
+                    <td>shaft_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10d1eae80>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_shaft_overall_length</td>
+                    <td>shaft_overall_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_taper_length</td>
+                    <td>shaft_taper_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_thru_length</td>
+                    <td>shaft_thru_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_size_name</td>
+                    <td>size_name</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_tap_shaft_dia_delta</td>
+                    <td>tap_shaft_dia_delta</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

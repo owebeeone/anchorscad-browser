@@ -1,0 +1,38 @@
+digraph example9_cutter {
+	graph [rankdir=LR]
+	root_1219 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	example9_cutter_1220 [label=example9_cutter href="javascript:s=&quot;\(&#x27;example9_cutter&#x27;,\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	1221 [label="'l2',\ 0\.5,\ 0,\ post=rotX\(45\)" href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\)\nAnnotatedCoordinates&quot;; console.log(s); alert(s);" tooltip=AnnotatedCoordinates]
+	coords_1222 [label=coords href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;coords&#x27;\)\nCoordinates&quot;; console.log(s); alert(s);" tooltip=Coordinates]
+	origin_1223 [label=origin href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;coords&#x27;,\ &#x27;origin&#x27;\)\nCoordinatesCage&quot;; console.log(s); alert(s);" tooltip=CoordinatesCage]
+	x_arrow_1224 [label=x_arrow href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_1225 [label=stem href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_1226 [label=head href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;coords&#x27;,\ &#x27;x_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	y_arrow_1227 [label=y_arrow href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_1228 [label=stem href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_1229 [label=head href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;coords&#x27;,\ &#x27;y_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	z_arrow_1230 [label=z_arrow href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;\)\nArrow&quot;; console.log(s); alert(s);" tooltip=Arrow]
+	stem_1231 [label=stem href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;stem&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	head_1232 [label=head href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;coords&#x27;,\ &#x27;z_arrow&#x27;,\ &#x27;head&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	x_1233 [label=x href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;x&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	y_1234 [label=y href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;y&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	z_1235 [label=z href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;z&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	label_1236 [label=label href="javascript:s=&quot;\(&quot;&#x27;l2&#x27;,\ 0\.5,\ 0,\ post=rotX\(45\)&quot;,\ &#x27;label&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_1219 -> example9_cutter_1220
+	root_1219 -> 1221
+	1221 -> coords_1222
+	coords_1222 -> origin_1223
+	coords_1222 -> x_arrow_1224
+	x_arrow_1224 -> stem_1225
+	x_arrow_1224 -> head_1226
+	coords_1222 -> y_arrow_1227
+	y_arrow_1227 -> stem_1228
+	y_arrow_1227 -> head_1229
+	coords_1222 -> z_arrow_1230
+	z_arrow_1230 -> stem_1231
+	z_arrow_1230 -> head_1232
+	1221 -> x_1233
+	1221 -> y_1234
+	1221 -> z_1235
+	1221 -> label_1236
+}

@@ -1,0 +1,11 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    cage_3 [label="cage"];
+    rhs_4 [label="rhs"];
+    lhs_5 [label="lhs"];
+    root_1 -> default_2;
+    default_2 -> cage_3;
+    default_2 -> rhs_4;
+    default_2 -> lhs_5;
+}

@@ -1,0 +1,26 @@
+digraph large {
+	graph [rankdir=LR]
+	root_91 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	large_92 [label=large href="javascript:s=&quot;\(&#x27;large&#x27;,\)\nMagnetHookWandEnd&quot;; console.log(s); alert(s);" tooltip=MagnetHookWandEnd]
+	hook_93 [label=hook href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;hook&#x27;\)\nMagnetHook&quot;; console.log(s); alert(s);" tooltip=MagnetHook]
+	hook_94 [label=hook href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;hook&#x27;,\ &#x27;hook&#x27;\)\nRegularPrism&quot;; console.log(s); alert(s);" tooltip=RegularPrism]
+	prism_95 [label=prism href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;hook&#x27;,\ &#x27;hook&#x27;,\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	96 [label="hook\-top" href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;hook&#x27;,\ &#x27;hook\-top&#x27;\)\nRegularPrism&quot;; console.log(s); alert(s);" tooltip=RegularPrism]
+	prism_97 [label=prism href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;hook&#x27;,\ &#x27;hook\-top&#x27;,\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	cavity_98 [label=cavity href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;hook&#x27;,\ &#x27;cavity&#x27;\)\nMagnetCavity&quot;; console.log(s); alert(s);" tooltip=MagnetCavity]
+	magnet_99 [label=magnet href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;hook&#x27;,\ &#x27;cavity&#x27;,\ &#x27;magnet&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	string_100 [label=string href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;hook&#x27;,\ &#x27;cavity&#x27;,\ &#x27;string&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	hole_101 [label=hole href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;hook&#x27;,\ &#x27;cavity&#x27;,\ &#x27;hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	wedge_102 [label=wedge href="javascript:s=&quot;\(&#x27;large&#x27;,\ &#x27;wedge&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	root_91 -> large_92
+	large_92 -> hook_93
+	hook_93 -> hook_94
+	hook_94 -> prism_95
+	hook_93 -> 96
+	96 -> prism_97
+	hook_93 -> cavity_98
+	cavity_98 -> magnet_99
+	cavity_98 -> string_100
+	cavity_98 -> hole_101
+	large_92 -> wedge_102
+}

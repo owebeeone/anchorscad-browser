@@ -1,0 +1,8 @@
+digraph example9 {
+	graph [rankdir=LR]
+	root_1216 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	example9_1217 [label=example9 href="javascript:s=&quot;\(&#x27;example9&#x27;,\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	clip_1218 [label=clip href="javascript:s=&quot;\(&#x27;example9&#x27;,\ &#x27;clip&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_1216 -> example9_1217
+	example9_1217 -> clip_1218
+}

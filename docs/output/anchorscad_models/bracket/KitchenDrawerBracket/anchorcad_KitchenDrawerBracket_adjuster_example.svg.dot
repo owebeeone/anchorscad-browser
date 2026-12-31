@@ -1,0 +1,14 @@
+digraph adjuster {
+	graph [rankdir=LR]
+	root_195 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	adjuster_196 [label=adjuster href="javascript:s=&quot;\(&#x27;adjuster&#x27;,\)\nKitchenDrawerBracket&quot;; console.log(s); alert(s);" tooltip=KitchenDrawerBracket]
+	adjuster_197 [label=adjuster href="javascript:s=&quot;\(&#x27;adjuster&#x27;,\ &#x27;adjuster&#x27;\)\nKitchenDrawerSideAdjuster&quot;; console.log(s); alert(s);" tooltip=KitchenDrawerSideAdjuster]
+	inner_198 [label=inner href="javascript:s=&quot;\(&#x27;adjuster&#x27;,\ &#x27;adjuster&#x27;,\ &#x27;inner&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	outer_199 [label=outer href="javascript:s=&quot;\(&#x27;adjuster&#x27;,\ &#x27;adjuster&#x27;,\ &#x27;outer&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	blade_hole_200 [label=blade_hole href="javascript:s=&quot;\(&#x27;adjuster&#x27;,\ &#x27;adjuster&#x27;,\ &#x27;blade_hole&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	root_195 -> adjuster_196
+	adjuster_196 -> adjuster_197
+	adjuster_197 -> inner_198
+	adjuster_197 -> outer_199
+	adjuster_197 -> blade_hole_200
+}

@@ -1,0 +1,27 @@
+digraph lower_side {
+    root_32 [label="root"];
+    lower_side_33 [label="lower_side"];
+    hook_34 [label="hook"];
+    prism_35 [label="prism"];
+    36 [label="hook\-top"];
+    prism_37 [label="prism"];
+    cavity_38 [label="cavity"];
+    magnet_39 [label="magnet"];
+    string_40 [label="string"];
+    hole_41 [label="hole"];
+    cutter_42 [label="cutter"];
+    dovetail_cage_43 [label="dovetail_cage"];
+    front_44 [label="front"];
+    root_32 -> lower_side_33;
+    lower_side_33 -> hook_34;
+    hook_34 -> prism_35;
+    lower_side_33 -> 36;
+    36 -> prism_37;
+    lower_side_33 -> cavity_38;
+    cavity_38 -> magnet_39;
+    cavity_38 -> string_40;
+    cavity_38 -> hole_41;
+    lower_side_33 -> cutter_42;
+    cutter_42 -> dovetail_cage_43;
+    cutter_42 -> front_44;
+}

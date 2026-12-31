@@ -1,0 +1,44 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1547 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_1548 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nPowerAdapterHousing&quot;; console.log(s); alert(s);" tooltip=PowerAdapterHousing]
+	jack_masked_1549 [label=jack_masked href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_masked&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	jack_1550 [label=jack href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_masked&#x27;,\ &#x27;jack&#x27;\)\nDc022aHousing&quot;; console.log(s); alert(s);" tooltip=Dc022aHousing]
+	extender_1551 [label=extender href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_masked&#x27;,\ &#x27;jack&#x27;,\ &#x27;extender&#x27;\)\nStadiumPrism&quot;; console.log(s); alert(s);" tooltip=StadiumPrism]
+	cage_1552 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_masked&#x27;,\ &#x27;jack&#x27;,\ &#x27;extender&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	stadium_1553 [label=stadium href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_masked&#x27;,\ &#x27;jack&#x27;,\ &#x27;extender&#x27;,\ &#x27;stadium&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	housing_1554 [label=housing href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_masked&#x27;,\ &#x27;jack&#x27;,\ &#x27;housing&#x27;\)\nDC022A&quot;; console.log(s); alert(s);" tooltip=DC022A]
+	outer_1555 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_masked&#x27;,\ &#x27;jack&#x27;,\ &#x27;housing&#x27;,\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	body_1556 [label=body href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_masked&#x27;,\ &#x27;jack&#x27;,\ &#x27;housing&#x27;,\ &#x27;body&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	top_access_hole_1557 [label=top_access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_masked&#x27;,\ &#x27;jack&#x27;,\ &#x27;housing&#x27;,\ &#x27;top_access_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	rear_access_hole_1558 [label=rear_access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_masked&#x27;,\ &#x27;jack&#x27;,\ &#x27;housing&#x27;,\ &#x27;rear_access_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	shell_cage_1559 [label=shell_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_masked&#x27;,\ &#x27;shell_cage&#x27;\)\nFibreOpticLampShell&quot;; console.log(s); alert(s);" tooltip=FibreOpticLampShell]
+	outer_1560 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_masked&#x27;,\ &#x27;shell_cage&#x27;,\ &#x27;outer&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_1561 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_masked&#x27;,\ &#x27;shell_cage&#x27;,\ &#x27;inner&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	cutter_1562 [label=cutter href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_masked&#x27;,\ &#x27;cutter&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	jack_hole_1563 [label=jack_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_hole&#x27;\)\nDC022A&quot;; console.log(s); alert(s);" tooltip=DC022A]
+	outer_1564 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_hole&#x27;,\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	body_1565 [label=body href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_hole&#x27;,\ &#x27;body&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	top_access_hole_1566 [label=top_access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_hole&#x27;,\ &#x27;top_access_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	rear_access_hole_1567 [label=rear_access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;jack_hole&#x27;,\ &#x27;rear_access_hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_1547 -> default_1548
+	default_1548 -> jack_masked_1549
+	jack_masked_1549 -> jack_1550
+	jack_1550 -> extender_1551
+	extender_1551 -> cage_1552
+	extender_1551 -> stadium_1553
+	jack_1550 -> housing_1554
+	housing_1554 -> outer_1555
+	housing_1554 -> body_1556
+	housing_1554 -> top_access_hole_1557
+	housing_1554 -> rear_access_hole_1558
+	jack_masked_1549 -> shell_cage_1559
+	shell_cage_1559 -> outer_1560
+	shell_cage_1559 -> inner_1561
+	jack_masked_1549 -> cutter_1562
+	default_1548 -> jack_hole_1563
+	jack_hole_1563 -> outer_1564
+	jack_hole_1563 -> body_1565
+	jack_hole_1563 -> top_access_hole_1566
+	jack_hole_1563 -> rear_access_hole_1567
+}

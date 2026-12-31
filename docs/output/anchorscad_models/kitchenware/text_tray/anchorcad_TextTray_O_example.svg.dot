@@ -1,0 +1,10 @@
+digraph O {
+	graph [rankdir=LR]
+	root_17 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	O_18 [label=O href="javascript:s=&quot;\(&#x27;O&#x27;,\)\nTextTray&quot;; console.log(s); alert(s);" tooltip=TextTray]
+	base_19 [label=base href="javascript:s=&quot;\(&#x27;O&#x27;,\ &#x27;base&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	inner_20 [label=inner href="javascript:s=&quot;\(&#x27;O&#x27;,\ &#x27;inner&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_17 -> O_18
+	O_18 -> base_19
+	O_18 -> inner_20
+}

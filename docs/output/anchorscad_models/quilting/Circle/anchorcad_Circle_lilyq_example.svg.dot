@@ -1,0 +1,8 @@
+digraph lilyq {
+	graph [rankdir=LR]
+	root_4 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	lilyq_5 [label=lilyq href="javascript:s=&quot;\(&#x27;lilyq&#x27;,\)\nCircle&quot;; console.log(s); alert(s);" tooltip=Circle]
+	circle_6 [label=circle href="javascript:s=&quot;\(&#x27;lilyq&#x27;,\ &#x27;circle&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_4 -> lilyq_5
+	lilyq_5 -> circle_6
+}

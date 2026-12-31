@@ -1,0 +1,29 @@
+digraph default {
+    root_40 [label="root"];
+    default_41 [label="default"];
+    block_42 [label="\('block',\ 1\)"];
+    pin_43 [label="\('pin',\ 1\)"];
+    tip_44 [label="\('tip',\ 1\)"];
+    tail_45 [label="\('tail',\ 1\)"];
+    block_46 [label="\('block',\ 2\)"];
+    pin_47 [label="\('pin',\ 2\)"];
+    tip_48 [label="\('tip',\ 2\)"];
+    tail_49 [label="\('tail',\ 2\)"];
+    block_50 [label="\('block',\ 3\)"];
+    pin_51 [label="\('pin',\ 3\)"];
+    tip_52 [label="\('tip',\ 3\)"];
+    tail_53 [label="\('tail',\ 3\)"];
+    root_40 -> default_41;
+    default_41 -> block_42;
+    default_41 -> pin_43;
+    default_41 -> tip_44;
+    default_41 -> tail_45;
+    default_41 -> block_46;
+    default_41 -> pin_47;
+    default_41 -> tip_48;
+    default_41 -> tail_49;
+    default_41 -> block_50;
+    default_41 -> pin_51;
+    default_41 -> tip_52;
+    default_41 -> tail_53;
+}

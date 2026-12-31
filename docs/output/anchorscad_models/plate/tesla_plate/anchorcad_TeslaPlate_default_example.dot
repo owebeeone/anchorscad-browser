@@ -1,0 +1,15 @@
+digraph default {
+    root_27 [label="root"];
+    default_28 [label="default"];
+    plate_29 [label="plate"];
+    shell_30 [label="shell"];
+    hull_31 [label="hull"];
+    logo_32 [label="logo"];
+    extrusion_33 [label="extrusion"];
+    root_27 -> default_28;
+    default_28 -> plate_29;
+    plate_29 -> shell_30;
+    plate_29 -> hull_31;
+    default_28 -> logo_32;
+    logo_32 -> extrusion_33;
+}

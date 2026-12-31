@@ -1,0 +1,10 @@
+digraph default {
+	graph [rankdir=LR]
+	root_60 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_61 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nRadioModule&quot;; console.log(s); alert(s);" tooltip=RadioModule]
+	board_62 [label=board href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;board&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	can_63 [label=can href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;can&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	root_60 -> default_61
+	default_61 -> board_62
+	default_61 -> can_63
+}

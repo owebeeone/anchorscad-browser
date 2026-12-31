@@ -1,0 +1,34 @@
+digraph slot5 {
+	graph [rankdir=LR]
+	root_37 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	slot5_38 [label=slot5 href="javascript:s=&quot;\(&#x27;slot5&#x27;,\)\nFlatSpool&quot;; console.log(s); alert(s);" tooltip=FlatSpool]
+	left_39 [label=left href="javascript:s=&quot;\(&#x27;slot5&#x27;,\ &#x27;left&#x27;\)\nFlatSpoolBasicShape&quot;; console.log(s); alert(s);" tooltip=FlatSpoolBasicShape]
+	extrusion_40 [label=extrusion href="javascript:s=&quot;\(&#x27;slot5&#x27;,\ &#x27;left&#x27;,\ &#x27;extrusion&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	right_41 [label=right href="javascript:s=&quot;\(&#x27;slot5&#x27;,\ &#x27;right&#x27;\)\nFlatSpoolBasicShape&quot;; console.log(s); alert(s);" tooltip=FlatSpoolBasicShape]
+	extrusion_42 [label=extrusion href="javascript:s=&quot;\(&#x27;slot5&#x27;,\ &#x27;right&#x27;,\ &#x27;extrusion&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	slit_left_43 [label="\('slit_left',\ 0\)" href="javascript:s=&quot;\(&#x27;slot5&#x27;,\ \(&#x27;slit_left&#x27;,\ 0\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	slit_right_44 [label="\('slit_right',\ 0\)" href="javascript:s=&quot;\(&#x27;slot5&#x27;,\ \(&#x27;slit_right&#x27;,\ 0\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	slit_left_45 [label="\('slit_left',\ 1\)" href="javascript:s=&quot;\(&#x27;slot5&#x27;,\ \(&#x27;slit_left&#x27;,\ 1\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	slit_right_46 [label="\('slit_right',\ 1\)" href="javascript:s=&quot;\(&#x27;slot5&#x27;,\ \(&#x27;slit_right&#x27;,\ 1\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	slit_left_47 [label="\('slit_left',\ 2\)" href="javascript:s=&quot;\(&#x27;slot5&#x27;,\ \(&#x27;slit_left&#x27;,\ 2\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	slit_right_48 [label="\('slit_right',\ 2\)" href="javascript:s=&quot;\(&#x27;slot5&#x27;,\ \(&#x27;slit_right&#x27;,\ 2\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	slit_left_49 [label="\('slit_left',\ 3\)" href="javascript:s=&quot;\(&#x27;slot5&#x27;,\ \(&#x27;slit_left&#x27;,\ 3\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	slit_right_50 [label="\('slit_right',\ 3\)" href="javascript:s=&quot;\(&#x27;slot5&#x27;,\ \(&#x27;slit_right&#x27;,\ 3\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	slit_left_51 [label="\('slit_left',\ 4\)" href="javascript:s=&quot;\(&#x27;slot5&#x27;,\ \(&#x27;slit_left&#x27;,\ 4\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	slit_right_52 [label="\('slit_right',\ 4\)" href="javascript:s=&quot;\(&#x27;slot5&#x27;,\ \(&#x27;slit_right&#x27;,\ 4\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_37 -> slot5_38
+	slot5_38 -> left_39
+	left_39 -> extrusion_40
+	slot5_38 -> right_41
+	right_41 -> extrusion_42
+	slot5_38 -> slit_left_43
+	slot5_38 -> slit_right_44
+	slot5_38 -> slit_left_45
+	slot5_38 -> slit_right_46
+	slot5_38 -> slit_left_47
+	slot5_38 -> slit_right_48
+	slot5_38 -> slit_left_49
+	slot5_38 -> slit_right_50
+	slot5_38 -> slit_left_51
+	slot5_38 -> slit_right_52
+}

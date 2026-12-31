@@ -1,0 +1,10 @@
+digraph default {
+	graph [rankdir=LR]
+	root_5 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_6 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nSquare&quot;; console.log(s); alert(s);" tooltip=Square]
+	outer_square_7 [label=outer_square href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outer_square&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	inner_square_8 [label=inner_square href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;inner_square&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	root_5 -> default_6
+	default_6 -> outer_square_7
+	default_6 -> inner_square_8
+}

@@ -1,0 +1,526 @@
+digraph top {
+	graph [rankdir=LR]
+	root_1511 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	top_1512 [label=top href="javascript:s=&quot;\(&#x27;top&#x27;,\)\nRaspberryPi5WithSSD&quot;; console.log(s); alert(s);" tooltip=RaspberryPi5WithSSD]
+	main_1513 [label=main href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	shell_1514 [label=shell href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;shell&#x27;\)\nBoxShell&quot;; console.log(s); alert(s);" tooltip=BoxShell]
+	outer_1515 [label=outer href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;shell&#x27;,\ &#x27;outer&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_1516 [label=shell href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;shell&#x27;,\ &#x27;outer&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_1517 [label=hull href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;shell&#x27;,\ &#x27;outer&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	shell_centre_1518 [label=shell_centre href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;shell&#x27;,\ &#x27;shell_centre&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_1519 [label=shell href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;shell&#x27;,\ &#x27;shell_centre&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_1520 [label=hull href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;shell&#x27;,\ &#x27;shell_centre&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	inner_1521 [label=inner href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;shell&#x27;,\ &#x27;inner&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_1522 [label=shell href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;shell&#x27;,\ &#x27;inner&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_1523 [label=hull href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;shell&#x27;,\ &#x27;inner&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	outline_1524 [label=outline href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;\)\nRaspberryPi5Outline&quot;; console.log(s); alert(s);" tooltip=RaspberryPi5Outline]
+	board_1525 [label=board href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ &#x27;board&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_1526 [label=shell href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ &#x27;board&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_1527 [label=hull href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ &#x27;board&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	mount_hole_1528 [label="\('mount_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ \(&#x27;mount_hole&#x27;,\ 0\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_1529 [label="\('mount_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ \(&#x27;mount_hole&#x27;,\ 1\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_1530 [label="\('mount_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ \(&#x27;mount_hole&#x27;,\ 2\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	mount_hole_1531 [label="\('mount_hole',\ 3\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ \(&#x27;mount_hole&#x27;,\ 3\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	usbC_1532 [label=usbC href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ &#x27;usbC&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	usbC_1533 [label="\('usbC',\ 'outer'\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ \(&#x27;usbC&#x27;,\ &#x27;outer&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hdmi1_1534 [label=hdmi1 href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ &#x27;hdmi1&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hdmi1_1535 [label="\('hdmi1',\ 'outer'\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ \(&#x27;hdmi1&#x27;,\ &#x27;outer&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hdmi2_1536 [label=hdmi2 href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ &#x27;hdmi2&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hdmi2_1537 [label="\('hdmi2',\ 'outer'\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ \(&#x27;hdmi2&#x27;,\ &#x27;outer&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	cpu_1538 [label=cpu href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ &#x27;cpu&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	usbA2_1539 [label=usbA2 href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ &#x27;usbA2&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	usbA2_1540 [label="\('usbA2',\ 'outer'\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ \(&#x27;usbA2&#x27;,\ &#x27;outer&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	usbA3_1541 [label=usbA3 href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ &#x27;usbA3&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	usbA3_1542 [label="\('usbA3',\ 'outer'\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ \(&#x27;usbA3&#x27;,\ &#x27;outer&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	rj45_1543 [label=rj45 href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ &#x27;rj45&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	rj45_1544 [label="\('rj45',\ 'outer'\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ \(&#x27;rj45&#x27;,\ &#x27;outer&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	micro_sd_1545 [label=micro_sd href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ &#x27;micro_sd&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	micro_sd_1546 [label="\('micro_sd',\ 'outer'\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ \(&#x27;micro_sd&#x27;,\ &#x27;outer&#x27;\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	header100_1547 [label=header100 href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ &#x27;header100&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	power_sw_1548 [label=power_sw href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ &#x27;power_sw&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	power_sw_1549 [label="\('power_sw',\ 'outer'\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;outline&#x27;,\ \(&#x27;power_sw&#x27;,\ &#x27;outer&#x27;\)\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	split_box_1550 [label=split_box href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;split_box&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	split_box_cage_1551 [label=split_box_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;split_box&#x27;,\ &#x27;split_box_cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	split_box_1552 [label=split_box href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;split_box&#x27;,\ &#x27;split_box&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	usb_usb_flange_1553 [label=usb_usb_flange href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;usb_usb_flange&#x27;\)\nTriangularPrism&quot;; console.log(s); alert(s);" tooltip=TriangularPrism]
+	cage_1554 [label=cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;usb_usb_flange&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	prism_1555 [label=prism href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;usb_usb_flange&#x27;,\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	usb_rj45_flange_1556 [label=usb_rj45_flange href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;usb_rj45_flange&#x27;\)\nTriangularPrism&quot;; console.log(s); alert(s);" tooltip=TriangularPrism]
+	cage_1557 [label=cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;usb_rj45_flange&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	prism_1558 [label=prism href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;usb_rj45_flange&#x27;,\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	rhs_grille_1559 [label=rhs_grille href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;\)\nRectangularGrilleHoles&quot;; console.log(s); alert(s);" tooltip=RectangularGrilleHoles]
+	cage_1560 [label=cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	vane_1561 [label="\('vane',\ 0\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 0\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1562 [label="\('vane',\ 1\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 1\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1563 [label="\('vane',\ 2\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 2\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1564 [label="\('vane',\ 3\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 3\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1565 [label="\('vane',\ 4\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 4\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1566 [label="\('vane',\ 5\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 5\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1567 [label="\('vane',\ 6\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 6\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1568 [label="\('vane',\ 7\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 7\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1569 [label="\('vane',\ 8\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 8\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1570 [label="\('vane',\ 9\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 9\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1571 [label="\('vane',\ 10\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 10\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1572 [label="\('vane',\ 11\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 11\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1573 [label="\('vane',\ 12\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 12\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1574 [label="\('vane',\ 13\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 13\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1575 [label="\('vane',\ 14\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 14\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1576 [label="\('vane',\ 15\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;rhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 15\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	lhs_grille_1577 [label=lhs_grille href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;\)\nRectangularGrilleHoles&quot;; console.log(s); alert(s);" tooltip=RectangularGrilleHoles]
+	cage_1578 [label=cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	vane_1579 [label="\('vane',\ 0\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 0\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1580 [label="\('vane',\ 1\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 1\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1581 [label="\('vane',\ 2\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 2\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1582 [label="\('vane',\ 3\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 3\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1583 [label="\('vane',\ 4\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 4\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1584 [label="\('vane',\ 5\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 5\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1585 [label="\('vane',\ 6\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 6\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1586 [label="\('vane',\ 7\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 7\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1587 [label="\('vane',\ 8\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 8\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1588 [label="\('vane',\ 9\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 9\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1589 [label="\('vane',\ 10\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 10\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1590 [label="\('vane',\ 11\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 11\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1591 [label="\('vane',\ 12\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 12\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1592 [label="\('vane',\ 13\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 13\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1593 [label="\('vane',\ 14\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 14\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	vane_1594 [label="\('vane',\ 15\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;lhs_grille&#x27;,\ \(&#x27;vane&#x27;,\ 15\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	fan_1595 [label=fan href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;\)\nFanVent&quot;; console.log(s); alert(s);" tooltip=FanVent]
+	fan_1596 [label=fan href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;fan&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	screw_cage_1597 [label=screw_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;screw_cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	mount_1598 [label="\('mount',\ 0\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 0\)\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_1599 [label=outer href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 0\),\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1600 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 0\),\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1601 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 0\),\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_1602 [label=inner href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 0\),\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1603 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 0\),\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1604 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 0\),\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	mount_1605 [label="\('mount',\ 1\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 1\)\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_1606 [label=outer href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 1\),\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1607 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 1\),\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1608 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 1\),\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_1609 [label=inner href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 1\),\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1610 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 1\),\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1611 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 1\),\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	mount_1612 [label="\('mount',\ 2\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 2\)\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_1613 [label=outer href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 2\),\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1614 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 2\),\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1615 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 2\),\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_1616 [label=inner href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 2\),\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1617 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 2\),\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1618 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 2\),\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	mount_1619 [label="\('mount',\ 3\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 3\)\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_1620 [label=outer href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 3\),\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1621 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 3\),\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1622 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 3\),\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_1623 [label=inner href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 3\),\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1624 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 3\),\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1625 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ \(&#x27;mount&#x27;,\ 3\),\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	grille_1626 [label=grille href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;\)\nCurlySpokes&quot;; console.log(s); alert(s);" tooltip=CurlySpokes]
+	cage_1627 [label=cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	core_1628 [label=core href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ &#x27;core&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	spoke_1629 [label="\('spoke',\ 0\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 0\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1630 [label="\('spoke',\ 1\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 1\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1631 [label="\('spoke',\ 2\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 2\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1632 [label="\('spoke',\ 3\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 3\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1633 [label="\('spoke',\ 4\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 4\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1634 [label="\('spoke',\ 5\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 5\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1635 [label="\('spoke',\ 6\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 6\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1636 [label="\('spoke',\ 7\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 7\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1637 [label="\('spoke',\ 8\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 8\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1638 [label="\('spoke',\ 9\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 9\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1639 [label="\('spoke',\ 10\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 10\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1640 [label="\('spoke',\ 11\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 11\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1641 [label="\('spoke',\ 12\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 12\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1642 [label="\('spoke',\ 13\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 13\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1643 [label="\('spoke',\ 14\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 14\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	spoke_1644 [label="\('spoke',\ 15\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ \(&#x27;spoke&#x27;,\ 15\)\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	inner_core_1645 [label=inner_core href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ &#x27;fan&#x27;,\ &#x27;grille&#x27;,\ &#x27;inner_core&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	support_1646 [label="\('support',\ 0\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\)\)\nSelfTapHole&quot;; console.log(s); alert(s);" tooltip=SelfTapHole]
+	pipe_1647 [label=pipe href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;pipe&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	thru_1648 [label=thru href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;thru&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_1649 [label=outer href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;thru&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1650 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1651 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_1652 [label=inner href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;thru&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1653 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1654 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	tap_1655 [label=tap href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;tap&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_1656 [label=outer href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;tap&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1657 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1658 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_1659 [label=inner href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;tap&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1660 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1661 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 0\),\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	base_screw_hole_1662 [label="\('base_screw_hole',\ 0\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 0\)\)\nCountersunkScrew&quot;; console.log(s); alert(s);" tooltip=CountersunkScrew]
+	screw_cage_1663 [label=screw_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 0\),\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_1664 [label=tap_shaft href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 0\),\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_1665 [label=thru_shaft href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 0\),\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_1666 [label=access_hole href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 0\),\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_1667 [label=screw_hole href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 0\),\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	support_1668 [label="\('support',\ 1\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\)\)\nSelfTapHole&quot;; console.log(s); alert(s);" tooltip=SelfTapHole]
+	pipe_1669 [label=pipe href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;pipe&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	thru_1670 [label=thru href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;thru&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_1671 [label=outer href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;thru&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1672 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1673 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_1674 [label=inner href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;thru&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1675 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1676 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	tap_1677 [label=tap href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;tap&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_1678 [label=outer href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;tap&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1679 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1680 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_1681 [label=inner href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;tap&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1682 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1683 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 1\),\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	base_screw_hole_1684 [label="\('base_screw_hole',\ 1\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 1\)\)\nCountersunkScrew&quot;; console.log(s); alert(s);" tooltip=CountersunkScrew]
+	screw_cage_1685 [label=screw_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 1\),\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_1686 [label=tap_shaft href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 1\),\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_1687 [label=thru_shaft href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 1\),\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_1688 [label=access_hole href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 1\),\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_1689 [label=screw_hole href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 1\),\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	support_1690 [label="\('support',\ 2\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\)\)\nSelfTapHole&quot;; console.log(s); alert(s);" tooltip=SelfTapHole]
+	pipe_1691 [label=pipe href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;pipe&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	thru_1692 [label=thru href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;thru&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_1693 [label=outer href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;thru&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1694 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1695 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_1696 [label=inner href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;thru&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1697 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1698 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	tap_1699 [label=tap href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;tap&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_1700 [label=outer href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;tap&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1701 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1702 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_1703 [label=inner href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;tap&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1704 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1705 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 2\),\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	base_screw_hole_1706 [label="\('base_screw_hole',\ 2\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 2\)\)\nCountersunkScrew&quot;; console.log(s); alert(s);" tooltip=CountersunkScrew]
+	screw_cage_1707 [label=screw_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 2\),\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_1708 [label=tap_shaft href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 2\),\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_1709 [label=thru_shaft href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 2\),\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_1710 [label=access_hole href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 2\),\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_1711 [label=screw_hole href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 2\),\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	support_1712 [label="\('support',\ 3\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\)\)\nSelfTapHole&quot;; console.log(s); alert(s);" tooltip=SelfTapHole]
+	pipe_1713 [label=pipe href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;pipe&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	thru_1714 [label=thru href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;thru&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_1715 [label=outer href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;thru&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1716 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1717 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;thru&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_1718 [label=inner href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;thru&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1719 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1720 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;thru&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	tap_1721 [label=tap href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;tap&#x27;\)\nPipe&quot;; console.log(s); alert(s);" tooltip=Pipe]
+	outer_1722 [label=outer href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;tap&#x27;,\ &#x27;outer&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1723 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1724 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;tap&#x27;,\ &#x27;outer&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_1725 [label=inner href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;tap&#x27;,\ &#x27;inner&#x27;\)\nPie&quot;; console.log(s); alert(s);" tooltip=Pie]
+	pie_cage_1726 [label=pie_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie_cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	pie_1727 [label=pie href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;support&#x27;,\ 3\),\ &#x27;tap&#x27;,\ &#x27;inner&#x27;,\ &#x27;pie&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	base_screw_hole_1728 [label="\('base_screw_hole',\ 3\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 3\)\)\nCountersunkScrew&quot;; console.log(s); alert(s);" tooltip=CountersunkScrew]
+	screw_cage_1729 [label=screw_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 3\),\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_1730 [label=tap_shaft href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 3\),\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_1731 [label=thru_shaft href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 3\),\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_1732 [label=access_hole href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 3\),\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_1733 [label=screw_hole href="javascript:s=&quot;\(&#x27;top&#x27;,\ &#x27;main&#x27;,\ \(&#x27;base_screw_hole&#x27;,\ 3\),\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	clip_1734 [label="\('clip',\ 0\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 0\)\)\nSnap&quot;; console.log(s); alert(s);" tooltip=Snap]
+	cage_1735 [label=cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 0\),\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	tooth_1736 [label=tooth href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 0\),\ &#x27;tooth&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	clip_1737 [label=clip href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 0\),\ &#x27;clip&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	clip_cage_1738 [label=clip_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 0\),\ &#x27;clip&#x27;,\ &#x27;clip_cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	clip_1739 [label=clip href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 0\),\ &#x27;clip&#x27;,\ &#x27;clip&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	keep_1740 [label=keep href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 0\),\ &#x27;clip&#x27;,\ &#x27;keep&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_1741 [label=shell href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 0\),\ &#x27;clip&#x27;,\ &#x27;keep&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_1742 [label=hull href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 0\),\ &#x27;clip&#x27;,\ &#x27;keep&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	clip_1743 [label="\('clip',\ 1\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 1\)\)\nSnap&quot;; console.log(s); alert(s);" tooltip=Snap]
+	cage_1744 [label=cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 1\),\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	tooth_1745 [label=tooth href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 1\),\ &#x27;tooth&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	clip_1746 [label=clip href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 1\),\ &#x27;clip&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	clip_cage_1747 [label=clip_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 1\),\ &#x27;clip&#x27;,\ &#x27;clip_cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	clip_1748 [label=clip href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 1\),\ &#x27;clip&#x27;,\ &#x27;clip&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	keep_1749 [label=keep href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 1\),\ &#x27;clip&#x27;,\ &#x27;keep&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_1750 [label=shell href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 1\),\ &#x27;clip&#x27;,\ &#x27;keep&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_1751 [label=hull href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 1\),\ &#x27;clip&#x27;,\ &#x27;keep&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	clip_1752 [label="\('clip',\ 2\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 2\)\)\nSnap&quot;; console.log(s); alert(s);" tooltip=Snap]
+	cage_1753 [label=cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 2\),\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	tooth_1754 [label=tooth href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 2\),\ &#x27;tooth&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	clip_1755 [label=clip href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 2\),\ &#x27;clip&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	clip_cage_1756 [label=clip_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 2\),\ &#x27;clip&#x27;,\ &#x27;clip_cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	clip_1757 [label=clip href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 2\),\ &#x27;clip&#x27;,\ &#x27;clip&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	keep_1758 [label=keep href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 2\),\ &#x27;clip&#x27;,\ &#x27;keep&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_1759 [label=shell href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 2\),\ &#x27;clip&#x27;,\ &#x27;keep&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_1760 [label=hull href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 2\),\ &#x27;clip&#x27;,\ &#x27;keep&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	clip_1761 [label="\('clip',\ 3\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 3\)\)\nSnap&quot;; console.log(s); alert(s);" tooltip=Snap]
+	cage_1762 [label=cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 3\),\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	tooth_1763 [label=tooth href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 3\),\ &#x27;tooth&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	clip_1764 [label=clip href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 3\),\ &#x27;clip&#x27;\)\nMaker&quot;; console.log(s); alert(s);" tooltip=Maker]
+	clip_cage_1765 [label=clip_cage href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 3\),\ &#x27;clip&#x27;,\ &#x27;clip_cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	clip_1766 [label=clip href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 3\),\ &#x27;clip&#x27;,\ &#x27;clip&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	keep_1767 [label=keep href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 3\),\ &#x27;clip&#x27;,\ &#x27;keep&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_1768 [label=shell href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 3\),\ &#x27;clip&#x27;,\ &#x27;keep&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_1769 [label=hull href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;clip&#x27;,\ 3\),\ &#x27;clip&#x27;,\ &#x27;keep&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	pry_1770 [label="\('pry',\ 0\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;pry&#x27;,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	pry_1771 [label="\('pry',\ 1\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(&#x27;pry&#x27;,\ 1\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	1772 [label="\(\('version',\ 'upper'\),\ 1\)" href="javascript:s=&quot;\(&#x27;top&#x27;,\ \(\(&#x27;version&#x27;,\ &#x27;upper&#x27;\),\ 1\)\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_1511 -> top_1512
+	top_1512 -> main_1513
+	main_1513 -> shell_1514
+	shell_1514 -> outer_1515
+	outer_1515 -> shell_1516
+	outer_1515 -> hull_1517
+	shell_1514 -> shell_centre_1518
+	shell_centre_1518 -> shell_1519
+	shell_centre_1518 -> hull_1520
+	shell_1514 -> inner_1521
+	inner_1521 -> shell_1522
+	inner_1521 -> hull_1523
+	main_1513 -> outline_1524
+	outline_1524 -> board_1525
+	board_1525 -> shell_1526
+	board_1525 -> hull_1527
+	outline_1524 -> mount_hole_1528
+	outline_1524 -> mount_hole_1529
+	outline_1524 -> mount_hole_1530
+	outline_1524 -> mount_hole_1531
+	outline_1524 -> usbC_1532
+	outline_1524 -> usbC_1533
+	outline_1524 -> hdmi1_1534
+	outline_1524 -> hdmi1_1535
+	outline_1524 -> hdmi2_1536
+	outline_1524 -> hdmi2_1537
+	outline_1524 -> cpu_1538
+	outline_1524 -> usbA2_1539
+	outline_1524 -> usbA2_1540
+	outline_1524 -> usbA3_1541
+	outline_1524 -> usbA3_1542
+	outline_1524 -> rj45_1543
+	outline_1524 -> rj45_1544
+	outline_1524 -> micro_sd_1545
+	outline_1524 -> micro_sd_1546
+	outline_1524 -> header100_1547
+	outline_1524 -> power_sw_1548
+	outline_1524 -> power_sw_1549
+	main_1513 -> split_box_1550
+	split_box_1550 -> split_box_cage_1551
+	split_box_1550 -> split_box_1552
+	main_1513 -> usb_usb_flange_1553
+	usb_usb_flange_1553 -> cage_1554
+	usb_usb_flange_1553 -> prism_1555
+	main_1513 -> usb_rj45_flange_1556
+	usb_rj45_flange_1556 -> cage_1557
+	usb_rj45_flange_1556 -> prism_1558
+	main_1513 -> rhs_grille_1559
+	rhs_grille_1559 -> cage_1560
+	rhs_grille_1559 -> vane_1561
+	rhs_grille_1559 -> vane_1562
+	rhs_grille_1559 -> vane_1563
+	rhs_grille_1559 -> vane_1564
+	rhs_grille_1559 -> vane_1565
+	rhs_grille_1559 -> vane_1566
+	rhs_grille_1559 -> vane_1567
+	rhs_grille_1559 -> vane_1568
+	rhs_grille_1559 -> vane_1569
+	rhs_grille_1559 -> vane_1570
+	rhs_grille_1559 -> vane_1571
+	rhs_grille_1559 -> vane_1572
+	rhs_grille_1559 -> vane_1573
+	rhs_grille_1559 -> vane_1574
+	rhs_grille_1559 -> vane_1575
+	rhs_grille_1559 -> vane_1576
+	main_1513 -> lhs_grille_1577
+	lhs_grille_1577 -> cage_1578
+	lhs_grille_1577 -> vane_1579
+	lhs_grille_1577 -> vane_1580
+	lhs_grille_1577 -> vane_1581
+	lhs_grille_1577 -> vane_1582
+	lhs_grille_1577 -> vane_1583
+	lhs_grille_1577 -> vane_1584
+	lhs_grille_1577 -> vane_1585
+	lhs_grille_1577 -> vane_1586
+	lhs_grille_1577 -> vane_1587
+	lhs_grille_1577 -> vane_1588
+	lhs_grille_1577 -> vane_1589
+	lhs_grille_1577 -> vane_1590
+	lhs_grille_1577 -> vane_1591
+	lhs_grille_1577 -> vane_1592
+	lhs_grille_1577 -> vane_1593
+	lhs_grille_1577 -> vane_1594
+	main_1513 -> fan_1595
+	fan_1595 -> fan_1596
+	fan_1595 -> screw_cage_1597
+	fan_1595 -> mount_1598
+	mount_1598 -> outer_1599
+	outer_1599 -> pie_cage_1600
+	outer_1599 -> pie_1601
+	mount_1598 -> inner_1602
+	inner_1602 -> pie_cage_1603
+	inner_1602 -> pie_1604
+	fan_1595 -> mount_1605
+	mount_1605 -> outer_1606
+	outer_1606 -> pie_cage_1607
+	outer_1606 -> pie_1608
+	mount_1605 -> inner_1609
+	inner_1609 -> pie_cage_1610
+	inner_1609 -> pie_1611
+	fan_1595 -> mount_1612
+	mount_1612 -> outer_1613
+	outer_1613 -> pie_cage_1614
+	outer_1613 -> pie_1615
+	mount_1612 -> inner_1616
+	inner_1616 -> pie_cage_1617
+	inner_1616 -> pie_1618
+	fan_1595 -> mount_1619
+	mount_1619 -> outer_1620
+	outer_1620 -> pie_cage_1621
+	outer_1620 -> pie_1622
+	mount_1619 -> inner_1623
+	inner_1623 -> pie_cage_1624
+	inner_1623 -> pie_1625
+	fan_1595 -> grille_1626
+	grille_1626 -> cage_1627
+	grille_1626 -> core_1628
+	grille_1626 -> spoke_1629
+	grille_1626 -> spoke_1630
+	grille_1626 -> spoke_1631
+	grille_1626 -> spoke_1632
+	grille_1626 -> spoke_1633
+	grille_1626 -> spoke_1634
+	grille_1626 -> spoke_1635
+	grille_1626 -> spoke_1636
+	grille_1626 -> spoke_1637
+	grille_1626 -> spoke_1638
+	grille_1626 -> spoke_1639
+	grille_1626 -> spoke_1640
+	grille_1626 -> spoke_1641
+	grille_1626 -> spoke_1642
+	grille_1626 -> spoke_1643
+	grille_1626 -> spoke_1644
+	grille_1626 -> inner_core_1645
+	main_1513 -> support_1646
+	support_1646 -> pipe_1647
+	support_1646 -> thru_1648
+	thru_1648 -> outer_1649
+	outer_1649 -> pie_cage_1650
+	outer_1649 -> pie_1651
+	thru_1648 -> inner_1652
+	inner_1652 -> pie_cage_1653
+	inner_1652 -> pie_1654
+	support_1646 -> tap_1655
+	tap_1655 -> outer_1656
+	outer_1656 -> pie_cage_1657
+	outer_1656 -> pie_1658
+	tap_1655 -> inner_1659
+	inner_1659 -> pie_cage_1660
+	inner_1659 -> pie_1661
+	main_1513 -> base_screw_hole_1662
+	base_screw_hole_1662 -> screw_cage_1663
+	base_screw_hole_1662 -> tap_shaft_1664
+	base_screw_hole_1662 -> thru_shaft_1665
+	base_screw_hole_1662 -> access_hole_1666
+	base_screw_hole_1662 -> screw_hole_1667
+	main_1513 -> support_1668
+	support_1668 -> pipe_1669
+	support_1668 -> thru_1670
+	thru_1670 -> outer_1671
+	outer_1671 -> pie_cage_1672
+	outer_1671 -> pie_1673
+	thru_1670 -> inner_1674
+	inner_1674 -> pie_cage_1675
+	inner_1674 -> pie_1676
+	support_1668 -> tap_1677
+	tap_1677 -> outer_1678
+	outer_1678 -> pie_cage_1679
+	outer_1678 -> pie_1680
+	tap_1677 -> inner_1681
+	inner_1681 -> pie_cage_1682
+	inner_1681 -> pie_1683
+	main_1513 -> base_screw_hole_1684
+	base_screw_hole_1684 -> screw_cage_1685
+	base_screw_hole_1684 -> tap_shaft_1686
+	base_screw_hole_1684 -> thru_shaft_1687
+	base_screw_hole_1684 -> access_hole_1688
+	base_screw_hole_1684 -> screw_hole_1689
+	main_1513 -> support_1690
+	support_1690 -> pipe_1691
+	support_1690 -> thru_1692
+	thru_1692 -> outer_1693
+	outer_1693 -> pie_cage_1694
+	outer_1693 -> pie_1695
+	thru_1692 -> inner_1696
+	inner_1696 -> pie_cage_1697
+	inner_1696 -> pie_1698
+	support_1690 -> tap_1699
+	tap_1699 -> outer_1700
+	outer_1700 -> pie_cage_1701
+	outer_1700 -> pie_1702
+	tap_1699 -> inner_1703
+	inner_1703 -> pie_cage_1704
+	inner_1703 -> pie_1705
+	main_1513 -> base_screw_hole_1706
+	base_screw_hole_1706 -> screw_cage_1707
+	base_screw_hole_1706 -> tap_shaft_1708
+	base_screw_hole_1706 -> thru_shaft_1709
+	base_screw_hole_1706 -> access_hole_1710
+	base_screw_hole_1706 -> screw_hole_1711
+	main_1513 -> support_1712
+	support_1712 -> pipe_1713
+	support_1712 -> thru_1714
+	thru_1714 -> outer_1715
+	outer_1715 -> pie_cage_1716
+	outer_1715 -> pie_1717
+	thru_1714 -> inner_1718
+	inner_1718 -> pie_cage_1719
+	inner_1718 -> pie_1720
+	support_1712 -> tap_1721
+	tap_1721 -> outer_1722
+	outer_1722 -> pie_cage_1723
+	outer_1722 -> pie_1724
+	tap_1721 -> inner_1725
+	inner_1725 -> pie_cage_1726
+	inner_1725 -> pie_1727
+	main_1513 -> base_screw_hole_1728
+	base_screw_hole_1728 -> screw_cage_1729
+	base_screw_hole_1728 -> tap_shaft_1730
+	base_screw_hole_1728 -> thru_shaft_1731
+	base_screw_hole_1728 -> access_hole_1732
+	base_screw_hole_1728 -> screw_hole_1733
+	top_1512 -> clip_1734
+	clip_1734 -> cage_1735
+	clip_1734 -> tooth_1736
+	clip_1734 -> clip_1737
+	clip_1737 -> clip_cage_1738
+	clip_1737 -> clip_1739
+	clip_1737 -> keep_1740
+	keep_1740 -> shell_1741
+	keep_1740 -> hull_1742
+	top_1512 -> clip_1743
+	clip_1743 -> cage_1744
+	clip_1743 -> tooth_1745
+	clip_1743 -> clip_1746
+	clip_1746 -> clip_cage_1747
+	clip_1746 -> clip_1748
+	clip_1746 -> keep_1749
+	keep_1749 -> shell_1750
+	keep_1749 -> hull_1751
+	top_1512 -> clip_1752
+	clip_1752 -> cage_1753
+	clip_1752 -> tooth_1754
+	clip_1752 -> clip_1755
+	clip_1755 -> clip_cage_1756
+	clip_1755 -> clip_1757
+	clip_1755 -> keep_1758
+	keep_1758 -> shell_1759
+	keep_1758 -> hull_1760
+	top_1512 -> clip_1761
+	clip_1761 -> cage_1762
+	clip_1761 -> tooth_1763
+	clip_1761 -> clip_1764
+	clip_1764 -> clip_cage_1765
+	clip_1764 -> clip_1766
+	clip_1764 -> keep_1767
+	keep_1767 -> shell_1768
+	keep_1767 -> hull_1769
+	top_1512 -> pry_1770
+	top_1512 -> pry_1771
+	top_1512 -> 1772
+}

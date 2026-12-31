@@ -21,7 +21,7 @@
         </head>
         <body>
             <h1>Datatree Injected Fields for RaspberryPi4CaseFanType3</h1>
-            <p>A Raspberry Pi 4 Case.<br/>Other args:<br/>    outline_bevel_radius, outline_board_size, fn, fa, fs, inner_size_delta, inner_offset, wall_thickness, screw_clearannce, board_screw_min_len, board_screw_size, front_flange_depth, vent_hole, show_outline, show_cut_box, make_case_top, rhs_grille_size, rhs_grille_y_offs, fastener_side, fastener_rear, snap_pry_hole_size, epsilon, fan_vent_as_cutout, fan_vent_vent_thickness, fan_vent_screw_hole_extension, fan_vent_screw_hole_size, fan_vent_screw_hole_tap_dia_scale, fan_vent_screw_params, fan_vent_fan_cage_hide_cage, fan_vent_fan_cage_shape, fan_vent_fan_cage_cage_name, fan_vent_fan_cage_properties, fan_vent_r_outer, fan_vent_r_inner, fan_vent_curl_inner_angle, fan_vent_r_mid_ratio, fan_vent_curl_mid_angle, fan_vent_min_solid_size, fan_vent_min_hole_size, fan_vent_epsilon, version, do_versioned_example, split_box_delta, screw_tab_dia, screw_tab_width, screw_tab_depth, screw_tab_h, screw_tab_screw, rpi_cage_shape, rpi_cage_hide_cage, rpi_cage_cage_name, rpi_cage_properties, board_size, bevel_radius</p>
+            <p>A Raspberry Pi 4 Case.<br/>Args:<br/>    base_mount_screw_hole: Whether to add mount via base.<br/>    base_screw_hole_shaft_overall_length: The overall length of the screw shaft.<br/>    base_screw_hole_size_name: The name of the screw size.<br/>    base_screw_hole_as_solid: Whether to add the base screw hole as a solid.<br/>Other args:<br/>    outline_bevel_radius, outline_board_size, fn, fa, fs, inner_size_delta, inner_offset, wall_thickness, screw_clearannce, board_screw_min_len, board_screw_size, front_flange_depth, vent_hole, show_outline, show_cut_box, make_case_top, rhs_grille_size, rhs_grille_y_offs, fastener_side, fastener_rear, snap_pry_hole_size, epsilon, fan_vent_as_cutout, fan_vent_vent_thickness, fan_vent_screw_hole_extension, fan_vent_screw_hole_size, fan_vent_screw_hole_tap_dia_scale, fan_vent_screw_params, fan_vent_fan_cage_hide_cage, fan_vent_fan_cage_shape, fan_vent_fan_cage_cage_name, fan_vent_fan_cage_properties, fan_vent_r_outer, fan_vent_r_inner, fan_vent_curl_inner_angle, fan_vent_r_mid_ratio, fan_vent_curl_mid_angle, fan_vent_min_solid_size, fan_vent_min_hole_size, fan_vent_epsilon, version, do_versioned_example, split_box_delta, screw_tab_dia, screw_tab_width, screw_tab_depth, screw_tab_h, screw_tab_screw, rpi_cage_shape, rpi_cage_hide_cage, rpi_cage_cage_name, rpi_cage_properties, base_screw_hole_include_thru_shaft, base_screw_hole_tap_shaft_dia_delta, base_screw_hole_access_hole_depth, base_screw_hole_shaft_taper_length, base_screw_hole_shaft_dims, base_screw_hole_head_dims, base_screw_hole_head_depth_factor, base_screw_hole_head_sink_factor, base_screw_hole_hide_cage, base_screw_hole_shaft_hide_cage, board_size, bevel_radius</p>
             <table>
                 <thead>
                     <tr>
@@ -32,6 +32,112 @@
                 </thead>
                 <tbody>
         
+                <tr>
+                    <td>base_screw_hole_access_hole_depth</td>
+                    <td>access_hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_screw_hole_as_solid</td>
+                    <td>as_solid</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_screw_hole_head_depth_factor</td>
+                    <td>head_depth_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_screw_hole_head_dims</td>
+                    <td>head_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_screw_hole_head_sink_factor</td>
+                    <td>head_sink_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_screw_hole_hide_cage</td>
+                    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10d652ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>base_screw_hole_include_thru_shaft</td>
+                    <td>include_thru_shaft</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_screw_hole_shaft_dims</td>
+                    <td>shaft_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_screw_hole_shaft_hide_cage</td>
+                    <td>shaft_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10d652ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>base_screw_hole_shaft_overall_length</td>
+                    <td>shaft_overall_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_screw_hole_shaft_taper_length</td>
+                    <td>shaft_taper_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_screw_hole_shaft_thru_length</td>
+                    <td>shaft_thru_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_screw_hole_size_name</td>
+                    <td>size_name</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                <tr>
+                    <td>base_screw_hole_tap_shaft_dia_delta</td>
+                    <td>tap_shaft_dia_delta</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
                 <tr>
                     <td>bevel_radius</td>
                     <td>bevel_radius</td>
@@ -146,6 +252,28 @@
                     </tr>
                     
                 <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
                     <td>fan_vent_as_cutout</td>
                     <td>as_cutout</td>
                     <td><a href='<class 'anchorscad_models.vent.fan.fan_vent.FanVent'>'>FanVent</a></td>
@@ -224,7 +352,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>cage_name</td>
-                    <td><a href='<function cageof at 0x0000028258AC7740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10d652ca0>'>cageof</a></td>
                 </tr>
                 </table>
                         </td>
@@ -241,7 +369,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>hide_cage</td>
-                    <td><a href='<function cageof at 0x0000028258AC7740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10d652ca0>'>cageof</a></td>
                 </tr>
                 </table>
                         </td>
@@ -258,7 +386,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>properties</td>
-                    <td><a href='<function cageof at 0x0000028258AC7740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10d652ca0>'>cageof</a></td>
                 </tr>
                 </table>
                         </td>
@@ -275,7 +403,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>shape</td>
-                    <td><a href='<function cageof at 0x0000028258AC7740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10d652ca0>'>cageof</a></td>
                 </tr>
                 </table>
                         </td>
@@ -497,6 +625,28 @@
                     </tr>
                     
                 <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
                     <td>fs</td>
                     <td>fs</td>
                     <td><a href='<class 'anchorscad_models.cases.rpi.rpi4_outline.RaspberryPi4Outline'>'>RaspberryPi4Outline</a></td>
@@ -576,6 +726,28 @@
                     </tr>
                     
                 <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
                     <td>outer_bevel_radius</td>
                     <td>bevel_radius</td>
                     <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxShell'>'>BoxShell</a></td>
@@ -596,25 +768,25 @@
                 <tr>
                     <td>rpi_cage_cage_name</td>
                     <td>cage_name</td>
-                    <td><a href='<function cageof at 0x0000028258AC7740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10d652ca0>'>cageof</a></td>
                 </tr>
                 
                 <tr>
                     <td>rpi_cage_hide_cage</td>
                     <td>hide_cage</td>
-                    <td><a href='<function cageof at 0x0000028258AC7740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10d652ca0>'>cageof</a></td>
                 </tr>
                 
                 <tr>
                     <td>rpi_cage_properties</td>
                     <td>properties</td>
-                    <td><a href='<function cageof at 0x0000028258AC7740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10d652ca0>'>cageof</a></td>
                 </tr>
                 
                 <tr>
                     <td>rpi_cage_shape</td>
                     <td>shape</td>
-                    <td><a href='<function cageof at 0x0000028258AC7740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10d652ca0>'>cageof</a></td>
                 </tr>
                 
                 <tr>

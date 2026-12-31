@@ -1,0 +1,16 @@
+digraph default {
+	graph [rankdir=LR]
+	root_27 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_28 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nTeslaPlate&quot;; console.log(s); alert(s);" tooltip=TeslaPlate]
+	plate_29 [label=plate href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;plate&#x27;\)\nBoxSideBevels&quot;; console.log(s); alert(s);" tooltip=BoxSideBevels]
+	shell_30 [label=shell href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;plate&#x27;,\ &#x27;shell&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	hull_31 [label=hull href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;plate&#x27;,\ &#x27;hull&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	logo_32 [label=logo href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;logo&#x27;\)\nTeslaLogo&quot;; console.log(s); alert(s);" tooltip=TeslaLogo]
+	extrusion_33 [label=extrusion href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;logo&#x27;,\ &#x27;extrusion&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_27 -> default_28
+	default_28 -> plate_29
+	plate_29 -> shell_30
+	plate_29 -> hull_31
+	default_28 -> logo_32
+	logo_32 -> extrusion_33
+}

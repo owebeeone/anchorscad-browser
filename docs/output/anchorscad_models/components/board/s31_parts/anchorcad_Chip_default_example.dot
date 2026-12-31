@@ -1,0 +1,11 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    body_3 [label="body"];
+    end_4 [label="\('end',\ 1\)"];
+    end_5 [label="\('end',\ 2\)"];
+    root_1 -> default_2;
+    default_2 -> body_3;
+    default_2 -> end_4;
+    default_2 -> end_5;
+}

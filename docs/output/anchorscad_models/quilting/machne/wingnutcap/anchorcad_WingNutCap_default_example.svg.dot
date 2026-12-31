@@ -1,0 +1,24 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nWingNutCap&quot;; console.log(s); alert(s);" tooltip=WingNutCap]
+	outer_3 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outer&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	inner_4 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;inner&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	key_5 [label=key href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;key&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	wing_6 [label="\('wing',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;wing&#x27;,\ 0\)\)\nWingNutWings&quot;; console.log(s); alert(s);" tooltip=WingNutWings]
+	lhs_7 [label=lhs href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;wing&#x27;,\ 0\),\ &#x27;lhs&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	rhs_8 [label=rhs href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;wing&#x27;,\ 0\),\ &#x27;rhs&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	wing_9 [label="\('wing',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;wing&#x27;,\ 1\)\)\nWingNutWings&quot;; console.log(s); alert(s);" tooltip=WingNutWings]
+	lhs_10 [label=lhs href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;wing&#x27;,\ 1\),\ &#x27;lhs&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	rhs_11 [label=rhs href="javascript:s=&quot;\(&#x27;default&#x27;,\ \(&#x27;wing&#x27;,\ 1\),\ &#x27;rhs&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_1 -> default_2
+	default_2 -> outer_3
+	default_2 -> inner_4
+	default_2 -> key_5
+	default_2 -> wing_6
+	wing_6 -> lhs_7
+	wing_6 -> rhs_8
+	default_2 -> wing_9
+	wing_9 -> lhs_10
+	wing_9 -> rhs_11
+}

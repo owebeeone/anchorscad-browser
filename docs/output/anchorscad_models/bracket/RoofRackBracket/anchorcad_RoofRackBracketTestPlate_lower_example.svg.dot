@@ -1,0 +1,16 @@
+digraph lower {
+	graph [rankdir=LR]
+	root_242 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	lower_243 [label=lower href="javascript:s=&quot;\(&#x27;lower&#x27;,\)\nRoofRackBracketTestPlate&quot;; console.log(s); alert(s);" tooltip=RoofRackBracketTestPlate]
+	cage_244 [label=cage href="javascript:s=&quot;\(&#x27;lower&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	block_245 [label=block href="javascript:s=&quot;\(&#x27;lower&#x27;,\ &#x27;block&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	rack_outline_246 [label=rack_outline href="javascript:s=&quot;\(&#x27;lower&#x27;,\ &#x27;rack_outline&#x27;\)\nRoofRackBracketHole&quot;; console.log(s); alert(s);" tooltip=RoofRackBracketHole]
+	outline_247 [label=outline href="javascript:s=&quot;\(&#x27;lower&#x27;,\ &#x27;rack_outline&#x27;,\ &#x27;outline&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	notch_248 [label=notch href="javascript:s=&quot;\(&#x27;lower&#x27;,\ &#x27;rack_outline&#x27;,\ &#x27;notch&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_242 -> lower_243
+	lower_243 -> cage_244
+	lower_243 -> block_245
+	lower_243 -> rack_outline_246
+	rack_outline_246 -> outline_247
+	rack_outline_246 -> notch_248
+}

@@ -1,0 +1,29 @@
+digraph slot4 {
+    root_23 [label="root"];
+    slot4_24 [label="slot4"];
+    left_25 [label="left"];
+    extrusion_26 [label="extrusion"];
+    right_27 [label="right"];
+    extrusion_28 [label="extrusion"];
+    slit_left_29 [label="\('slit_left',\ 0\)"];
+    slit_right_30 [label="\('slit_right',\ 0\)"];
+    slit_left_31 [label="\('slit_left',\ 1\)"];
+    slit_right_32 [label="\('slit_right',\ 1\)"];
+    slit_left_33 [label="\('slit_left',\ 2\)"];
+    slit_right_34 [label="\('slit_right',\ 2\)"];
+    slit_left_35 [label="\('slit_left',\ 3\)"];
+    slit_right_36 [label="\('slit_right',\ 3\)"];
+    root_23 -> slot4_24;
+    slot4_24 -> left_25;
+    left_25 -> extrusion_26;
+    slot4_24 -> right_27;
+    right_27 -> extrusion_28;
+    slot4_24 -> slit_left_29;
+    slot4_24 -> slit_right_30;
+    slot4_24 -> slit_left_31;
+    slot4_24 -> slit_right_32;
+    slot4_24 -> slit_left_33;
+    slot4_24 -> slit_right_34;
+    slot4_24 -> slit_left_35;
+    slot4_24 -> slit_right_36;
+}

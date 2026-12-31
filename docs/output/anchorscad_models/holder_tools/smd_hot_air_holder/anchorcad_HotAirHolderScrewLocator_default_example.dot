@@ -1,0 +1,31 @@
+digraph default {
+    root_716 [label="root"];
+    default_717 [label="default"];
+    screw_cage_718 [label="screw_cage"];
+    screw_hole_719 [label="\('screw_hole',\ 0\)"];
+    screw_cage_720 [label="screw_cage"];
+    tap_shaft_721 [label="tap_shaft"];
+    thru_shaft_722 [label="thru_shaft"];
+    access_hole_723 [label="access_hole"];
+    screw_hole_724 [label="screw_hole"];
+    screw_hole_725 [label="\('screw_hole',\ 1\)"];
+    screw_cage_726 [label="screw_cage"];
+    tap_shaft_727 [label="tap_shaft"];
+    thru_shaft_728 [label="thru_shaft"];
+    access_hole_729 [label="access_hole"];
+    screw_hole_730 [label="screw_hole"];
+    root_716 -> default_717;
+    default_717 -> screw_cage_718;
+    default_717 -> screw_hole_719;
+    screw_hole_719 -> screw_cage_720;
+    screw_hole_719 -> tap_shaft_721;
+    screw_hole_719 -> thru_shaft_722;
+    screw_hole_719 -> access_hole_723;
+    screw_hole_719 -> screw_hole_724;
+    default_717 -> screw_hole_725;
+    screw_hole_725 -> screw_cage_726;
+    screw_hole_725 -> tap_shaft_727;
+    screw_hole_725 -> thru_shaft_728;
+    screw_hole_725 -> access_hole_729;
+    screw_hole_725 -> screw_hole_730;
+}

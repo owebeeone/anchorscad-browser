@@ -1,0 +1,12 @@
+digraph default {
+	graph [rankdir=LR]
+	root_573 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_574 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nLidScrewWashers&quot;; console.log(s); alert(s);" tooltip=LidScrewWashers]
+	big_cone_575 [label=big_cone href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;big_cone&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	small_cone_576 [label=small_cone href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;small_cone&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	hole_cyl_577 [label=hole_cyl href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;hole_cyl&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	root_573 -> default_574
+	default_574 -> big_cone_575
+	default_574 -> small_cone_576
+	default_574 -> hole_cyl_577
+}

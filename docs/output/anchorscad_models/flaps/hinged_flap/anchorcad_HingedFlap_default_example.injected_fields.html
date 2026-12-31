@@ -21,7 +21,7 @@
         </head>
         <body>
             <h1>Datatree Injected Fields for HingedFlap</h1>
-            <p>Flaps with a hinge. Bacically a couple of places with a hinge in the middle.<br/><br/>Args:<br/>    sep: Separation between the front and back of the flap.<br/>    w: Width of the flap<br/>    front_h: Height of the front of the flap<br/>    back_h: Height of the back of the flap<br/>    t: Thickness of the flap<br/>    st: Thickness of the screen<br/>    nib_r: Radius of hinge bar<br/>    seg_count: Number of segments in hinge bar<br/>    epsilon: Fudge factor<br/>    nib_ang_len: Angle length of inner hinge nib<br/>    nib_angle: Angle degrees of hinge nib<br/>    edge_len: Length between nib and edge og hinge<br/>    rx_angle: The sweep angle to extrude.<br/>    rx_convexity: Openscad convexity parameter.<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    rx_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    sleeve_inside_r: Inner radius<br/>    sleeve_outside_r: Outer radius<br/>    sleeve_start_angle: Start angle of sleeve<br/>    sleeve_end_angle: End angle of sleeve<br/>    sleeve_keyway_start_angle: Start angle of keyway<br/>    sleeve_keyway_end_angle: End angle of keyway<br/>Other args:<br/>    nib_metadata, rx_path_fn, sleeve_hide_cage, sleeve_epsilon, bar_cage_hide_cage, bar_ends_hide_cage</p>
+            <p>    Flaps with a hinge. Bacically a couple of places with a hinge in the middle.<br/>    <br/>Args:<br/>    sep: Separation between the front and back of the flap.<br/>    w: Width of the flap<br/>    front_h: Height of the front of the flap<br/>    back_h: Height of the back of the flap<br/>    t: Thickness of the flap<br/>    st: Thickness of the screen<br/>    nib_r: Radius of hinge bar<br/>    seg_count: Number of segments in hinge bar<br/>    epsilon: Fudge factor<br/>    nib_ang_len: Angle length of inner hinge nib<br/>    nib_angle: Angle degrees of hinge nib<br/>    edge_len: Length between nib and edge og hinge<br/>    rx_angle: The sweep angle to extrude.<br/>    rx_convexity: Openscad convexity parameter.<br/>    fn: fixed number of segments. Overrides fa and fs<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    rx_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    rx_profile: Open path of (signed offset, angle in degrees).<br/>    rx_profile_fn: Sampling resolution for the profile.<br/>    sleeve_inside_r: Inner radius<br/>    sleeve_outside_r: Outer radius<br/>    sleeve_start_angle: Start angle of sleeve<br/>    sleeve_end_angle: End angle of sleeve<br/>    sleeve_keyway_start_angle: Start angle of keyway<br/>    sleeve_keyway_end_angle: End angle of keyway<br/>Other args:<br/>    nib_metadata, rx_path_fn, sleeve_hide_cage, sleeve_epsilon, bar_cage_hide_cage, bar_ends_hide_cage</p>
             <table>
                 <thead>
                     <tr>
@@ -65,7 +65,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>hide_cage</td>
-                    <td><a href='<function cageof at 0x000001F171B77740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10d8daca0>'>cageof</a></td>
                 </tr>
                 </table>
                         </td>
@@ -96,7 +96,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>hide_cage</td>
-                    <td><a href='<function cageof at 0x000001F171B77740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10d8daca0>'>cageof</a></td>
                 </tr>
                 </table>
                         </td>
@@ -762,6 +762,84 @@
                     </tr>
                     
                 <tr>
+                    <td>rx_profile</td>
+                    <td>rx_profile</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rx_profile_fn</td>
+                    <td>rx_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeBar'>'>HingeBar</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rx_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.hinges.Hinge.HingeHole'>'>HingeHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
                     <td>rx_use_polyhedrons</td>
                     <td>rx_use_polyhedrons</td>
                     <td><a href='<class 'anchorscad_models.hinges.Hinge.Hinge'>'>Hinge</a></td>
@@ -949,7 +1027,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>hide_cage</td>
-                    <td><a href='<function cageof at 0x000001F171B77740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10d8daca0>'>cageof</a></td>
                 </tr>
                 </table>
                         </td>
@@ -965,7 +1043,7 @@
                             <table>
                 <tr>
                 <td>&nbsp;</td>    <td>hide_cage</td>
-                    <td><a href='<function cageof at 0x000001F171B77740>'>cageof</a></td>
+                    <td><a href='<function cageof at 0x10d8daca0>'>cageof</a></td>
                 </tr>
                 </table>
                         </td>

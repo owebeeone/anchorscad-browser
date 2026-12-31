@@ -1,0 +1,900 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for DoorHolderHook</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for DoorHolderHook</h1>
+            <p>    The hook component of the door holder.<br/>    <br/>Args:<br/>    hook_length: The length of the hook.<br/>    hook_thickness: The thickness of the hook.<br/>    ring_thickness: Ring thickness.<br/>    hook_segment_size: The size of the hook segments.<br/>    hook_width: The width of the hook.<br/>    hook_twist: The twist of the extrusion in degrees.<br/>    hook_slices: The number of slices to use for the extrusion if twist is applied.<br/>    hook_scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    hook_path_fn: The number of facets to use for the extrusion.<br/>    hook_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    hook_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    hook_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    hook_profile: Open path of (signed offset, height).<br/>    hook_profile_fn: Sampling resolution for the profile.<br/>    ring_r_upper: Inner upper ring radius.<br/>    ring_r_lower: Inner lower ring radius.<br/>    ring_r_outer: Outer ring radius.<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    ring_angle: The sweep angle to extrude.<br/>    ring_convexity: Openscad convexity parameter.<br/>    ring_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    ring_profile: Open path of (signed offset, angle in degrees).<br/>    ring_profile_fn: Sampling resolution for the profile.<br/>    screw_size_name: The name of the screw size.<br/>    screw_angle: The angle of the screw hole.<br/>    screw_offset: The X offsets of the screw holes.<br/>    axle_r: The radius of the axle hole. Note the 0.1 increase for printer tolerance.<br/>Other args:<br/>    hide_cage, ring_path_fn, screw_include_thru_shaft, screw_tap_shaft_dia_delta, screw_access_hole_depth, screw_shaft_taper_length, screw_shaft_dims, screw_head_dims, screw_head_depth_factor, screw_head_sink_factor, screw_as_solid, screw_hide_cage, screw_shaft_hide_cage</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingScaffold'>'>DoorHolderRingScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingScaffold'>'>DoorHolderRingScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingScaffold'>'>DoorHolderRingScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hide_cage</td>
+                    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingScaffold'>'>DoorHolderRingScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x109556ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>hook_cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hook_cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hook_length</td>
+                    <td>hook_length</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderHookPath'>'>DoorHolderHookPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hook_path</td>
+                    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hook_path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hook_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hook_profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hook_scale</td>
+                    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hook_segment_size</td>
+                    <td>hook_segment_size</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderHookPath'>'>DoorHolderHookPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hook_slices</td>
+                    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hook_thickness</td>
+                    <td>hook_thickness</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderHookPath'>'>DoorHolderHookPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hook_twist</td>
+                    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hook_use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hook_width</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hook_width</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>pin_hole_r</td>
+                    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_angle</td>
+                    <td>ring_angle</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ring_angle</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingScaffold'>'>DoorHolderRingScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>ring_convexity</td>
+                    <td>ring_convexity</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ring_convexity</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingScaffold'>'>DoorHolderRingScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>ring_path_fn</td>
+                    <td>ring_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ring_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingScaffold'>'>DoorHolderRingScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>ring_profile</td>
+                    <td>ring_profile</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ring_profile</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingScaffold'>'>DoorHolderRingScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>ring_profile_fn</td>
+                    <td>ring_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ring_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingScaffold'>'>DoorHolderRingScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>ring_r_lower</td>
+                    <td>ring_r_lower</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ring_r_lower</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingScaffold'>'>DoorHolderRingScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ring_r_lower</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingPath'>'>DoorHolderRingPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>ring_r_outer</td>
+                    <td>ring_r_outer</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ring_r_outer</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingScaffold'>'>DoorHolderRingScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ring_r_outer</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingPath'>'>DoorHolderRingPath</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>ring_r_upper</td>
+                    <td>ring_r_upper</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ring_r_upper</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingScaffold'>'>DoorHolderRingScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ring_r_upper</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingPath'>'>DoorHolderRingPath</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>ring_thickness</td>
+                    <td>ring_thickness</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderHookPath'>'>DoorHolderHookPath</a></td>
+                </tr>
+                
+                <tr>
+                    <td>ring_thickness</td>
+                    <td>ring_thickness</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ring_thickness</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingScaffold'>'>DoorHolderRingScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ring_thickness</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingPath'>'>DoorHolderRingPath</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>ring_use_polyhedrons</td>
+                    <td>ring_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>ring_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRingScaffold'>'>DoorHolderRingScaffold</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_access_hole_depth</td>
+                    <td>screw_access_hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>access_hole_depth</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_angle</td>
+                    <td>screw_angle</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_as_solid</td>
+                    <td>screw_as_solid</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>as_solid</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_head_depth_factor</td>
+                    <td>screw_head_depth_factor</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>head_depth_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_head_dims</td>
+                    <td>screw_head_dims</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>head_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_head_sink_factor</td>
+                    <td>screw_head_sink_factor</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>head_sink_factor</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_hide_cage</td>
+                    <td>screw_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x109556ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_include_thru_shaft</td>
+                    <td>screw_include_thru_shaft</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>include_thru_shaft</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_offset</td>
+                    <td>screw_offset</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                <tr>
+                    <td>screw_shaft_dims</td>
+                    <td>screw_shaft_dims</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_dims</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_shaft_hide_cage</td>
+                    <td>screw_shaft_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x109556ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_shaft_taper_length</td>
+                    <td>screw_shaft_taper_length</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>shaft_taper_length</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_size_name</td>
+                    <td>screw_size_name</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>size_name</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>screw_tap_shaft_dia_delta</td>
+                    <td>screw_tap_shaft_dia_delta</td>
+                    <td><a href='<class 'anchorscad_models.door_holder.auto_door_holder.DoorHolderRing'>'>DoorHolderRing</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>tap_shaft_dia_delta</td>
+                    <td><a href='<class 'anchorscad_models.screws.CountersunkScrew.CountersunkScrew'>'>CountersunkScrew</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

@@ -1,0 +1,722 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for DrainWedge</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for DrainWedge</h1>
+            <p>Alernative to the DrainHolder, this allows the 100mm PVC pipe to <br/>    fit and wedge into the drain hole. It has a lip at the base to prevent<br/>    the pipe from falling through. This should take far less time and material<br/>    to print.<br/>    <br/>Args:<br/>    h: Height of wedge<br/>    r_holder_thickness: Thickness of holder<br/>    r_flange: Outer radius of drain<br/>    r_flange_inner_flat: Flat component of inner flange<br/>    r_flange_inner: Inner radius of drain<br/>    h_flange_inner: Height of flange<br/>    r_drain_inner: Inner radius of drain<br/>    h_drain_inner: Height of drain<br/>    r_drain_lip: Radius of drain lip<br/>    h_small_drain: Height of small drain<br/>    t_flange: Thickness of flange<br/>    pipe_side_upper_interference: Interference of upper pipe side<br/>    pipe_side_lower_interference: Interference of lower pipe side<br/>    pipe_side_h: Height of pipe side<br/>    drain_side_upper_interference: Interference of upper pipe side<br/>    drain_side_lower_interference: Interference of lower pipe side<br/>    inside_r: Inside radius of pipe<br/>    pipe_offset: Offset of pipe from base of flange<br/>    h_base_plate: Height of base plate<br/>    drain_outline_inner_r: Inner radius of drain<br/>    base_bevel_r: Radius of base bevel<br/>    h_trim: Height to trim<br/>    wedge_angle: The sweep angle to extrude.<br/>    wedge_convexity: Openscad convexity parameter.<br/>    fn: Number of facets<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    wedge_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    wedge_profile: Open path of (signed offset, angle in degrees).<br/>    wedge_profile_fn: Sampling resolution for the profile.<br/>    outside_r: Radius of pipe<br/>    hole_h_delta: Delta height of hole<br/>    sweep_angle: Angle of the pie slice<br/>Other args:<br/>    wedge_path_fn</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>base_bevel_r</td>
+                    <td>base_bevel_r</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>drain_outline_inner_r</td>
+                    <td>drain_outline_inner_r</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>drain_side_lower_interference</td>
+                    <td>drain_side_lower_interference</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>drain_side_upper_interference</td>
+                    <td>drain_side_upper_interference</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipeShell'>'>DrainPipeShell</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipe'>'>DrainPipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipeShell'>'>DrainPipeShell</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipe'>'>DrainPipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipeShell'>'>DrainPipeShell</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipe'>'>DrainPipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>h</td>
+                    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipeShell'>'>DrainPipeShell</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipe'>'>DrainPipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>h_base_plate</td>
+                    <td>h_base_plate</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h_drain_inner</td>
+                    <td>h_drain_inner</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h_flange_inner</td>
+                    <td>h_flange_inner</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h_small_drain</td>
+                    <td>h_small_drain</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h_trim</td>
+                    <td>h_trim</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>hole_h_delta</td>
+                    <td>hole_h_delta</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipeShell'>'>DrainPipeShell</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hole_h_delta</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipe'>'>DrainPipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hole_h_delta</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>inside_r</td>
+                    <td>inside_r</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>inside_r</td>
+                    <td>inside_r</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipeShell'>'>DrainPipeShell</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>inside_r</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipe'>'>DrainPipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>inside_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outside_r</td>
+                    <td>outside_r</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipeShell'>'>DrainPipeShell</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outside_r</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipe'>'>DrainPipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>outside_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>r_top</td>
+                    <td><a href='<class 'anchorscad.core.Cone'>'>Cone</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>pipe_offset</td>
+                    <td>pipe_offset</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>pipe_side_h</td>
+                    <td>pipe_side_h</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>pipe_side_lower_interference</td>
+                    <td>pipe_side_lower_interference</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>pipe_side_upper_interference</td>
+                    <td>pipe_side_upper_interference</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_drain_inner</td>
+                    <td>r_drain_inner</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_drain_lip</td>
+                    <td>r_drain_lip</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_flange</td>
+                    <td>r_flange</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_flange_inner</td>
+                    <td>r_flange_inner</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_flange_inner_flat</td>
+                    <td>r_flange_inner_flat</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_holder_thickness</td>
+                    <td>r_holder_thickness</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>sweep_angle</td>
+                    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipeShell'>'>DrainPipeShell</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainPipe'>'>DrainPipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pipe'>'>Pipe</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.pipe.Pie'>'>Pie</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>t_flange</td>
+                    <td>t_flange</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainWedgeOutline'>'>DrainWedgeOutline</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wedge_angle</td>
+                    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wedge_convexity</td>
+                    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wedge_path</td>
+                    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wedge_path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wedge_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wedge_profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wedge_use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

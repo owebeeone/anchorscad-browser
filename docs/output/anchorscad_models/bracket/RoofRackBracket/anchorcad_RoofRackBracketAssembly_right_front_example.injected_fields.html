@@ -1,0 +1,1661 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for RoofRackBracketAssembly</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for RoofRackBracketAssembly</h1>
+            <p>Full assembly of the roof rack bracket. This is a block with a hole <br/>    for the roof rack bar and a U bolt. The roof rack hole can be slanted for <br/>    pitch and yaw to accommodate the curve of the car&#x27;s turret.<br/>Args:<br/>    label: Embossed label to distinguish the different variations.<br/>    bolt_cutout_ubolt_inner_r: Offset of the stadium path<br/>    bolt_cutout_ubolt_w: Width of the stadium<br/>    bolt_cutout_ubolt_t: Top width of the stadium<br/>    bolt_cutout_ubolt_offset: Offset of the stadium path<br/>    bolt_cutout_ubolt_square_left: Square the left side of the stadium<br/>    bolt_cutout_ubolt_square_right: Square the right side of the stadium<br/>    bolt_cutout_ubolt_h: The height of the extrusion.<br/>    bolt_cutout_ubolt_lin_extrude_twist: The twist of the extrusion in degrees.<br/>    bolt_cutout_ubolt_lin_extrude_slices: The number of slices to use for the extrusion if twist is applied.<br/>    bolt_cutout_ubolt_lin_extrude_scale: The scale of the extrusion in X and Y.<br/>    bolt_cutout_ubolt_lin_extrude_path_fn: The number of facets to use for the extrusion.<br/>    bolt_cutout_ubolt_lin_extrude_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    bolt_cutout_ubolt_lin_extrude_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    bolt_cutout_ubolt_lin_extrude_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    bolt_cutout_ubolt_lin_extrude_profile: Open path of (signed offset, height).<br/>    bolt_cutout_ubolt_lin_extrude_profile_fn: Sampling resolution for the profile.<br/>    bolt_cutout_ubolt_rot_extrude_convexity: Openscad convexity parameter.<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    bolt_cutout_ubolt_rot_extrude_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    bolt_cutout_ubolt_rot_extrude_profile: Open path of (signed offset, angle in degrees).<br/>    bolt_cutout_ubolt_rot_extrude_profile_fn: Sampling resolution for the profile.<br/>    label_depth: Depth of text<br/>    label_size: Height of text<br/>    label_font: Font name for rendering.<br/>    label_spacing: Character spacing.<br/>    label_direction: Direction of rendering, ltr, rtl, ttb or btt<br/>    label_language: Language being rendered.<br/>    label_script: Script being rendered.<br/>Other args:<br/>    bolt_cutout_d, bolt_cutout_base_w, bolt_cutout_depth, fn, bolt_cutout_ubolt_hide_cage, bolt_cutout_ubolt_sweep_angle, bolt_cutout_ubolt_rot_extrude_path_fn, rack_hole_width, rack_hole_outline_thickness, rack_hole_outline_min_thickness, rack_hole_outline_width, rack_hole_outline_maximal_thickness_x, rack_hole_outline_minimum_thickness_x, rack_hole_notch_r, margin, vmargin, vbase_size, block_width, rack_hole_pitch, rack_hole_yaw, epsilon, slit_size, slit_margin, slit_open, label_halign, label_valign, label_offset_r, label_offset_delta, label_offset_chamfer, label_offset__fa, label_offset__fs, label_offset__fn</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>base_block_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Box'>'>Box</a></td>
+                </tr>
+                
+                <tr>
+                    <td>block_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Box'>'>Box</a></td>
+                </tr>
+                
+                <tr>
+                    <td>bolt_cutout_base_w</td>
+                    <td>base_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                <tr>
+                    <td>bolt_cutout_d</td>
+                    <td>d</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                <tr>
+                    <td>bolt_cutout_depth</td>
+                    <td>depth</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                <tr>
+                    <td>bolt_cutout_ubolt_h</td>
+                    <td>ubolt_h</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_hide_cage</td>
+                    <td>ubolt_hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hide_cage</td>
+                    <td><a href='<function cageof at 0x10b492ca0>'>cageof</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_inner_r</td>
+                    <td>ubolt_inner_r</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>inner_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>inner_r</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>offset</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_lin_extrude_cut_planes</td>
+                    <td>ubolt_lin_extrude_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_lin_extrude_cut_planes_debug</td>
+                    <td>ubolt_lin_extrude_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_lin_extrude_path_fn</td>
+                    <td>ubolt_lin_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_lin_extrude_profile</td>
+                    <td>ubolt_lin_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_lin_extrude_profile_fn</td>
+                    <td>ubolt_lin_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_lin_extrude_scale</td>
+                    <td>ubolt_lin_extrude_scale</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_scale</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_scale</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_lin_extrude_slices</td>
+                    <td>ubolt_lin_extrude_slices</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_slices</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_slices</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_lin_extrude_twist</td>
+                    <td>ubolt_lin_extrude_twist</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_twist</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_twist</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_lin_extrude_use_polyhedrons</td>
+                    <td>ubolt_lin_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>lin_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_offset</td>
+                    <td>ubolt_offset</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>offset</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>offset</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>offset</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_rot_extrude_convexity</td>
+                    <td>ubolt_rot_extrude_convexity</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_convexity</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_convexity</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_rot_extrude_path_fn</td>
+                    <td>ubolt_rot_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_rot_extrude_profile</td>
+                    <td>ubolt_rot_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_rot_extrude_profile_fn</td>
+                    <td>ubolt_rot_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_rot_extrude_use_polyhedrons</td>
+                    <td>ubolt_rot_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>rot_extrude_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_square_left</td>
+                    <td>ubolt_square_left</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_left</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_square_right</td>
+                    <td>ubolt_square_right</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>square_right</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_sweep_angle</td>
+                    <td>ubolt_sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>sweep_angle</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_t</td>
+                    <td>ubolt_t</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>t</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>bolt_cutout_ubolt_w</td>
+                    <td>ubolt_w</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumOutline'>'>StadiumOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketHole'>'>RoofRackBracketHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>_fa</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumPrism'>'>StadiumPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketHole'>'>RoofRackBracketHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>_fn</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketUBoltCutout'>'>RoofRackBracketUBoltCutout</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumSequence'>'>StadiumSequence</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.stadium.StadiumRevolution'>'>StadiumRevolution</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketHole'>'>RoofRackBracketHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>_fs</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label</td>
+                    <td>text</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>text</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label_depth</td>
+                    <td>depth</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                <tr>
+                    <td>label_direction</td>
+                    <td>direction</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>direction</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label_font</td>
+                    <td>font</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>font</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label_halign</td>
+                    <td>halign</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>halign</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label_language</td>
+                    <td>language</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>language</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label_offset__fa</td>
+                    <td>offset__fa</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>_fa</td>
+                    <td><a href='<class 'pythonopenscad.base.Offset'>'>Offset</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label_offset__fn</td>
+                    <td>offset__fn</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>_fn</td>
+                    <td><a href='<class 'pythonopenscad.base.Offset'>'>Offset</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label_offset__fs</td>
+                    <td>offset__fs</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>_fs</td>
+                    <td><a href='<class 'pythonopenscad.base.Offset'>'>Offset</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label_offset_chamfer</td>
+                    <td>offset_chamfer</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>chamfer</td>
+                    <td><a href='<class 'pythonopenscad.base.Offset'>'>Offset</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label_offset_delta</td>
+                    <td>offset_delta</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>delta</td>
+                    <td><a href='<class 'pythonopenscad.base.Offset'>'>Offset</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label_offset_r</td>
+                    <td>offset_r</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'pythonopenscad.base.Offset'>'>Offset</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label_script</td>
+                    <td>script</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>script</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>size</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label_spacing</td>
+                    <td>spacing</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>spacing</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>label_valign</td>
+                    <td>valign</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>valign</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rack_hole_notch_r</td>
+                    <td>notch_r</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketHole'>'>RoofRackBracketHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rack_hole_outline_maximal_thickness_x</td>
+                    <td>outline_maximal_thickness_x</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketHole'>'>RoofRackBracketHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>maximal_thickness_x</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBarOutline'>'>RoofRackBarOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rack_hole_outline_min_thickness</td>
+                    <td>outline_min_thickness</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketHole'>'>RoofRackBracketHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>min_thickness</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBarOutline'>'>RoofRackBarOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rack_hole_outline_minimum_thickness_x</td>
+                    <td>outline_minimum_thickness_x</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketHole'>'>RoofRackBracketHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>minimum_thickness_x</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBarOutline'>'>RoofRackBarOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rack_hole_outline_thickness</td>
+                    <td>outline_thickness</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketHole'>'>RoofRackBracketHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>thickness</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBarOutline'>'>RoofRackBarOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rack_hole_outline_width</td>
+                    <td>outline_width</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketHole'>'>RoofRackBracketHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>width</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBarOutline'>'>RoofRackBarOutline</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>rack_hole_width</td>
+                    <td>width</td>
+                    <td><a href='<class 'anchorscad_models.bracket.RoofRackBracket.RoofRackBracketHole'>'>RoofRackBracketHole</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.core.Cylinder'>'>Cylinder</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>slit_hole_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Box'>'>Box</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

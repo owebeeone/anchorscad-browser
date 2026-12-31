@@ -1,0 +1,14 @@
+digraph default {
+	graph [rankdir=LR]
+	root_4 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_5 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nHolderSupported&quot;; console.log(s); alert(s);" tooltip=HolderSupported]
+	holder_supported_6 [label=holder_supported href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;holder_supported&#x27;\)\nHolderOutline&quot;; console.log(s); alert(s);" tooltip=HolderOutline]
+	holder_outline_7 [label=holder_outline href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;holder_supported&#x27;,\ &#x27;holder_outline&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	lens_outline_8 [label=lens_outline href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lens_outline&#x27;\)\nLensOutline&quot;; console.log(s); alert(s);" tooltip=LensOutline]
+	strip_outline_9 [label=strip_outline href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;lens_outline&#x27;,\ &#x27;strip_outline&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_4 -> default_5
+	default_5 -> holder_supported_6
+	holder_supported_6 -> holder_outline_7
+	default_5 -> lens_outline_8
+	lens_outline_8 -> strip_outline_9
+}

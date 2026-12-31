@@ -1,0 +1,37 @@
+digraph example9_cutter {
+    root_1219 [label="root"];
+    example9_cutter_1220 [label="example9_cutter"];
+    1221 [label="'l2',\ 0\.5,\ 0,\ post=rotX\(45\)"];
+    coords_1222 [label="coords"];
+    origin_1223 [label="origin"];
+    x_arrow_1224 [label="x_arrow"];
+    stem_1225 [label="stem"];
+    head_1226 [label="head"];
+    y_arrow_1227 [label="y_arrow"];
+    stem_1228 [label="stem"];
+    head_1229 [label="head"];
+    z_arrow_1230 [label="z_arrow"];
+    stem_1231 [label="stem"];
+    head_1232 [label="head"];
+    x_1233 [label="x"];
+    y_1234 [label="y"];
+    z_1235 [label="z"];
+    label_1236 [label="label"];
+    root_1219 -> example9_cutter_1220;
+    root_1219 -> 1221;
+    1221 -> coords_1222;
+    coords_1222 -> origin_1223;
+    coords_1222 -> x_arrow_1224;
+    x_arrow_1224 -> stem_1225;
+    x_arrow_1224 -> head_1226;
+    coords_1222 -> y_arrow_1227;
+    y_arrow_1227 -> stem_1228;
+    y_arrow_1227 -> head_1229;
+    coords_1222 -> z_arrow_1230;
+    z_arrow_1230 -> stem_1231;
+    z_arrow_1230 -> head_1232;
+    1221 -> x_1233;
+    1221 -> y_1234;
+    1221 -> z_1235;
+    1221 -> label_1236;
+}

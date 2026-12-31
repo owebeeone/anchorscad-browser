@@ -1,0 +1,8 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nHolderOutline&quot;; console.log(s); alert(s);" tooltip=HolderOutline]
+	holder_outline_3 [label=holder_outline href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;holder_outline&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_1 -> default_2
+	default_2 -> holder_outline_3
+}

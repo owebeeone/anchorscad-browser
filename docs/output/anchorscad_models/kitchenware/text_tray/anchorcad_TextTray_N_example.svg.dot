@@ -1,0 +1,10 @@
+digraph N {
+	graph [rankdir=LR]
+	root_21 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	N_22 [label=N href="javascript:s=&quot;\(&#x27;N&#x27;,\)\nTextTray&quot;; console.log(s); alert(s);" tooltip=TextTray]
+	base_23 [label=base href="javascript:s=&quot;\(&#x27;N&#x27;,\ &#x27;base&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	inner_24 [label=inner href="javascript:s=&quot;\(&#x27;N&#x27;,\ &#x27;inner&#x27;\)\nText&quot;; console.log(s); alert(s);" tooltip=Text]
+	root_21 -> N_22
+	N_22 -> base_23
+	N_22 -> inner_24
+}

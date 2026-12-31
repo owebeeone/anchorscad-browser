@@ -1,0 +1,27 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    box_3 [label="box"];
+    shell_4 [label="shell"];
+    hull_5 [label="hull"];
+    stack_6 [label="stack"];
+    cylinder_7 [label="\('cylinder',\ 0\)"];
+    cylinder_8 [label="\('cylinder',\ 1\)"];
+    cylinder_9 [label="\('cylinder',\ 2\)"];
+    cylinder_10 [label="\('cylinder',\ 3\)"];
+    cylinder_11 [label="\('cylinder',\ 4\)"];
+    cylinder_12 [label="\('cylinder',\ 5\)"];
+    bbox_13 [label="bbox"];
+    root_1 -> default_2;
+    default_2 -> box_3;
+    box_3 -> shell_4;
+    box_3 -> hull_5;
+    default_2 -> stack_6;
+    stack_6 -> cylinder_7;
+    stack_6 -> cylinder_8;
+    stack_6 -> cylinder_9;
+    stack_6 -> cylinder_10;
+    stack_6 -> cylinder_11;
+    stack_6 -> cylinder_12;
+    stack_6 -> bbox_13;
+}

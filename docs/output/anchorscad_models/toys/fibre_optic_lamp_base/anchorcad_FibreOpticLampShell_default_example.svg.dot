@@ -1,0 +1,10 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1540 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_1541 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nFibreOpticLampShell&quot;; console.log(s); alert(s);" tooltip=FibreOpticLampShell]
+	outer_1542 [label=outer href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;outer&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	inner_1543 [label=inner href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;inner&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	root_1540 -> default_1541
+	default_1541 -> outer_1542
+	default_1541 -> inner_1543
+}

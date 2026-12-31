@@ -21,7 +21,7 @@
         </head>
         <body>
             <h1>Datatree Injected Fields for AngleExtrusion</h1>
-            <p>&lt;description&gt;<br/><br/>Args:<br/>    w: Width of block<br/>    d: Height of block<br/>    t: Thickness of block<br/>    ibr: Inner bevel radius<br/>    obr: Outer bevel radius<br/>    ocbr: Outer corner bevel radius<br/>    icbr: Inner corner bevel radius<br/>    h: Height of the shape<br/>    twist: The twist of the extrusion in degrees.<br/>    slices: The number of slices to use for the extrusion if twist is applied.<br/>    scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    path_fn: The number of facets to use for the extrusion.<br/>    use_polyhedrons: If true will use polyhedrons to generate the extrusion.</p>
+            <p>    &lt;description&gt;<br/>    <br/>Args:<br/>    w: Width of block<br/>    d: Height of block<br/>    t: Thickness of block<br/>    ibr: Inner bevel radius<br/>    obr: Outer bevel radius<br/>    ocbr: Outer corner bevel radius<br/>    icbr: Inner corner bevel radius<br/>    h: Height of the shape<br/>    twist: The twist of the extrusion in degrees.<br/>    slices: The number of slices to use for the extrusion if twist is applied.<br/>    scale: The scale of the extrusion in X and Y.<br/>    fn: The number of facets to use for the extrusion.<br/>    path_fn: The number of facets to use for the extrusion.<br/>    use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    profile: Open path of (signed offset, height).<br/>    profile_fn: Sampling resolution for the profile.</p>
             <table>
                 <thead>
                     <tr>
@@ -33,6 +33,18 @@
                 <tbody>
         
                 <tr>
+                    <td>cut_planes</td>
+                    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>cut_planes_debug</td>
+                    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
                     <td>d</td>
                     <td>d</td>
                     <td><a href='<class 'anchorscad_models.basic.angle_extrusion.AngleExtrusionPathBuilder'>'>AngleExtrusionPathBuilder</a></td>
@@ -83,6 +95,18 @@
                 <tr>
                     <td>path_fn</td>
                     <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>profile_fn</td>
+                    <td>profile_fn</td>
                     <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
                 </tr>
                 

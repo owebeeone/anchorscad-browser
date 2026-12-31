@@ -1,0 +1,25 @@
+digraph default {
+    root_28 [label="root"];
+    default_29 [label="default"];
+    body_30 [label="body"];
+    left_31 [label="\('left',\ 1,\ 'foot'\)"];
+    left_32 [label="\('left',\ 1,\ 'rise'\)"];
+    left_33 [label="\('left',\ 1,\ 'arm'\)"];
+    left_34 [label="\('left',\ 2,\ 'foot'\)"];
+    left_35 [label="\('left',\ 2,\ 'rise'\)"];
+    left_36 [label="\('left',\ 2,\ 'arm'\)"];
+    right_37 [label="\('right',\ 1,\ 'foot'\)"];
+    right_38 [label="\('right',\ 1,\ 'rise'\)"];
+    right_39 [label="\('right',\ 1,\ 'arm'\)"];
+    root_28 -> default_29;
+    default_29 -> body_30;
+    default_29 -> left_31;
+    default_29 -> left_32;
+    default_29 -> left_33;
+    default_29 -> left_34;
+    default_29 -> left_35;
+    default_29 -> left_36;
+    default_29 -> right_37;
+    default_29 -> right_38;
+    default_29 -> right_39;
+}

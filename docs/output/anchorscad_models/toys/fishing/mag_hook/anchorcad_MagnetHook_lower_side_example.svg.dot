@@ -1,0 +1,28 @@
+digraph lower_side {
+	graph [rankdir=LR]
+	root_32 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	lower_side_33 [label=lower_side href="javascript:s=&quot;\(&#x27;lower_side&#x27;,\)\nMagnetHook&quot;; console.log(s); alert(s);" tooltip=MagnetHook]
+	hook_34 [label=hook href="javascript:s=&quot;\(&#x27;lower_side&#x27;,\ &#x27;hook&#x27;\)\nRegularPrism&quot;; console.log(s); alert(s);" tooltip=RegularPrism]
+	prism_35 [label=prism href="javascript:s=&quot;\(&#x27;lower_side&#x27;,\ &#x27;hook&#x27;,\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	36 [label="hook\-top" href="javascript:s=&quot;\(&#x27;lower_side&#x27;,\ &#x27;hook\-top&#x27;\)\nRegularPrism&quot;; console.log(s); alert(s);" tooltip=RegularPrism]
+	prism_37 [label=prism href="javascript:s=&quot;\(&#x27;lower_side&#x27;,\ &#x27;hook\-top&#x27;,\ &#x27;prism&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	cavity_38 [label=cavity href="javascript:s=&quot;\(&#x27;lower_side&#x27;,\ &#x27;cavity&#x27;\)\nMagnetCavity&quot;; console.log(s); alert(s);" tooltip=MagnetCavity]
+	magnet_39 [label=magnet href="javascript:s=&quot;\(&#x27;lower_side&#x27;,\ &#x27;cavity&#x27;,\ &#x27;magnet&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	string_40 [label=string href="javascript:s=&quot;\(&#x27;lower_side&#x27;,\ &#x27;cavity&#x27;,\ &#x27;string&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	hole_41 [label=hole href="javascript:s=&quot;\(&#x27;lower_side&#x27;,\ &#x27;cavity&#x27;,\ &#x27;hole&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	cutter_42 [label=cutter href="javascript:s=&quot;\(&#x27;lower_side&#x27;,\ &#x27;cutter&#x27;\)\nDoveTail&quot;; console.log(s); alert(s);" tooltip=DoveTail]
+	dovetail_cage_43 [label=dovetail_cage href="javascript:s=&quot;\(&#x27;lower_side&#x27;,\ &#x27;cutter&#x27;,\ &#x27;dovetail_cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	front_44 [label=front href="javascript:s=&quot;\(&#x27;lower_side&#x27;,\ &#x27;cutter&#x27;,\ &#x27;front&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_32 -> lower_side_33
+	lower_side_33 -> hook_34
+	hook_34 -> prism_35
+	lower_side_33 -> 36
+	36 -> prism_37
+	lower_side_33 -> cavity_38
+	cavity_38 -> magnet_39
+	cavity_38 -> string_40
+	cavity_38 -> hole_41
+	lower_side_33 -> cutter_42
+	cutter_42 -> dovetail_cage_43
+	cutter_42 -> front_44
+}

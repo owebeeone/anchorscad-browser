@@ -1,0 +1,13 @@
+digraph test {
+    root_23 [label="root"];
+    test_24 [label="test"];
+    block_25 [label="block"];
+    shell_26 [label="shell"];
+    hull_27 [label="hull"];
+    hole_28 [label="hole"];
+    root_23 -> test_24;
+    test_24 -> block_25;
+    block_25 -> shell_26;
+    block_25 -> hull_27;
+    test_24 -> hole_28;
+}

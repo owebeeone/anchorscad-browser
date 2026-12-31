@@ -1,0 +1,13 @@
+digraph default {
+    root_228 [label="root"];
+    default_229 [label="default"];
+    tapered_flange_230 [label="tapered_flange"];
+    extrusion_231 [label="extrusion"];
+    intersector_232 [label="intersector"];
+    stopper_233 [label="stopper"];
+    root_228 -> default_229;
+    default_229 -> tapered_flange_230;
+    tapered_flange_230 -> extrusion_231;
+    tapered_flange_230 -> intersector_232;
+    default_229 -> stopper_233;
+}

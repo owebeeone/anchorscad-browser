@@ -1,0 +1,519 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for DrainGuage</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for DrainGuage</h1>
+            <p>A guage for the drain lower part.<br/>    <br/>Args:<br/>    r_holder_thickness: Thickness of holder<br/>    r_flange: Outer radius of drain<br/>    r_flange_inner_flat: Flat component of inner flange<br/>    r_flange_inner: Inner radius of drain<br/>    h_flange_inner: Height of flange<br/>    r_drain_inner: Inner radius of drain<br/>    h_drain_inner: Height of drain<br/>    r_drain_lip: Radius of drain lip<br/>    h_small_drain: Height of small drain<br/>    t_flange: Thickness of flange<br/>    pipe_side_upper_interference: Interference of upper pipe side<br/>    pipe_side_lower_interference: Interference of lower pipe side<br/>    pipe_side_h: Height of pipe side<br/>    drain_side_upper_interference: Interference of upper pipe side<br/>    drain_side_lower_interference: Interference of lower pipe side<br/>    inside_r: Inside radius of pipe<br/>    pipe_offset: Offset of pipe from base of flange<br/>    h_base_plate: Height of base plate<br/>    guage_angle: The sweep angle to extrude.<br/>    guage_convexity: Openscad convexity parameter.<br/>    fn: Number of facets<br/>    fa: minimum angle (in degrees) of each segment<br/>    fs: minimum length of each segment<br/>    guage_use_polyhedrons: Use polyhedrons instead of rotate_extrude.<br/>    guage_profile: Open path of (signed offset, angle in degrees).<br/>    guage_profile_fn: Sampling resolution for the profile.<br/>    text_depth: Depth of text<br/>    text_size: Height of text<br/>    text_font: Font name for rendering.<br/>    text_valign: Vertical alignment. top, center, centre, baseline or bottom<br/>    text_spacing: Character spacing.<br/>    text_direction: Direction of rendering, ltr, rtl, ttb or btt<br/>    text_language: Language being rendered.<br/>    text_script: Script being rendered.<br/>Other args:<br/>    guage_path_fn, text_halign, text_offset_r, text_offset_delta, text_offset_chamfer, text_offset__fa, text_offset__fs, text_offset__fn</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>drain_side_lower_interference</td>
+                    <td>drain_side_lower_interference</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>drain_side_upper_interference</td>
+                    <td>drain_side_upper_interference</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>_fa</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>_fn</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>_fs</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>guage_angle</td>
+                    <td>angle</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>guage_convexity</td>
+                    <td>convexity</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>guage_path</td>
+                    <td>path</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>guage_path_fn</td>
+                    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>guage_profile</td>
+                    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>guage_profile_fn</td>
+                    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>guage_use_polyhedrons</td>
+                    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.RotateExtrude'>'>RotateExtrude</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h_base_plate</td>
+                    <td>h_base_plate</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h_drain_inner</td>
+                    <td>h_drain_inner</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h_flange_inner</td>
+                    <td>h_flange_inner</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>h_small_drain</td>
+                    <td>h_small_drain</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>inside_r</td>
+                    <td>inside_r</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>pipe_offset</td>
+                    <td>pipe_offset</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>pipe_side_h</td>
+                    <td>pipe_side_h</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>pipe_side_lower_interference</td>
+                    <td>pipe_side_lower_interference</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>pipe_side_upper_interference</td>
+                    <td>pipe_side_upper_interference</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_drain_inner</td>
+                    <td>r_drain_inner</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_drain_lip</td>
+                    <td>r_drain_lip</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_flange</td>
+                    <td>r_flange</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_flange_inner</td>
+                    <td>r_flange_inner</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_flange_inner_flat</td>
+                    <td>r_flange_inner_flat</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>r_holder_thickness</td>
+                    <td>r_holder_thickness</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>t_flange</td>
+                    <td>t_flange</td>
+                    <td><a href='<class 'anchorscad_models.plumbing.tank_drain.tank_drain.DrainGuageProfile'>'>DrainGuageProfile</a></td>
+                </tr>
+                
+                <tr>
+                    <td>text_depth</td>
+                    <td>depth</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                <tr>
+                    <td>text_direction</td>
+                    <td>direction</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>direction</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>text_font</td>
+                    <td>font</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>font</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>text_halign</td>
+                    <td>halign</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>halign</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>text_language</td>
+                    <td>language</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>language</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>text_offset__fa</td>
+                    <td>offset__fa</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>_fa</td>
+                    <td><a href='<class 'pythonopenscad.base.Offset'>'>Offset</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>text_offset__fn</td>
+                    <td>offset__fn</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>_fn</td>
+                    <td><a href='<class 'pythonopenscad.base.Offset'>'>Offset</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>text_offset__fs</td>
+                    <td>offset__fs</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>_fs</td>
+                    <td><a href='<class 'pythonopenscad.base.Offset'>'>Offset</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>text_offset_chamfer</td>
+                    <td>offset_chamfer</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>chamfer</td>
+                    <td><a href='<class 'pythonopenscad.base.Offset'>'>Offset</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>text_offset_delta</td>
+                    <td>offset_delta</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>delta</td>
+                    <td><a href='<class 'pythonopenscad.base.Offset'>'>Offset</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>text_offset_r</td>
+                    <td>offset_r</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>r</td>
+                    <td><a href='<class 'pythonopenscad.base.Offset'>'>Offset</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>text_script</td>
+                    <td>script</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>script</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>text_size</td>
+                    <td>size</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>size</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>text_spacing</td>
+                    <td>spacing</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>spacing</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>text_text</td>
+                    <td>text</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>text</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>text_valign</td>
+                    <td>valign</td>
+                    <td><a href='<class 'anchorscad.core.Text'>'>Text</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>valign</td>
+                    <td><a href='<class 'pythonopenscad.base.Text'>'>Text</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

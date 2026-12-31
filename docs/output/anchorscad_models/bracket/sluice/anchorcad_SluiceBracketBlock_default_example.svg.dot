@@ -1,0 +1,66 @@
+digraph default {
+	graph [rankdir=LR]
+	root_1 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	default_2 [label=default href="javascript:s=&quot;\(&#x27;default&#x27;,\)\nSluiceBracketBlock&quot;; console.log(s); alert(s);" tooltip=SluiceBracketBlock]
+	cage_3 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;cage&#x27;\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	extrusion_4 [label=extrusion href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;extrusion&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	brace_5 [label=brace href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;brace&#x27;\)\nAngleExtrusion&quot;; console.log(s); alert(s);" tooltip=AngleExtrusion]
+	extrusion_6 [label=extrusion href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;brace&#x27;,\ &#x27;extrusion&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	7 [label="tnut\-front" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-front&#x27;\)\nTnut&quot;; console.log(s); alert(s);" tooltip=Tnut]
+	cage_8 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-front&#x27;,\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	flat_9 [label=flat href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-front&#x27;,\ &#x27;flat&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	bevel_10 [label=bevel href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-front&#x27;,\ &#x27;bevel&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	shaft_11 [label=shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-front&#x27;,\ &#x27;shaft&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	shaft_extension_12 [label=shaft_extension href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-front&#x27;,\ &#x27;shaft_extension&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	wing_13 [label="\('wing',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-front&#x27;,\ \(&#x27;wing&#x27;,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	wing_14 [label="\('wing',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-front&#x27;,\ \(&#x27;wing&#x27;,\ 1\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	wing_15 [label="\('wing',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-front&#x27;,\ \(&#x27;wing&#x27;,\ 2\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	wing_16 [label="\('wing',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-front&#x27;,\ \(&#x27;wing&#x27;,\ 3\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	17 [label="tnut\-back" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-back&#x27;\)\nTnut&quot;; console.log(s); alert(s);" tooltip=Tnut]
+	cage_18 [label=cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-back&#x27;,\ &#x27;cage&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	flat_19 [label=flat href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-back&#x27;,\ &#x27;flat&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	bevel_20 [label=bevel href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-back&#x27;,\ &#x27;bevel&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	shaft_21 [label=shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-back&#x27;,\ &#x27;shaft&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	shaft_extension_22 [label=shaft_extension href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-back&#x27;,\ &#x27;shaft_extension&#x27;\)\nCylinder&quot;; console.log(s); alert(s);" tooltip=Cylinder]
+	wing_23 [label="\('wing',\ 0\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-back&#x27;,\ \(&#x27;wing&#x27;,\ 0\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	wing_24 [label="\('wing',\ 1\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-back&#x27;,\ \(&#x27;wing&#x27;,\ 1\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	wing_25 [label="\('wing',\ 2\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-back&#x27;,\ \(&#x27;wing&#x27;,\ 2\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	wing_26 [label="\('wing',\ 3\)" href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;tnut\-back&#x27;,\ \(&#x27;wing&#x27;,\ 3\)\)\nBox&quot;; console.log(s); alert(s);" tooltip=Box]
+	screw_27 [label=screw href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;screw&#x27;\)\nCountersunkScrew&quot;; console.log(s); alert(s);" tooltip=CountersunkScrew]
+	screw_cage_28 [label=screw_cage href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;screw&#x27;,\ &#x27;screw_cage&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	tap_shaft_29 [label=tap_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;screw&#x27;,\ &#x27;tap_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	thru_shaft_30 [label=thru_shaft href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;screw&#x27;,\ &#x27;thru_shaft&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	access_hole_31 [label=access_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;screw&#x27;,\ &#x27;access_hole&#x27;\)\nCone&quot;; console.log(s); alert(s);" tooltip=Cone]
+	screw_hole_32 [label=screw_hole href="javascript:s=&quot;\(&#x27;default&#x27;,\ &#x27;screw&#x27;,\ &#x27;screw_hole&#x27;\)\nRotateExtrude&quot;; console.log(s); alert(s);" tooltip=RotateExtrude]
+	root_1 -> default_2
+	default_2 -> cage_3
+	default_2 -> extrusion_4
+	default_2 -> brace_5
+	brace_5 -> extrusion_6
+	default_2 -> 7
+	7 -> cage_8
+	7 -> flat_9
+	7 -> bevel_10
+	7 -> shaft_11
+	7 -> shaft_extension_12
+	7 -> wing_13
+	7 -> wing_14
+	7 -> wing_15
+	7 -> wing_16
+	default_2 -> 17
+	17 -> cage_18
+	17 -> flat_19
+	17 -> bevel_20
+	17 -> shaft_21
+	17 -> shaft_extension_22
+	17 -> wing_23
+	17 -> wing_24
+	17 -> wing_25
+	17 -> wing_26
+	default_2 -> screw_27
+	screw_27 -> screw_cage_28
+	screw_27 -> tap_shaft_29
+	screw_27 -> thru_shaft_30
+	screw_27 -> access_hole_31
+	screw_27 -> screw_hole_32
+}

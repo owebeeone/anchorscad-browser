@@ -1,0 +1,19 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    tag_3 [label="tag"];
+    prism_4 [label="prism"];
+    lower_tag_5 [label="lower_tag"];
+    prism_6 [label="prism"];
+    upper_tag_7 [label="upper_tag"];
+    prism_8 [label="prism"];
+    hole_9 [label="hole"];
+    root_1 -> default_2;
+    default_2 -> tag_3;
+    tag_3 -> prism_4;
+    default_2 -> lower_tag_5;
+    lower_tag_5 -> prism_6;
+    default_2 -> upper_tag_7;
+    upper_tag_7 -> prism_8;
+    default_2 -> hole_9;
+}

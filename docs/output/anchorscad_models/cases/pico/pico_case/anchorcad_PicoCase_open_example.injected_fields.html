@@ -1,0 +1,2202 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Datatree Injected Fields for PicoCase</title>
+            <style>
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                th, td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                }
+                th {
+                    background-color: #4CAF50;
+                    color: white;
+                }
+            </style>
+        </head>
+        <body>
+            <h1>Datatree Injected Fields for PicoCase</h1>
+            <p>Both halves of the case around a Pico.<br/>Args:<br/>    outline_board_size: The board size in mm<br/>    outline_bevel_radius: Radius of the board corners<br/>    fn: Number of facets in curves<br/>    headroom: Clear height above the board. Increase it for a taller lid (mm)<br/>    underside: Clear height below the board (mm)<br/>    wall: Thickness of the walls (mm)<br/>    floor: Thickness of the floor and the roof (mm)<br/>    end_gap: Gap at each end of the board (mm)<br/>    side_gap: Gap at each side of the board, room for the snaps (mm)<br/>    corner_radius: Radius of the vertical edges (mm)<br/>    edge_chamfer: Width of the chamfer on the outer rims (mm)<br/>    edge_angle: Slope of the chamfer from vertical, low enough to print without support (degrees)<br/>    epsilon: Overlap between joined shapes (mm)<br/>    snap_positions: Where the lid snaps are along each side, from the middle (mm)<br/>    clip_positions: Where the board clips are along each side, from the middle (mm)<br/>    post_r: Radius of the posts under the mounting holes (mm)<br/>    pin_r: Radius of the pins in the mounting holes (mm)<br/>    clip_width: Width of the clip (mm)<br/>    clip_thickness: Thickness of the arm (mm)<br/>    clip_overlap: How far the hook reaches over the board (mm)<br/>    clip_catch_angle: Slope under the hook from vertical (degrees)<br/>    clip_fit: Gap between the board edge and the arm (mm)<br/>    clip_play: Gap between the edge of the board and the hook (mm)<br/>    clip_slot_depth: How far the slots go into the floor (mm)<br/>    clip_slot_width: Width of the slot at each side of the arm (mm)<br/>    clip_hook_height: Height of the hook (mm)<br/>    clip_epsilon: Overlap between joined shapes (mm)<br/>    snap_width: Width of the arm (mm)<br/>    snap_side_fit: Gap at each side of the hook (mm)<br/>    snap_catch_depth: Seam to the catching face of the hook (mm)<br/>    snap_catch_play: Gap above the hook (mm)<br/>    snap_hook_height: Height of the hook including lead-in (mm)<br/>    snap_epsilon: Overlap between joined shapes (mm)<br/>    bootsel_r: Radius of the hole above BOOTSEL, 0 for none (mm)<br/>    tongue_length: Length of the locating tongues (mm)<br/>    tongue_thickness: Thickness of the locating tongues (mm)<br/>    tongue_depth: How far the tongues go into the base (mm)<br/>    tongue_fit: Gap around the tongues (mm)<br/>    snap_thickness: Thickness of the arm (mm)<br/>    snap_engagement: How far the hook reaches into the wall (mm)<br/>    snap_fit: Gap between the arm and the wall (mm)<br/>    snap_catch_angle: Hook catch slope from vertical (degrees)<br/>    snap_max_length: Limit on the length of arm that bends (mm)<br/>    snap_relief: Depth cut from the lid wall behind the arm (mm)<br/>    snap_relief_margin: Extra relief at each side of the arm (mm)<br/>    snap_root_radius: Fillet where the arm meets the roof (mm)<br/>    outline_pin_pitch: Distance between pins (mm)<br/>    outline_pin_r: Radius of the pin holes (mm)<br/>    outline_pin_inset: Board edge to the centre of the pin holes (mm)<br/>    outline_debug_inset: Board edge to the debug pin holes (mm)<br/>    outline_pad_width: Width of the pads (mm)<br/>    outline_pad_height: How far the pads stand off the board (mm)<br/>    outline_pin_fn: Number of facets in the pin holes<br/>    outline_label_components: Give each component and pin its own label and material<br/>    lift: How far the lid is lifted off the base (mm)<br/>    show_board: Include the board<br/>    show_headers: Include pin headers<br/>    header_pins_x: Pins along each side<br/>    header_pins_y: Rows of pins along each side<br/>    header_plastic_material: Material of the base<br/>    header_metal_material: Material of the pins<br/>    header_plastic_colour: Colour of the base<br/>    header_metal_colour: Colour of the pins<br/>    header_w: Length of prism sides. Overrides parameter r<br/>    header_taper_l: The height of the extrusion.<br/>    header_base_h: The height of the extrusion.<br/>    header_base_twist: The twist of the extrusion in degrees.<br/>    header_base_slices: The number of slices to use for the extrusion if twist is applied.<br/>    header_base_scale: The scale of the extrusion in X and Y.<br/>    header_base_path_fn: The number of facets to use for the extrusion.<br/>    header_base_use_polyhedrons: If true will use polyhedrons to generate the extrusion.<br/>    header_base_cut_planes: Optional cut half-spaces as surface_args (path segment names use edge anchors). Pass post= in the anchor kwds for a local tilt (e.g. rotX around the edge). Anchor +Z is the plane normal; material is kept on the -Z side. When edge +Z points into the extrusion (legacy path winding), negative tilts clip the volume aggressively.<br/>    header_base_cut_planes_debug: If true with cut_planes set, render only the clip polyhedron (no extrusion).<br/>    header_base_profile: Open path of (signed offset, height).<br/>    header_base_profile_fn: Sampling resolution for the profile.<br/>    headers_below: Fit the headers under the board, pins down<br/>Other args:<br/>    fa, fs, header_pitch, header_solder_side_l, header_l, header_base_w, header_base_c</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field Name</th>
+                        <th>Node Field Name</th>
+                        <th>Node Class/Func</th>
+                    </tr>
+                </thead>
+                <tbody>
+        
+                <tr>
+                    <td>bootsel_r</td>
+                    <td>bootsel_r</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>clip_catch_angle</td>
+                    <td>clip_catch_angle</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>catch_angle</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.BoardClip'>'>BoardClip</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_epsilon</td>
+                    <td>clip_epsilon</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.BoardClip'>'>BoardClip</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_fit</td>
+                    <td>clip_fit</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fit</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.BoardClip'>'>BoardClip</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_hook_height</td>
+                    <td>clip_hook_height</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hook_height</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.BoardClip'>'>BoardClip</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_overlap</td>
+                    <td>clip_overlap</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>overlap</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.BoardClip'>'>BoardClip</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_play</td>
+                    <td>clip_play</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>play</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.BoardClip'>'>BoardClip</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_positions</td>
+                    <td>clip_positions</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>clip_slot_depth</td>
+                    <td>clip_slot_depth</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slot_depth</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.BoardClip'>'>BoardClip</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_slot_width</td>
+                    <td>clip_slot_width</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slot_width</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.BoardClip'>'>BoardClip</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_thickness</td>
+                    <td>clip_thickness</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>thickness</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.BoardClip'>'>BoardClip</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>clip_width</td>
+                    <td>clip_width</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>width</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.BoardClip'>'>BoardClip</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>corner_radius</td>
+                    <td>corner_radius</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>corner_radius</td>
+                    <td>corner_radius</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>edge_angle</td>
+                    <td>edge_angle</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>edge_angle</td>
+                    <td>edge_angle</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>edge_chamfer</td>
+                    <td>edge_chamfer</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>edge_chamfer</td>
+                    <td>edge_chamfer</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>end_gap</td>
+                    <td>end_gap</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>end_gap</td>
+                    <td>end_gap</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>epsilon</td>
+                    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>epsilon</td>
+                    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fa</td>
+                    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fa</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>floor</td>
+                    <td>floor</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>floor</td>
+                    <td>floor</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fn</td>
+                    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderPin'>'>HeaderPin</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.regular_prism.RegularPrism'>'>RegularPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.basic.regular_prism.RegularPrism'>'>RegularPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>fs</td>
+                    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fs</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_base_c</td>
+                    <td>header_base_c</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_c</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>c</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_base_cut_planes</td>
+                    <td>header_base_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_base_cut_planes_debug</td>
+                    <td>header_base_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>cut_planes_debug</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_base_h</td>
+                    <td>header_base_h</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_h</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_base_path_fn</td>
+                    <td>header_base_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_path_fn</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>path_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_base_profile</td>
+                    <td>header_base_profile</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_profile</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_base_profile_fn</td>
+                    <td>header_base_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>profile_fn</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_base_scale</td>
+                    <td>header_base_scale</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_scale</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>scale</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_base_slices</td>
+                    <td>header_base_slices</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_slices</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>slices</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_base_twist</td>
+                    <td>header_base_twist</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_twist</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>twist</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_base_use_polyhedrons</td>
+                    <td>header_base_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>use_polyhedrons</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_base_w</td>
+                    <td>header_base_w</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>base_w</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_l</td>
+                    <td>header_l</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>l</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>l</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderPin'>'>HeaderPin</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_metal_colour</td>
+                    <td>header_metal_colour</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>metal_colour</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_metal_material</td>
+                    <td>header_metal_material</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>metal_material</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_pins_x</td>
+                    <td>header_pins_x</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pins_x</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_pins_y</td>
+                    <td>header_pins_y</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pins_y</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_pitch</td>
+                    <td>header_pitch</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pitch</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pitch</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderBase'>'>HeaderBase</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_plastic_colour</td>
+                    <td>header_plastic_colour</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>plastic_colour</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_plastic_material</td>
+                    <td>header_plastic_material</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>plastic_material</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_solder_side_l</td>
+                    <td>header_solder_side_l</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>solder_side_l</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_taper_l</td>
+                    <td>header_taper_l</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>taper_l</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>taper_l</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderPin'>'>HeaderPin</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad_models.basic.regular_prism.RegularPrism'>'>RegularPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>h</td>
+                    <td><a href='<class 'anchorscad.extrude.LinearExtrude'>'>LinearExtrude</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>header_w</td>
+                    <td>header_w</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.Header'>'>Header</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>w</td>
+                    <td><a href='<class 'anchorscad_models.components.header.header.HeaderPin'>'>HeaderPin</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>side_l</td>
+                    <td><a href='<class 'anchorscad_models.basic.regular_prism.RegularPrism'>'>RegularPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>side_l</td>
+                    <td><a href='<function regular_polygon at 0x10eb5f9c0>'>regular_polygon</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                <td>&nbsp;</td>    <td>side_l</td>
+                    <td><a href='<class 'anchorscad_models.basic.regular_prism.RegularPrism'>'>RegularPrism</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>side_l</td>
+                    <td><a href='<function regular_polygon at 0x10eb5f9c0>'>regular_polygon</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>headers_below</td>
+                    <td>below</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                <tr>
+                    <td>headroom</td>
+                    <td>headroom</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>headroom</td>
+                    <td>headroom</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outline_bevel_radius</td>
+                    <td>outline_bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_bevel_radius</td>
+                    <td>outline_bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_bevel_radius</td>
+                    <td>bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_bevel_radius</td>
+                    <td>outline_bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>bevel_radius</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_board_size</td>
+                    <td>outline_board_size</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>board_size</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>size</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_board_size</td>
+                    <td>outline_board_size</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>board_size</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoOutline'>'>PicoOutline</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>size</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_board_size</td>
+                    <td>board_size</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>size</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_board_size</td>
+                    <td>outline_board_size</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>board_size</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>size</td>
+                    <td><a href='<class 'anchorscad_models.basic.box_side_bevels.BoxSideBevels'>'>BoxSideBevels</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_debug_inset</td>
+                    <td>debug_inset</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outline_debug_inset</td>
+                    <td>outline_debug_inset</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>debug_inset</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_label_components</td>
+                    <td>label_components</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outline_label_components</td>
+                    <td>outline_label_components</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>label_components</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_pad_height</td>
+                    <td>pad_height</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outline_pad_height</td>
+                    <td>outline_pad_height</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pad_height</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_pad_width</td>
+                    <td>pad_width</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outline_pad_width</td>
+                    <td>outline_pad_width</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pad_width</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_pin_fn</td>
+                    <td>pin_fn</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outline_pin_fn</td>
+                    <td>outline_pin_fn</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pin_fn</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_pin_inset</td>
+                    <td>pin_inset</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outline_pin_inset</td>
+                    <td>outline_pin_inset</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pin_inset</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_pin_pitch</td>
+                    <td>pin_pitch</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outline_pin_pitch</td>
+                    <td>outline_pin_pitch</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pin_pitch</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>outline_pin_r</td>
+                    <td>pin_r</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                
+                <tr>
+                    <td>outline_pin_r</td>
+                    <td>outline_pin_r</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoHeaders'>'>PicoHeaders</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>pin_r</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_outline.PicoBoard'>'>PicoBoard</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>pin_r</td>
+                    <td>pin_r</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>post_r</td>
+                    <td>post_r</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>side_gap</td>
+                    <td>side_gap</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>side_gap</td>
+                    <td>side_gap</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_catch_angle</td>
+                    <td>snap_catch_angle</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>catch_angle</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_catch_depth</td>
+                    <td>snap_catch_depth</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>catch_depth</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapCatch'>'>CantileverSnapCatch</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_catch_depth</td>
+                    <td>snap_catch_depth</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>catch_depth</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_catch_play</td>
+                    <td>snap_catch_play</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>catch_play</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapCatch'>'>CantileverSnapCatch</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_engagement</td>
+                    <td>snap_engagement</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>engagement</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_epsilon</td>
+                    <td>snap_epsilon</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapCatch'>'>CantileverSnapCatch</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_epsilon</td>
+                    <td>snap_epsilon</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>epsilon</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_fit</td>
+                    <td>snap_fit</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>fit</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_hook_height</td>
+                    <td>snap_hook_height</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hook_height</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapCatch'>'>CantileverSnapCatch</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_hook_height</td>
+                    <td>snap_hook_height</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>hook_height</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_max_length</td>
+                    <td>snap_max_length</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>max_length</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_positions</td>
+                    <td>snap_positions</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_positions</td>
+                    <td>snap_positions</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>snap_relief</td>
+                    <td>snap_relief</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>relief</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_relief_margin</td>
+                    <td>snap_relief_margin</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>relief_margin</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_root_radius</td>
+                    <td>snap_root_radius</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>root_radius</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_side_fit</td>
+                    <td>snap_side_fit</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>side_fit</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapCatch'>'>CantileverSnapCatch</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_thickness</td>
+                    <td>snap_thickness</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>thickness</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_width</td>
+                    <td>snap_width</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>width</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapCatch'>'>CantileverSnapCatch</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>snap_width</td>
+                    <td>snap_width</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                    <tr>
+                        <td colspan='3'>
+                            <table>
+                <tr>
+                <td>&nbsp;</td>    <td>width</td>
+                    <td><a href='<class 'anchorscad_models.fastners.cantilever_snap.CantileverSnapArm'>'>CantileverSnapArm</a></td>
+                </tr>
+                </table>
+                        </td>
+                    </tr>
+                    
+                <tr>
+                    <td>tongue_depth</td>
+                    <td>tongue_depth</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>tongue_fit</td>
+                    <td>tongue_fit</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>tongue_length</td>
+                    <td>tongue_length</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>tongue_thickness</td>
+                    <td>tongue_thickness</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>underside</td>
+                    <td>underside</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>underside</td>
+                    <td>underside</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wall</td>
+                    <td>wall</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseBase'>'>PicoCaseBase</a></td>
+                </tr>
+                
+                <tr>
+                    <td>wall</td>
+                    <td>wall</td>
+                    <td><a href='<class 'anchorscad_models.cases.pico.pico_case.PicoCaseLid'>'>PicoCaseLid</a></td>
+                </tr>
+                
+                </tbody>
+            </table>
+        </body>
+        </html>
+        

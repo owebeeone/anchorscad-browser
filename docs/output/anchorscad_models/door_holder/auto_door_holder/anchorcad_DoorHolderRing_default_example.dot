@@ -1,0 +1,37 @@
+digraph default {
+    root_94 [label="root"];
+    default_95 [label="default"];
+    scaffold_96 [label="scaffold"];
+    cage_97 [label="cage"];
+    ring_98 [label="ring"];
+    base_plate_99 [label="base_plate"];
+    screw_hole_100 [label="\('screw_hole',\ 0\)"];
+    screw_cage_101 [label="screw_cage"];
+    tap_shaft_102 [label="tap_shaft"];
+    thru_shaft_103 [label="thru_shaft"];
+    access_hole_104 [label="access_hole"];
+    screw_hole_105 [label="screw_hole"];
+    screw_hole_106 [label="\('screw_hole',\ 1\)"];
+    screw_cage_107 [label="screw_cage"];
+    tap_shaft_108 [label="tap_shaft"];
+    thru_shaft_109 [label="thru_shaft"];
+    access_hole_110 [label="access_hole"];
+    screw_hole_111 [label="screw_hole"];
+    root_94 -> default_95;
+    default_95 -> scaffold_96;
+    scaffold_96 -> cage_97;
+    scaffold_96 -> ring_98;
+    scaffold_96 -> base_plate_99;
+    default_95 -> screw_hole_100;
+    screw_hole_100 -> screw_cage_101;
+    screw_hole_100 -> tap_shaft_102;
+    screw_hole_100 -> thru_shaft_103;
+    screw_hole_100 -> access_hole_104;
+    screw_hole_100 -> screw_hole_105;
+    default_95 -> screw_hole_106;
+    screw_hole_106 -> screw_cage_107;
+    screw_hole_106 -> tap_shaft_108;
+    screw_hole_106 -> thru_shaft_109;
+    screw_hole_106 -> access_hole_110;
+    screw_hole_106 -> screw_hole_111;
+}

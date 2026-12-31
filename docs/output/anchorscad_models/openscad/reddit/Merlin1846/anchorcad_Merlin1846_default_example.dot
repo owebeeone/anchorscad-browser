@@ -1,0 +1,27 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    cage_3 [label="cage"];
+    cylinder_4 [label="cylinder"];
+    centre_hole_5 [label="centre_hole"];
+    hole_6 [label="\('hole',\ 0\)"];
+    hole_7 [label="\('hole',\ 1\)"];
+    hole_8 [label="\('hole',\ 2\)"];
+    hole_9 [label="\('hole',\ 3\)"];
+    hole_10 [label="\('hole',\ 4\)"];
+    hole_11 [label="\('hole',\ 5\)"];
+    hole_12 [label="\('hole',\ 6\)"];
+    hole_13 [label="\('hole',\ 7\)"];
+    root_1 -> default_2;
+    default_2 -> cage_3;
+    default_2 -> cylinder_4;
+    default_2 -> centre_hole_5;
+    default_2 -> hole_6;
+    default_2 -> hole_7;
+    default_2 -> hole_8;
+    default_2 -> hole_9;
+    default_2 -> hole_10;
+    default_2 -> hole_11;
+    default_2 -> hole_12;
+    default_2 -> hole_13;
+}

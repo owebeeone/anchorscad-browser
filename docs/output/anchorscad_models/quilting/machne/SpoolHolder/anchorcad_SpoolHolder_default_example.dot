@@ -1,0 +1,19 @@
+digraph default {
+    root_1 [label="root"];
+    default_2 [label="default"];
+    cage_3 [label="cage"];
+    shaft_hole_4 [label="shaft_hole"];
+    holder_5 [label="holder"];
+    holder_cutter_6 [label="holder_cutter"];
+    rod_support_7 [label="rod_support"];
+    rod_hole_8 [label="rod_hole"];
+    cut_box_9 [label="cut_box"];
+    root_1 -> default_2;
+    default_2 -> cage_3;
+    default_2 -> shaft_hole_4;
+    default_2 -> holder_5;
+    default_2 -> holder_cutter_6;
+    default_2 -> rod_support_7;
+    default_2 -> rod_hole_8;
+    default_2 -> cut_box_9;
+}

@@ -1,0 +1,8 @@
+digraph border_corner {
+	graph [rankdir=LR]
+	root_22 [label=root href="javascript:s=&quot;\(\)\nNone&quot;; console.log(s); alert(s);"]
+	border_corner_23 [label=border_corner href="javascript:s=&quot;\(&#x27;border_corner&#x27;,\)\nDresdenWedge&quot;; console.log(s); alert(s);" tooltip=DresdenWedge]
+	dresden_24 [label=dresden href="javascript:s=&quot;\(&#x27;border_corner&#x27;,\ &#x27;dresden&#x27;\)\nLinearExtrude&quot;; console.log(s); alert(s);" tooltip=LinearExtrude]
+	root_22 -> border_corner_23
+	border_corner_23 -> dresden_24
+}
